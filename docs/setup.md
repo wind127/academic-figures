@@ -30,6 +30,7 @@ Work from the repository root with the toolchain already installed. Rebuild into
 
 ```powershell
 $py = python skills/academic-figures/scripts/doctor.py --python
+& $py examples/et-bert/build.py out-et-bert
 & $py examples/mae/build.py out-mae
 & $py examples/patches/build.py out-patches
 & $py skills/academic-figures/scripts/compose.py examples/calibration/draw.js examples/calibration out-calibration 182
@@ -39,10 +40,13 @@ $py = python skills/academic-figures/scripts/doctor.py --python
 
 ```sh
 PY="$(python3 skills/academic-figures/scripts/doctor.py --python)"
+"$PY" examples/et-bert/build.py out-et-bert
 "$PY" examples/mae/build.py out-mae
 "$PY" examples/patches/build.py out-patches
 "$PY" skills/academic-figures/scripts/compose.py examples/calibration/draw.js examples/calibration out-calibration 182
 ```
+
+The [ET-BERT drawing script](../examples/et-bert/build.py) builds both languages in one run. It writes `out-et-bert/en/figure.*` in English and `out-et-bert/zh/figure.*` in Chinese. Each set includes PPTX, SVG, PDF and PNG files.
 
 The demo diagrams write native PowerPoint objects and SVG from the same coordinates. Their PDFs are rendered from SVG, and the PNGs are rendered from those PDFs. Reopen the PowerPoint file in your presentation app before submission to check font substitutions and shape layout. The numerical example writes an SVG, PDF, PNG, data mapping and print previews.
 
@@ -65,4 +69,6 @@ The demo diagrams write native PowerPoint objects and SVG from the same coordina
 
 打开新对话后用 `$academic-figures` 调用。若未显示，重启 Codex 并核对目录层级。安装脚本会创建独立环境，自动检查依赖与无头浏览器导出能力。运行 `python scripts/doctor.py` 可复查。自定义环境目录用 `AF_RUNTIME`，已有浏览器可通过 `AF_CHROME` 指定。安装和绘图时保持设置一致。
 
-要复现主页三幅示例，保留完整仓库，在仓库根目录按[对应平台命令](#rebuild-the-examples)运行。输出目录必须是新目录。前两幅图由同一份几何描述分别生成原生 PPTX 和 SVG，PDF 从 SVG 导出，PNG 从 PDF 渲染。使用 PPTX 前仍需在目标办公软件中复看字体和排版。软件包不附 Office 或字体。
+复现示例时请保留完整仓库，在仓库根目录按[对应平台命令](#rebuild-the-examples)运行。输出目录必须是新目录。[ET-BERT 绘图脚本](../examples/et-bert/build.py)一次生成英文版 `out-et-bert/en/figure.*` 和中文版 `out-et-bert/zh/figure.*`，每种语言均含 PPTX、SVG、PDF 和 PNG。
+
+示意图由同一份几何描述分别生成原生 PPTX 和 SVG，PDF 从 SVG 导出，PNG 从 PDF 渲染。使用 PPTX 前仍需在目标办公软件中复看字体和排版。软件包不附 Office 或字体。

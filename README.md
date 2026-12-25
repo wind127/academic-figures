@@ -1,16 +1,16 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md)　 ·　 [Install](#install-in-codex) · [Examples](#reproduce-the-examples) · [Edit the first figure](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/mae/figure.pptx)
+**English** · [简体中文](README.zh-CN.md)　 ·　 [Install](#install-in-codex) · [Examples](#reproduce-the-examples) · [Download ET-BERT PPTX](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/et-bert/figure.pptx)
 
 A **Codex skill** for researchers and graduate students turning methods, equations and CSV files into figures for papers and theses. Keep an editable source for the next revision and check the figure at its final print width.
 
-> In a masked autoencoder, which patches reach the encoder, and which ones count toward the loss?
+> Follow `F109` through ET-BERT. What does the model learn to predict, and what carries over to traffic classification?
 
-[![MAE pretraining. Four visible patches go through a ViT encoder. A decoder restores all 16 positions. Only the 12 hidden patches contribute to the loss.](examples/mae/figure.png)](examples/mae/figure.pdf)
+[![ET-BERT converts adjacent bytes into tokens, masks F109 during pre-training and transfers the encoder weights to a traffic classifier.](examples/et-bert/figure.png)](examples/et-bert/figure.pdf)
 
-**[Edit in PowerPoint](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/mae/figure.pptx)** · [SVG](examples/mae/figure.svg) · [PDF](examples/mae/figure.pdf) · [Python source](examples/mae/build.py) · [Figure notes](examples/mae/README.md)
+**[Edit in PowerPoint](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/et-bert/figure.pptx)** · [SVG](examples/et-bert/figure.svg) · [PDF](examples/et-bert/figure.pdf) · [Python source](examples/et-bert/build.py) · [Figure notes](examples/et-bert/README.md#english)
 
-An original teaching figure for [He et al., *Masked Autoencoders Are Scalable Vision Learners*](https://arxiv.org/abs/2111.06377) (CVPR 2022). Follow the numbered patches through the shuffle. The mask tokens first appear **after** the encoder. The hatched cells show where the [training code](https://github.com/facebookresearch/mae/blob/main/models_mae.py) computes the loss.
+This teaching diagram follows [Lin et al., ET-BERT (WWW 2022)](https://arxiv.org/pdf/2202.06335#page=3). On the left, two adjacent bytes, `F1` and `09`, form the token `F109`. In the center, the model sees `[MASK]` in its place and learns to recover `F109` from context. The classifier on the right starts with **the pretrained encoder weights** and fine-tunes them on labeled traffic.
 
 ## Install in Codex
 
@@ -30,30 +30,10 @@ In a new chat, attach your method section or data and try one of these.
 | A reviewer asked for one change. | `$academic-figures Only reroute the skip connection on slide 3. Keep all labels and other slides intact. Save a copy and check the diff.` |
 | The plot looks fine until it fits one column. | `$academic-figures Review this PDF at 85 mm in color and grayscale. Flag unreadable labels and ambiguous lines. Do not edit.` |
 
-## Follow a result back to the data
-
-**Which mistake got less common?** Read the outlined cells below. Out of 200 foxes in each synthetic example, 56 were classified as dogs before and 16 after. Cat accuracy also fell by two percentage points. Both panels use the same class order and color scale.
-
-[![Two synthetic confusion matrices. The outlined fox-to-dog cell changes from 28% to 8%.](examples/calibration/figure.png)](examples/calibration/figure.pdf)
-
-[Source CSV](examples/calibration/data.csv) · [Drawing code](examples/calibration/draw.js) · [Value-to-row mapping](examples/calibration/mapping.json) · [SVG](examples/calibration/figure.svg) · [PDF](examples/calibration/figure.pdf)
-
-For research results, the skill uses code and supplied records. Missing measurements stay missing. A screenshot can document a real interface, but it cannot establish a performance claim.
-
-## Revise the source, keep the measurements aligned
-
-> Split an image into nine patches. Hide 2, 6 and 7. Show the mean RGB values of the remaining patches in their original order.
-
-[![A landscape split into nine tiles. Three are masked, and the six visible tiles are paired with their measured RGB means.](examples/patches/figure.png)](examples/patches/figure.pdf)
-
-[Editable PowerPoint](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/patches/figure.pptx) · [SVG](examples/patches/figure.svg) · [Vector PDF](examples/patches/figure.pdf) · [Python source](examples/patches/build.py)
-
-The numbers come from the image. Swap a hidden patch for a visible one in the source and the tile labels, measurements and bars update together. The PowerPoint contains editable shapes, text and groups.
-
 ## What you get
 
 - **Method diagrams** with operations, branches and shared parameters. Choose [native PowerPoint objects](skills/academic-figures/references/native.md) or SVG. A PowerPoint export to PDF needs a compatible presentation app.
-- **Rebuildable plots** from CSV, with record keys and source hashes. Line, point, interval and heatmap helpers are [included](skills/academic-figures/references/charts.md).
+- **Rebuildable plots** from CSV, with record keys and source hashes. Missing measurements stay missing. Line, point, interval and heatmap helpers are [included](skills/academic-figures/references/charts.md).
 - **Print checks** for effective type size, line width and raster resolution, plus grayscale and two color-vision previews. Inspect the rendering before submission.
 - **446 offline SVGs** searchable in English and Chinese. Open [assets/index.html](skills/academic-figures/assets/index.html) locally after installation to compare icons and find attribution.
 
@@ -61,7 +41,9 @@ Describe the figure in English or Chinese. For a new figure, Codex proposes a de
 
 ## Reproduce the examples
 
-All three examples use the included drawing tools and ship with source files. The diagrams share an original vector landscape. The heatmaps use synthetic counts. [Rebuild them locally](docs/setup.md#rebuild-the-examples) or browse the [skill instructions](skills/academic-figures/SKILL.md).
+[Rebuild the examples locally](docs/setup.md#rebuild-the-examples) · [Read the skill instructions](skills/academic-figures/SKILL.md)
+
+[ET-BERT in English and Chinese](examples/et-bert/) · [Masked autoencoder](examples/mae/) · [Patch colors](examples/patches/) · [Synthetic confusion matrices](examples/calibration/)
 
 ## License
 
