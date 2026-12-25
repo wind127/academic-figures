@@ -10,6 +10,14 @@
 |印宽|运行 `python scripts/proof.py paper.pdf out/proof 89 --page 2`。保留实际目标宽的彩色、灰度和缩略色觉模拟、有效字号、线宽和图像分辨率。有效值随字体替代、复用对象和裁框变化。嵌入字体另查 pdffonts，图上复查所有警告。|
 |保护范围|对 PPTX 运行 `python scripts/scope.py old.pptx new.pptx --pages 2` 检查真实页序、递归依赖与非目标部件。对同分辨率页面运行 `python scripts/scope.py old.png new.png --rect 10 20 50 65`，矩形右、下边界排除，可重复。未授权差异退出 1，关系异常或额外部件须逐一查明。像素比较不识别对象，需另查框内未授权属性、共享资源、字体及母版。|
 
+## 框架图一套源文件
+
+需要可编辑的框架图时运行 `python scripts/framework.py draw.js input out 182`。参数同 compose.py，input 可为本次新建空目录。可按需使用[结构组件](structure.md)。只给受限工具时通过其 render 运行同一脚本。输出目录必须不存在。原生转换也可独立运行 `python scripts/editable.py out/figure.svg another.pptx`。只处理自己生成且可信的静态 SVG。
+
+为保留原生文字和图形，优先使用 vector.js 的基本形状、独立单行 text、group 和简单路径。填色用 #RRGGBB，虚线用 line 的 dash。避免 CSS、滤镜、透明度、文字子元素、嵌套 SVG、弧命令和复杂变换。画布宽高均须在 25.4–1422.4 mm。复杂图标可能只保留 SVG，此时需改用自绘图元或按 native.md 另制可编辑层。只在所需格式实存且可重开后宣称交付。
+
+查 review.json 中 native 或 native_error、字号与线宽、越界、文字对、直线穿字。穿字提示给出文字、组名、画布中心坐标与图元类型，可能包含预期叠加，也可能漏掉斜线、曲线、遮挡和语义错误。预检辅助查找，需看真实导出。PPTX 与 PDF 从同一 SVG 派生，PDF 不代表演示软件中的渲染。
+
 ## 绘图脚本接口
 
 在 draw.js 声明 `const W=840,H=420` 等自选画布。输入 `widthMM` 为成品毫米宽。`tables["data.csv"]` 或 `rows` 是字符串字段数组。空串与 NA 不自动转零。用数组方法按记录键计算统计量，调用 `bind(id,keys,value,xy)` 保存来源、结果和坐标，配合 `group("唯一标识",()=>{...})` 创建可编辑分组。SVG 元素、路径、中心文字等见同目录上一级的 scripts/vector.js。自定义 `raw` 仅放静态 SVG。白底、字形、线和箭头要实看。容器只核几何、路径和渲染，数值正确性仍需独立复算。PDF 若色块或虚线导出异常，换渲染器后从原 SVG 重出，不能把整页转为位图。
@@ -24,3 +32,7 @@ PPTX 交付使用 python-pptx 或可用的原生制作工具。以用户指定�
 - Node 导出用 `require("playwright")`。在独立工具目录安装 `npm install playwright` 后，可将 NODE_PATH 指向该目录的 node_modules。用已有 AF_CHROME 或在授权环境准备相应 Chromium。命令中的路径始终按真实目录替换，避免把新文件写入 Skill 包。
 - 真实截图通过 frame(x,y,w,h) 等比例嵌入本次输入的 frame.png。图标使用 icon("三位编号",x,y,w,h) 并在命令末尾列该编号。只传入已获准使用的素材。输入不含无关数据。只运行可信代码，不把本地绘图工具当作处理不受信任文件的安全边界。
 - proof.py 的 out 是**不含扩展名的文件名前缀**。检查 PDF 二次渲染后，读同名前缀的 -proof.json，逐一核对小字、细线和位图。文字转路径后可能没有可提取字号。色觉模拟只帮助发现风险，不能替代实际打印。
+
+## 排查相邻文字
+
+保留 text_pairs_to_review 和 mapping.json 原始矩形相交记录。框架图可另查 review.json 的 glyph_pairs。每项为状态、前一个标签、后一个标签、后一个标签中心横纵坐标和组名。用相同浏览器按 5 倍 CSS 尺度在透明底上分别绘制可能相交的简单文本。像素透明通道至少 96/255 时计为笔画，中心相距不超过 3 个采样点提示贴近。仅对初筛命中的文本对作此辅助检查。图块过大、带子节点、组合过多或渲染不可用时手动检查原提示。旋转、替换字体、公式基线与原生排版仍需另看。肉眼误读即使提示为空也须调整。真实实测图的数据点和坐标禁止为了消除提示而移动。

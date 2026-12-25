@@ -1,6 +1,6 @@
 ---
 name: academic-figures
-description: 从论文正文、公式、数据或已有图稿设计、新绘、局部修改和审核学术插图。适用于中文学位论文和英文论文的框架图、机制图、流程拓扑、系统部署、实验数据图及真实截图编排，支持可编辑 PPTX、SVG、矢量 PDF 和目标印宽核查。Use for academic diagrams, paper figures, editable PowerPoint methods, reproducible plots from CSV, figure revisions and print-width review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
+description: 从整篇论文自主生成整体方法框架图，或从论文正文、公式、数据或已有图稿设计、新绘、局部修改和审核学术插图。适用于中文学位论文和英文论文的框架图、机制图、流程拓扑、系统部署、实验数据图及真实截图编排，支持可编辑 PPTX、SVG、矢量 PDF 和目标印宽核查。Use for academic diagrams, paper figures, editable PowerPoint methods, reproducible plots from CSV, figure revisions and print-width review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
 ---
 
 # 用图讲清论文中的关键变化
@@ -8,6 +8,14 @@ description: 从论文正文、公式、数据或已有图稿设计、新绘、�
 先读用户指定版本的图题、引图段、相关公式或数据定义，以及出版尺寸和授权范围。把**读者应能从图中指出的一处变化**写成一句话。再明确一种最容易产生的误读。用这两句选择图形和核对成品。
 
 Follow the user’s language and the manuscript’s labels. For English requests, read the linked design notes as needed and produce English copy. Follow the venue's actual column width. If the drawing environment was set up, use the interpreter printed by `python scripts/doctor.py --python` from this skill directory. Never write generated figures into the installed skill.
+
+## 从整篇论文直接画方法图
+
+用户提供论文并要求画出整体方法、机制框架或系统架构时，先读[从原文到框架成图](references/framework.md)、[改图经验](references/workshop.md)和[结构组件接口](references/structure.md)。若包内有 references/instruments.md，同时读其接口。若有 assets/standards/plate.png，画前必须打开这张内置风格样张，受限环境通过读取框架指南随附查看。对照样张的层级、画面利用和对象演变自查，不复用其论文内容。明确要求画出成品时，独立完成论文理解、构图、绘制、读图、修订和导出。遵守明确的先看方案、仅审阅、格式与语言要求。首选图形展示关键变换，在全图跟住同一条样例，核清各阶段实际传递的对象。把复杂方法的主贡献画得比外围步骤更具体。保留可改源和初次渲染，检查最终成图，勿停在流程文字或自动检测结果。
+
+默认分区风格见[印宽与样式](references/profiles.md)。对有自然阶段的复杂图，优先用 `AF.panel` 的浅边、白底内区和深色标题，按依赖选择各区比例和方向。外侧保留回线通道。每个阶段承担不同的看图动作，避免平均铺开文字卡片。关键变化用有含义的图形呈现。
+
+局改、审图、机制与系统图也先用[改图经验](references/workshop.md)定位症状及对应验收。对照已有规范，图上看得见、文中查得到、输出能复改三项分别检查。
 
 ## 按请求行动
 

@@ -36,6 +36,7 @@ def run(src,inp,width,allow=()):
  ctx=quickjs.Context();ctx.set_memory_limit(64*1024**2);ctx.set_time_limit(3);ctx.set_max_stack_size(600000)
  prefix='const tables='+json.dumps(tables,ensure_ascii=False)+';const rows=tables["data.csv"]||[],widthMM='+str(float(width))+';\n'
  prefix+=(HERE/'vector.js').read_text(encoding='utf8')+'\n'+(HERE/'plots.js').read_text(encoding='utf8')
+ if re.search(r'\bAF\s*[.\[]',src) and not re.search(r'\b(?:const|let|var|class|function)\s+AF\b',src):prefix+='\n'+(HERE/'structure.js').read_text(encoding='utf8')+'\n'
  if allow:prefix+='\nfunction icon(id,x,y,w,h){used.push([String(id),x,y,w,h]);raw("<!--aficon"+(used.length-1)+"-->")}\n'
  res=json.loads(ctx.eval(prefix+'\n'+src+'\n;result();'))
  W,H=res['W'],res['H']

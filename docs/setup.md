@@ -5,14 +5,14 @@
 ## Install with Codex
 
 ```text
-Install https://github.com/wind127/academic-figures/tree/main/skills/academic-figures and run its scripts/setup_tools.py
+Install or update https://github.com/wind127/academic-figures/tree/v0.2.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
 ```
 
-This installs the skill directory. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
+This pins the skill to v0.2.0. If a previous version is installed, back up any local changes outside the skills directory before updating. Keep one active copy of the skill. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
 
 ## Manual installation
 
-Download the [repository ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip) or clone it. Copy the folder `skills/academic-figures` to `~/.agents/skills/academic-figures`. On Windows, `~` means your user home. If a copy is already present, compare versions before replacing it. Copy the **folder containing SKILL.md**. Keep the checkout separately to rebuild examples.
+Download the [standalone skill ZIP](https://github.com/wind127/academic-figures/releases/download/v0.2.0/academic-figures-v0.2.0.zip) and extract its `academic-figures` folder into `~/.agents/skills/`. For the examples, use the [full repository ZIP](https://github.com/wind127/academic-figures/archive/refs/tags/v0.2.0.zip) and copy only `skills/academic-figures` to that same location. On Windows, `~` means your user home. If a copy is already present, compare versions before replacing it. Copy the **folder containing SKILL.md**. Keep the checkout separately to rebuild examples.
 
 For the full toolchain, open a shell in that installed folder and run the following command. Use `python3` or `py -3` in place of `python` when required.
 
@@ -31,6 +31,7 @@ Work from the repository root with the toolchain already installed. Rebuild into
 ```powershell
 $py = python skills/academic-figures/scripts/doctor.py --python
 & $py examples/et-bert/build.py out-et-bert
+& $py skills/academic-figures/scripts/framework.py examples/autoccl/draw.js examples/autoccl out-autoccl
 & $py examples/mae/build.py out-mae
 & $py examples/patches/build.py out-patches
 & $py skills/academic-figures/scripts/compose.py examples/calibration/draw.js examples/calibration out-calibration 182
@@ -41,12 +42,15 @@ $py = python skills/academic-figures/scripts/doctor.py --python
 ```sh
 PY="$(python3 skills/academic-figures/scripts/doctor.py --python)"
 "$PY" examples/et-bert/build.py out-et-bert
+"$PY" skills/academic-figures/scripts/framework.py examples/autoccl/draw.js examples/autoccl out-autoccl
 "$PY" examples/mae/build.py out-mae
 "$PY" examples/patches/build.py out-patches
 "$PY" skills/academic-figures/scripts/compose.py examples/calibration/draw.js examples/calibration out-calibration 182
 ```
 
 The [ET-BERT drawing script](../examples/et-bert/build.py) builds both languages in one run. It writes `out-et-bert/en/figure.*` in English and `out-et-bert/zh/figure.*` in Chinese. Each set includes PPTX, SVG, PDF and PNG files.
+
+The [AutoCCL example](../examples/autoccl/README.md#english) uses the original Chinese drawing recipe. The framework command writes `out-autoccl/figure.pptx`, `figure.svg`, `figure.pdf`, `figure.png` and a layout report. The default width is 182 mm. Both examples rebuild from local code without a model call. Keep the published copies as a reference if your fonts differ.
 
 The demo diagrams write native PowerPoint objects and SVG from the same coordinates. Their PDFs are rendered from SVG, and the PNGs are rendered from those PDFs. Reopen the PowerPoint file in your presentation app before submission to check font substitutions and shape layout. The numerical example writes an SVG, PDF, PNG, data mapping and print previews.
 
@@ -62,13 +66,15 @@ The demo diagrams write native PowerPoint objects and SVG from the same coordina
 把下面一行发给 Codex 即可安装 Skill 和绘图工具。
 
 ```text
-安装 https://github.com/wind127/academic-figures/tree/main/skills/academic-figures 并运行其中的 scripts/setup_tools.py
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.2.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
 ```
 
-手动安装时，下载[仓库 ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip)，将解压后的 `skills/academic-figures` 文件夹复制到 `~/.agents/skills/academic-figures`。已有同名目录时先对比后合并。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。
+手动安装时，下载[独立 Skill 包](https://github.com/wind127/academic-figures/releases/download/v0.2.0/academic-figures-v0.2.0.zip)，将其中的 `academic-figures` 文件夹解压到 `~/.agents/skills/`。需要示例时可另下[完整源码包](https://github.com/wind127/academic-figures/archive/refs/tags/v0.2.0.zip)，其中的技能目录为 `skills/academic-figures`。从旧版升级时，先把本地修改备份到技能目录外，再更新原安装位置，只保留一个启用的版本。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。
 
 打开新对话后用 `$academic-figures` 调用。若未显示，重启 Codex 并核对目录层级。安装脚本会创建独立环境，自动检查依赖与无头浏览器导出能力。运行 `python scripts/doctor.py` 可复查。自定义环境目录用 `AF_RUNTIME`，已有浏览器可通过 `AF_CHROME` 指定。安装和绘图时保持设置一致。
 
 复现示例时请保留完整仓库，在仓库根目录按[对应平台命令](#rebuild-the-examples)运行。输出目录必须是新目录。[ET-BERT 绘图脚本](../examples/et-bert/build.py)一次生成英文版 `out-et-bert/en/figure.*` 和中文版 `out-et-bert/zh/figure.*`，每种语言均含 PPTX、SVG、PDF 和 PNG。
+
+[AutoCCL 示例](../examples/autoccl/README.md#中文)使用实际交稿的中文绘图源码。命令按默认 182 mm 印宽输出 `out-autoccl/figure.pptx`、`figure.svg`、`figure.pdf`、`figure.png` 及版面检查文件。复现两个示例均无需调用模型。
 
 示意图由同一份几何描述分别生成原生 PPTX 和 SVG，PDF 从 SVG 导出，PNG 从 PDF 渲染。使用 PPTX 前仍需在目标办公软件中复看字体和排版。软件包不附 Office 或字体。
