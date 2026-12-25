@@ -157,6 +157,10 @@ class Canvas:
         return self._add(name, self.slide.shapes.add_group_shape, lines)
 
     def save(self, path):
+        # Some readers apply the theme shadow even with an empty effect list.
+        # This Canvas creates a new flat illustration, never a user's existing deck.
+        for ref in self.slide.element.xpath(".//p:style/a:effectRef"):
+            ref.set("idx", "0")
         data = BytesIO()
         self.deck.save(data)
         return _write_new(path, data.getvalue())
