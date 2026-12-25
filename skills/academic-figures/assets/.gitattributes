@@ -1,0 +1,5 @@
+# Preserve offline manifests and the exact bytes referenced by each record.
+*.svg -text
+*.txt -text
+*.json -text
+*.html -text

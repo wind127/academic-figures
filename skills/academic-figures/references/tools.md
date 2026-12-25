@@ -1,0 +1,26 @@
+# 工具与验收证据
+
+使用 Python 3.10+。在副本或新目录工作。全套环境用 `python scripts/setup_tools.py` 建立，再用 `python scripts/doctor.py --python` 查询独立环境的 Python 路径。后文 python 指查到的解释器，所需模块已安装时可以直接复用。脚本相对 Skill 根。按所需功能安装到获准的独立环境，无须为只读审图改动全局软件。
+
+|目的|命令和解释|
+|---|---|
+|环境|运行 `python scripts/doctor.py`。矢量通道使用 quickjs、defusedxml、PyMuPDF、Pillow、NumPy、Node 与可解析的 playwright。用 AF_CHROME 指向现有无头 Chromium 或使用 Playwright 的默认安装。没有字体时说明替代后重查。|
+|组件与检索|见素材说明。只在选用后带上对应授权和来源。|
+|矢量与数据|运行 `python scripts/compose.py draw.js input out 130`。依次为绘图脚本、含 UTF-8 CSV 或真实 frame.png 的目录、新输出目录及印宽 mm。使用图标时在末尾追加允许的三位编号。脚本在无系统接口的 QuickJS 中使用基础函数，由独立无头排版程序导出。保留脚本、原表及 mapping.json。|
+|印宽|运行 `python scripts/proof.py paper.pdf out/proof 89 --page 2`。保留实际目标宽的彩色、灰度和缩略色觉模拟、有效字号、线宽和图像分辨率。有效值随字体替代、复用对象和裁框变化。嵌入字体另查 pdffonts，图上复查所有警告。|
+|保护范围|对 PPTX 运行 `python scripts/scope.py old.pptx new.pptx --pages 2` 检查真实页序、递归依赖与非目标部件。对同分辨率页面运行 `python scripts/scope.py old.png new.png --rect 10 20 50 65`，矩形右、下边界排除，可重复。未授权差异退出 1，关系异常或额外部件须逐一查明。像素比较不识别对象，需另查框内未授权属性、共享资源、字体及母版。|
+
+## 绘图脚本接口
+
+在 draw.js 声明 `const W=840,H=420` 等自选画布。输入 `widthMM` 为成品毫米宽。`tables["data.csv"]` 或 `rows` 是字符串字段数组。空串与 NA 不自动转零。用数组方法按记录键计算统计量，调用 `bind(id,keys,value,xy)` 保存来源、结果和坐标，配合 `group("唯一标识",()=>{...})` 创建可编辑分组。SVG 元素、路径、中心文字等见同目录上一级的 scripts/vector.js。自定义 `raw` 仅放静态 SVG。白底、字形、线和箭头要实看。容器只核几何、路径和渲染，数值正确性仍需独立复算。PDF 若色块或虚线导出异常，换渲染器后从原 SVG 重出，不能把整页转为位图。
+
+PPTX 交付使用 python-pptx 或可用的原生制作工具。以用户指定画布、形状、可编辑文字、连接和逻辑分组制作。避免整图嵌入替代原生。改后在获准环境打开副本并导出，再做保护检查。SVG 与可编辑 PPTX 的对象编辑能力不同，按交付约定选择，不作无损互转承诺。
+
+## 直接使用
+
+- 从头画原生 PPTX 或只改指定形状的纯色，见[毫米画布与局改接口](native.md)。Python 环境需要 python-pptx。导出器和源对象的检查分开。
+- 有核定表时见[折线、区间、散点与热图](charts.md)。没有完整数值就先解决证据缺口。既有绘图代码可沿用，只需接入适用的印宽检查。
+- Python 检索与 [SVG 组件](library.md)使用标准库。可用 `python -m pip install python-pptx quickjs-ng defusedxml PyMuPDF Pillow numpy` 在获准的独立环境安装所需子集。对原生 PPTX 包与像素检查使用 defusedxml、Pillow、NumPy。需解析近期 PyMuPDF 的 pymupdf 模块。无 QuickJS 时可以 Python 生成矢量源，交付前在可信环境完成导出。
+- Node 导出用 `require("playwright")`。在独立工具目录安装 `npm install playwright` 后，可将 NODE_PATH 指向该目录的 node_modules。用已有 AF_CHROME 或在授权环境准备相应 Chromium。命令中的路径始终按真实目录替换，避免把新文件写入 Skill 包。
+- 真实截图通过 frame(x,y,w,h) 等比例嵌入本次输入的 frame.png。图标使用 icon("三位编号",x,y,w,h) 并在命令末尾列该编号。只传入已获准使用的素材。输入不含无关数据。只运行可信代码，不把本地绘图工具当作处理不受信任文件的安全边界。
+- proof.py 的 out 是**不含扩展名的文件名前缀**。检查 PDF 二次渲染后，读同名前缀的 -proof.json，逐一核对小字、细线和位图。文字转路径后可能没有可提取字号。色觉模拟只帮助发现风险，不能替代实际打印。

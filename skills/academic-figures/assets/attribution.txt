@@ -1,0 +1,5440 @@
+Artwork sources and changes · academic figures
+
+
+001 · 塔式服务器 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17664
+
+rgtaylor_csc | net-server | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+002 · 以太网交换机 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17665
+
+rgtaylor_csc | net-switch | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+003 · 广域网云 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17666
+
+rgtaylor_csc | net wan cloud | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+004 · 网络防火墙 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17667
+
+rgtaylor_csc | net-firewall | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+005 · 台式电脑 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17668
+
+rgtaylor_csc | net computer | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+006 · 路由器 · Openclipart
+rgtaylor_csc
+https://openclipart.org/detail/17669
+
+rgtaylor_csc | net-router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+008 · 黑色触屏手机 · Openclipart
+shokunin
+https://openclipart.org/detail/19480
+
+shokunin | modern touch phone mobile | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+010 · 三天线路由器 · Openclipart
+Spack
+https://openclipart.org/detail/167055
+
+Spack | Wireless router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+011 · 蓝色路由器 · Openclipart
+juanjo
+https://openclipart.org/detail/1918
+
+juanjo | Router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+012 · 金色服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5311
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+013 · 绿色服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5612
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+014 · 红色服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g4833
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+015 · 灰色服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5445
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+016 · 紫色服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5593
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+017 · 侧面服务器 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g9398
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+018 · 大型主机 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g6436
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+019 · 台式终端 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g4438
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+020 · 笔记本电脑 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g6570
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+021 · 液晶屏 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5246
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+022 · 无线终端 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g4643
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+023 · 交换设备 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g8228
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+024 · 路由设备 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g5190
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+025 · 无线接入设备 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g9450
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+026 · 发射天线 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g6654
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+027 · 无线基站 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g13430
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+028 · 防火墙 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g3792
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+029 · 数据存储 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g7730
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+030 · 记录文件 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g3959
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+031 · 用户 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g3935
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+032 · 密钥 · Openclipart · jcartier
+jcartier
+https://openclipart.org/detail/175940/icon-set
+layer1/g16706
+jcartier | icon set | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 提取原图分组并设置独立画布，图形路径和配色不变 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+033 · 工作站 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/computer.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+034 · 网络服务器 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/places/network-server.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+035 · 显示器 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/video-display.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+036 · 局域网 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/places/network-workgroup.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+037 · 有线网络 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/network-wired.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+038 · 无线接入 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/network-wireless.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+039 · 加密无线网络 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/status/network-wireless-encrypted.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+040 · 网络代理 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/preferences-system-network-proxy.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+041 · 命令行终端 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/utilities-terminal.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+042 · 采集脚本 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/mimetypes/text-x-script.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+043 · 终端双向通信 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/status/network-transmit-receive.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+044 · 流量监测 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/utilities-system-monitor.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+045 · 智能手机 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-sumaho.svg
+svg/L7-sumaho.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+046 · 笔记本终端 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-terminal.svg
+svg/L7-terminal.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+047 · 机架服务器 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-server.svg
+svg/L7-server.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+048 · 网络云 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L1-cloud.svg
+svg/L1-cloud.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+049 · 无线接入点 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L2-ap.svg
+svg/L2-ap.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+050 · 三层网络设备 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L3.svg
+svg/L3.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+051 · 隧道 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-tunnel.svg
+svg/L4-tunnel.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+052 · VPN网关 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-vpn.svg
+svg/L4-vpn.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+053 · 防火墙 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-firewall.svg
+svg/L4-firewall.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+054 · 网络包分发器 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L1-broker.svg
+svg/L1-broker.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+055 · 网络分路器 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/layer1-tap.svg
+svg/layer1-tap.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+056 · 存储设备 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-storage.svg
+svg/L7-storage.svg
+
+
+CC BY 4.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+https://creativecommons.org/licenses/by/4.0/
+
+061 · 应用集合 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/apps
+package/icons/outline/apps.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+062 · 图片线稿 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/photo
+package/icons/outline/photo.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+063 · 发送文件 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/file-upload
+package/icons/outline/file-upload.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+064 · 分享位置 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/map-pin
+package/icons/outline/map-pin.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+065 · 语音通话 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/phone-call
+package/icons/outline/phone-call.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+066 · 视频通话 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/video
+package/icons/outline/video.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+067 · 消息会话 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/message-circle
+package/icons/outline/message-circle.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+068 · 移动终端 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/device-mobile
+package/icons/outline/device-mobile.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+069 · 桌面主机 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/device-desktop
+package/icons/outline/device-desktop.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+070 · 服务器线稿 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/server
+package/icons/outline/server.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+071 · 无线路由器 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/router
+package/icons/outline/router.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+072 · 互联网 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/cloud
+package/icons/outline/cloud.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+073 · 无线接入 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/access-point
+package/icons/outline/access-point.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+074 · 闭锁 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/lock
+package/icons/outline/lock.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+075 · 盾牌与锁 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/shield-lock
+package/icons/outline/shield-lock.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+076 · 双向通信 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/arrows-exchange
+package/icons/outline/arrows-exchange.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+077 · 监测终端 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/device-desktop-analytics
+package/icons/outline/device-desktop-analytics.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+078 · 终端命令 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/terminal-2
+package/icons/outline/terminal-2.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+079 · 触发操作 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/hand-click
+package/icons/outline/hand-click.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+080 · 到达时间 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/clock-hour-4
+package/icons/outline/clock-hour-4.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+081 · 时间戳对齐 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/timeline
+package/icons/outline/timeline.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+082 · 剪切 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/scissors
+package/icons/outline/scissors.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+083 · 标签组 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/tags
+package/icons/outline/tags.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+084 · 代码文档 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/file-code-2
+package/icons/outline/file-code-2.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+085 · 文件检索 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/file-search
+package/icons/outline/file-search.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+086 · 活动脉冲 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/activity
+package/icons/outline/activity.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+087 · 层次关系 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/hierarchy-2
+package/icons/outline/hierarchy-2.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+088 · 图结构 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/topology-star-3
+package/icons/outline/topology-star-3.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+089 · 环形结构 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/topology-ring-3
+package/icons/outline/topology-ring-3.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+090 · 节点关系 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/chart-dots-3
+package/icons/outline/chart-dots-3.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+091 · 网格矩阵 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/table
+package/icons/outline/table.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+092 · 分层堆叠 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/stack-2
+package/icons/outline/stack-2.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+093 · 多分支 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/git-fork
+package/icons/outline/git-fork.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+094 · 特征融合 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/git-merge
+package/icons/outline/git-merge.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+095 · 计算芯片 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/cpu
+package/icons/outline/cpu.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+096 · 数据库线稿 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/database
+package/icons/outline/database.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+097 · Web界面 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/browser
+package/icons/outline/browser.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+098 · 系统看板 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/dashboard
+package/icons/outline/dashboard.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+099 · 评估报告 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/report-analytics
+package/icons/outline/report-analytics.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+100 · 详情列表 · Tabler Icons 3.59.0
+Paweł Kuna · Tabler Icons
+https://tabler.io/icons/icon/list-details
+package/icons/outline/list-details.svg
+
+
+MIT
+V3 · 为 Office 指定默认黑色，保留原路径与线宽 / V0 · 统一 XML 并清理编辑器属性
+
+119 · 砖墙与火焰防火墙 · Openclipart
+juanjo
+https://openclipart.org/detail/1919/firewall
+
+juanjo | Firewall | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+120 · 横向防火墙 · Openclipart
+dune73
+https://openclipart.org/detail/19159/firewall2d
+
+dune73 | Firewall-2D | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+121 · 红色设备防火墙 · Openclipart
+saisyukusanagi
+https://openclipart.org/detail/155089/firewall
+
+saisyukusanagi | Firewall | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+122 · 机架式硬件防火墙 · Openclipart
+Florian "adlerweb" Knodt · www.adlerweb.info
+https://openclipart.org/detail/304669/network-firewall
+
+adlerweb | Network Firewall | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+123 · 服务器机柜 · Openclipart
+ericlemerdy
+https://openclipart.org/detail/13677/servers
+
+ericlemerdy | Servers | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+124 · 数据库服务器 · Openclipart
+lyte
+https://openclipart.org/detail/163711/database-server
+
+lyte | database server | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+125 · 蓝色塔式主机 · Openclipart
+Anonymous
+https://openclipart.org/detail/13178/server
+
+Anonymous | server | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+126 · 灰色业务主机 · Openclipart
+saisyukusanagi
+https://openclipart.org/detail/155101/server
+
+saisyukusanagi | Server | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+127 · 服务器机架 · Openclipart
+Moini
+https://openclipart.org/detail/139525/server-rack
+
+Moini | Server rack | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+128 · Web服务器 · Openclipart
+cyberscooty
+https://openclipart.org/detail/171424/server-web
+
+cyberscooty | Server - web | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+129 · 三维路由器 · Openclipart
+Anonymous
+https://openclipart.org/detail/13145/router
+
+Anonymous | router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+131 · 加密锁 · Openclipart
+qwandor
+https://openclipart.org/detail/4005/padlock
+
+qwandor | Padlock | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+132 · 解密开锁 · Openclipart
+Anonymous
+https://openclipart.org/detail/33553/open-padlock
+
+Anonymous | open padlock | https://creativecommons.org/publicdomain/zero/1.0/
+页面提及 AJ、Bucketsofg、Cflm001。Commons 对应页亦标 CC0 https://commons.wikimedia.org/wiki/File:Open_Padlock.svg
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+133 · VPN网关 · Openclipart
+dexMilano
+https://openclipart.org/detail/27249/dexinfastructure
+layer1/g8726
+dexMilano | dex infastructure icons | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+134 · 立式硬件防火墙 · Openclipart
+dexMilano
+https://openclipart.org/detail/27249/dexinfastructure
+layer1/g3513
+dexMilano | dex infastructure icons | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+135 · 负载均衡器 · Openclipart
+dexMilano
+https://openclipart.org/detail/27249/dexinfastructure
+layer1/g3496
+dexMilano | dex infastructure icons | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+136 · 等距交换机 · Openclipart
+dexMilano
+https://openclipart.org/detail/27249/dexinfastructure
+layer1/g3279
+dexMilano | dex infastructure icons | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+137 · 等距路由器 · Openclipart
+dexMilano
+https://openclipart.org/detail/27249/dexinfastructure
+layer1/g3259
+dexMilano | dex infastructure icons | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+139 · 通话控制栏 · Openclipart
+anarres
+https://openclipart.org/detail/354705/video-call
+
+anarres | Video call | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+140 · 网络语音通话 · Openclipart
+Dustwin
+https://openclipart.org/detail/204393/voip-call-icon
+
+Dustwin | VOIP call icon | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 为兼容 WPS，将原音波蒙版改为裁剪路径并清理隐藏层 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+141 · 接听语音通话 · Openclipart
+Dustwin
+https://openclipart.org/detail/202310/phone-call-icon
+
+Dustwin | Phone Call Icon | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 为兼容 WPS，去除浏览器中不可见的蒙版与隐藏层 / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+142 · 语音服务器 · Openclipart
+guillermomagno
+https://openclipart.org/detail/203134/voip-server
+
+guillermomagno | VoIP Server | https://creativecommons.org/publicdomain/zero/1.0/
+VoIP图组合saisyukusanagi的服务器及Minduka的电话，分别登记 https://openclipart.org/detail/155101/server | https://openclipart.org/detail/185269/phone-icon-by-minduka-185269
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+143 · 网络电话 · Openclipart
+mark_starikov
+https://openclipart.org/detail/192858/voip-phone
+
+mark_starikov | VOIP phone | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+144 · IP 电话机 · Openclipart
+Anonymous
+https://openclipart.org/detail/12852/ip-phone
+
+Anonymous | ip phone | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+145 · 蓝牙耳麦 · Openclipart
+hatalar205
+https://openclipart.org/detail/169246/bluetooth-headset
+
+hatalar205 | bluetooth headset | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+147 · 地图定位分享 · Openclipart
+snodnipper
+https://openclipart.org/detail/177208/map-location
+
+snodnipper | Map Location | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+184 · 桌面麦克风 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/audio-input-microphone.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+185 · 视频摄像机 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/camera-video.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+186 · 相机 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/camera-photo.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+187 · 图片文件 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/mimetypes/image-x-generic.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+188 · 聊天对话 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/internet-group-chat.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+189 · 音频文件 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/mimetypes/audio-x-generic.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+190 · 视频文件 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/mimetypes/video-x-generic.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+191 · 远程共享文件夹 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/places/folder-remote.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+192 · 打开文件 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/document-open.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+193 · 下载到磁盘 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/document-save.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+194 · 磁盘存储 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/devices/drive-harddisk.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+195 · 互联网 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/internet-web-browser.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+196 · 转发消息 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/mail-forward.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+197 · 收到消息 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/mail-message-new.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+198 · 收发消息 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/mail-send-receive.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+199 · 锁定终端 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/system-lock-screen.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+200 · 日志检索 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/system-search.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+202 · 区间切分 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/actions/edit-cut.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+203 · 会话用户 · Tango 0.8.90
+Tango Desktop Project
+https://deb.debian.org/debian/pool/main/t/tango-icon-theme/
+tango-icon-theme-0.8.90/scalable/apps/system-users.svg
+
+
+Public Domain
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补视窗
+
+204 · 立方体三层交换机 · Openclipart
+owoc
+https://openclipart.org/detail/171277/layer-3-switch
+Openclipart #171277
+owoc | Layer 3 switch | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+205 · 网络测试仪 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L1-tester.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L1-tester.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+206 · 二层交换机 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L2.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L2.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+207 · 三层交换设备 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L3-box.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L3-box.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+208 · 用户侧接入设备 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L3-cpe.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L3-cpe.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+209 · 缓存节点 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-cache.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-cache.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+210 · 运营商级地址转换 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-cgn.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-cgn.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+211 · 串联式防火墙 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-firewall-inline.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-firewall-inline.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+212 · 网络安全设备 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-security.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L4-security.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+213 · 控制台服务器 · ShowNet Icons
+Interop Tokyo ShowNet NOC Team · Ekaki-san (pero-san)
+https://github.com/interop-tokyo-shownet/shownet-icons/blob/fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-console-server.svg
+shownet-icons-fd2cc01ad2b736160e72c66b3c629ac5870d1040/svg/L7-console-server.svg
+
+
+CC BY 4.0
+V3 · 将样式表展开为图形属性，保留原色和渐变，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+https://creativecommons.org/licenses/by/4.0/
+
+214 · 采集计时 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/clock-record/
+package/icons.json → icons.clock-record
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+215 · 时间事件 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/timeline-event/
+package/icons.json → icons.timeline-event
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+216 · 时间检索 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/clock-search/
+package/icons.json → icons.clock-search
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+217 · 过滤数据 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/filter/
+package/icons.json → icons.filter
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+218 · JSON格式 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/json/
+package/icons.json → icons.json
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+219 · CSV清单 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/file-type-csv/
+package/icons.json → icons.file-type-csv
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+220 · 区间交集 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/layers-intersect/
+package/icons.json → icons.layers-intersect
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+221 · 数据导入 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/database-import/
+package/icons.json → icons.database-import
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+222 · 数据导出 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/database-export/
+package/icons.json → icons.database-export
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+223 · 数据校验 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/database-check/
+package/icons.json → icons.database-check
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+224 · 记录检索 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/database-search/
+package/icons.json → icons.database-search
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+225 · 直方图符号 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/chart-histogram/
+package/icons.json → icons.chart-histogram
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+226 · 一对多关系 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/relation-one-to-many/
+package/icons.json → icons.relation-one-to-many
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+227 · 多对多关系 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/relation-many-to-many/
+package/icons.json → icons.relation-many-to-many
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+228 · 一对一关系 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/relation-one-to-one/
+package/icons.json → icons.relation-one-to-one
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+229 · 层级分支 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/hierarchy/
+package/icons.json → icons.hierarchy
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+230 · 全连接拓扑 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/topology-full/
+package/icons.json → icons.topology-full
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+231 · 总线拓扑 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/topology-bus/
+package/icons.json → icons.topology-bus
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+232 · 星形拓扑 · Tabler Icons · Iconify 1.2.53
+Paweł Kuna
+https://icon-sets.iconify.design/tabler/topology-star/
+package/icons.json → icons.topology-star
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #000000 / V0 · 统一 XML 并清理编辑器属性
+
+243 · 壁挂网络机柜 · Openclipart
+Lalitpatanpur
+https://openclipart.org/detail/129097/wallmounted-network-rack
+Openclipart #129097
+Lalitpatanpur | Wall-mounted Network Rack | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+244 · 单天线无线路由器 · Openclipart
+mystica
+https://openclipart.org/detail/16490/wireless-router
+Openclipart #16490
+mystica | Wireless Router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+245 · 三天线无线调制解调器 · Openclipart
+hatalar205
+https://openclipart.org/detail/195015/wireless-modem
+Openclipart #195015
+hatalar205 | wireless modem | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+246 · 无线路由与信号 · Openclipart
+cyberscooty
+https://openclipart.org/detail/171413/wireless-router
+Openclipart #171413
+cyberscooty | Wireless Router | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+248 · 多盘位机架服务器 · Openclipart
+jhnri4
+https://openclipart.org/detail/276787/4u-rack-server
+Openclipart #276787
+jhnri4 | 4U rack server | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+249 · 语音气泡 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/online-meeting.svg
+source/Communicate/online-meeting.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+250 · 语音呼叫 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/phone-call.svg
+source/Communicate/phone-call.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+251 · 视频呼叫 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/phone-video-call.svg
+source/Communicate/phone-video-call.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+252 · 接到来电 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/phone-incoming.svg
+source/Communicate/phone-incoming.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+253 · 拨出电话 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/phone-outgoing.svg
+source/Communicate/phone-outgoing.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+254 · 话筒开启 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Music/voice.svg
+source/Music/voice.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+255 · 话筒静音 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Music/voice-off.svg
+source/Music/voice-off.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+256 · 语音波形 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Music/voice-one.svg
+source/Music/voice-one.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+257 · 定位地点 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Travel/local.svg
+source/Travel/local.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+258 · 地图定位钉 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Travel/local-pin.svg
+source/Travel/local-pin.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+259 · 网络摄像头 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hardware/camera-one.svg
+source/Hardware/camera-one.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+260 · 通话听筒 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Telephone%20receiver/Color/telephone_receiver_color.svg
+assets/Telephone receiver/Color/telephone_receiver_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+261 · 录音麦克风 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Studio%20microphone/Color/studio_microphone_color.svg
+assets/Studio microphone/Color/studio_microphone_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+262 · 便携摄像机 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Video%20camera/Color/video_camera_color.svg
+assets/Video camera/Color/video_camera_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+263 · 头戴耳机 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Headphone/Color/headphone_color.svg
+assets/Headphone/Color/headphone_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+264 · 扬声器外放 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Speaker%20high%20volume/Color/speaker_high_volume_color.svg
+assets/Speaker high volume/Color/speaker_high_volume_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+265 · 扬声器静音 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Muted%20speaker/Color/muted_speaker_color.svg
+assets/Muted speaker/Color/muted_speaker_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+266 · 位置地图 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/World%20map/Color/world_map_color.svg
+assets/World map/Color/world_map_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+267 · 圆头图钉 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Round%20pushpin/Color/round_pushpin_color.svg
+assets/Round pushpin/Color/round_pushpin_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+268 · 指南针 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Compass/Color/compass_color.svg
+assets/Compass/Color/compass_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+280 · 添加文件 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/file-addition.svg
+source/Office/file-addition.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+281 · 文件完成 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/file-success.svg
+source/Office/file-success.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+282 · 文件保护 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/file-protection-one.svg
+source/Office/file-protection-one.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+283 · 云端存储 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hardware/cloud-storage.svg
+source/Hardware/cloud-storage.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+284 · 图片消息 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/picture.svg
+source/Office/picture.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+285 · 添加新图 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/add-picture.svg
+source/Office/add-picture.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+286 · 下载图片 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Office/down-picture.svg
+source/Office/down-picture.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+287 · 视频文件 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Music/video.svg
+source/Music/video.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+288 · 播放进度 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Music/playback-progress.svg
+source/Music/playback-progress.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+289 · 分类文件夹 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Card%20index%20dividers/Color/card_index_dividers_color.svg
+assets/Card index dividers/Color/card_index_dividers_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+290 · 打开文件夹 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Open%20file%20folder/Color/open_file_folder_color.svg
+assets/Open file folder/Color/open_file_folder_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+291 · 发件托盘 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Outbox%20tray/Color/outbox_tray_color.svg
+assets/Outbox tray/Color/outbox_tray_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+292 · 收件托盘 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Inbox%20tray/Color/inbox_tray_color.svg
+assets/Inbox tray/Color/inbox_tray_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+293 · 回形针附件 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Paperclip/Color/paperclip_color.svg
+assets/Paperclip/Color/paperclip_color.svg
+
+
+MIT
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+294 · 本地保存 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Floppy%20disk/Color/floppy_disk_color.svg
+assets/Floppy disk/Color/floppy_disk_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+295 · 风景图片 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Framed%20picture/Color/framed_picture_color.svg
+assets/Framed picture/Color/framed_picture_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+296 · 相机 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Camera/Color/camera_color.svg
+assets/Camera/Color/camera_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+297 · 视频帧 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Film%20frames/Color/film_frames_color.svg
+assets/Film frames/Color/film_frames_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+298 · 播放按钮 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Play%20button/Color/play_button_color.svg
+assets/Play button/Color/play_button_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+299 · 手指轻点 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/click-tap.svg
+source/Hands/click-tap.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+300 · 手指按压 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/press.svg
+source/Hands/press.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+301 · 水平拖动 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/hand-drag.svg
+source/Hands/hand-drag.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+302 · 手势缩放 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/zoom.svg
+source/Hands/zoom.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+303 · 手势刷新 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/reload.svg
+source/Hands/reload.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+304 · 右移手势 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Hands/move.svg
+source/Hands/move.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+305 · 处理芯片 · Openclipart
+pgbrandolin
+https://openclipart.org/detail/100867/generic-chip
+Openclipart #100867
+pgbrandolin | generic chip | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式、补长宽
+
+306 · 内存芯片 · Openclipart
+kuba
+https://openclipart.org/detail/335454/ram
+Openclipart #335454
+kuba | Ram | https://creativecommons.org/publicdomain/zero/1.0/
+kuba 提取 RAM，关联 gcastano 的 Working Memory，另记录组图 https://openclipart.org/detail/194608/working-memory
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、展开局部类样式
+
+308 · 黑屏触控手机 · Openclipart
+Maw
+https://openclipart.org/detail/172335/smartphone
+Openclipart #172335
+Maw | Smartphone | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+311 · 深色便携电脑 · Openclipart
+ericlemerdy
+https://openclipart.org/detail/13663/laptop
+Openclipart #13663
+ericlemerdy | laptop | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+312 · 银灰笔记本 · Openclipart
+mystica
+https://openclipart.org/detail/15413/laptop
+Openclipart #15413
+mystica | Laptop | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+313 · 蓝屏笔记本 · Openclipart
+metalmarious
+https://openclipart.org/detail/5012/laptop
+Openclipart #5012
+metalmarious | Laptop | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+316 · 绿色U盘 · Openclipart
+Keistutis
+https://openclipart.org/detail/191728/usb-flash
+Openclipart #191728
+Keistutis | USB flash | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+317 · 磁盘与磁头 · Openclipart
+Rob Fenwitch
+https://openclipart.org/detail/152407/open-disk-drive
+Openclipart #152407
+Rob_Fenwitch | Open Disk Drive | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+318 · 立式外接硬盘 · Openclipart
+lnasto
+https://openclipart.org/detail/171019/hard-drive-external
+Openclipart #171019
+lnasto | Hard Drive External | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+319 · 网络存储盘 · Openclipart
+m1981
+https://openclipart.org/detail/307422/network-drive-icon
+Openclipart #307422
+m1981 | Network drive icon | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+320 · 立体以太网卡 · Openclipart
+Fabuio
+https://openclipart.org/detail/217136/network-card-from-behind
+Openclipart #217136
+Fabuio | Network card from behind | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+321 · 网卡电路板 · Openclipart
+hubert@boesls.de
+https://openclipart.org/detail/97009/network-card
+Openclipart #97009
+hubert_boesls_de | Network Card | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+322 · 以太网插座 · Openclipart
+deusinvictus
+https://openclipart.org/detail/173567/rj-45-female
+Openclipart #173567
+deusinvictus | RJ 45 Female | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+323 · 网线与插座 · Openclipart
+Sev
+https://openclipart.org/detail/211394/ethernet-cable-and-socket
+Openclipart #211394
+Sev | Ethernet Cable and Socket | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+324 · 网线水晶头 · Openclipart
+palomaironique
+https://openclipart.org/detail/46759/ethernet-plug-network-straight-connector-rj45-lan
+Openclipart #46759
+palomaironique | Ethernet Plug Network Straight Connector RJ-45 LAN | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+325 · 立体网线母座 · Openclipart
+palomaironique
+https://openclipart.org/detail/46765/ethernet-network-connector-rj45-lan-female
+Openclipart #46765
+palomaironique | Ethernet Network Connector RJ-45 LAN Female | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+326 · 蓝色无线接入点 · Openclipart
+no_hope
+https://openclipart.org/detail/15868/wireless-access-point
+Openclipart #15868
+no_hope | Wireless access point | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽
+
+328 · 蜂窝网络信号 · Openclipart
+j4p4n
+https://openclipart.org/detail/301644/mobile-phone-signal
+Openclipart #301644
+j4p4n | Mobile Phone Signal | https://creativecommons.org/publicdomain/zero/1.0/
+
+CC0 1.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+335 · 智能手机 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/phone-24/
+package/icons.json → icons.phone-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+336 · 移动端与主机 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/phone-laptop-24/
+package/icons.json → icons.phone-laptop-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+337 · 笔记本电脑 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/laptop-24/
+package/icons.json → icons.laptop-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+338 · 用户会话 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/people-chat-24/
+package/icons.json → icons.people-chat-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+339 · 文本消息 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/chat-24/
+package/icons.json → icons.chat-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+340 · 多条消息 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/chat-multiple-24/
+package/icons.json → icons.chat-multiple-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+341 · 发送 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/send-24/
+package/icons.json → icons.send-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+342 · 定时发送 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/send-clock-24/
+package/icons.json → icons.send-clock-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+343 · 图片附件 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/image-24/
+package/icons.json → icons.image-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+344 · 拍照 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/camera-24/
+package/icons.json → icons.camera-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+345 · 视频通话 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/video-24/
+package/icons.json → icons.video-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+346 · 语音输入 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/mic-24/
+package/icons.json → icons.mic-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+347 · 通话耳机 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/headset-24/
+package/icons.json → icons.headset-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+348 · 头戴式耳机 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/headphones-24/
+package/icons.json → icons.headphones-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+349 · 用户资料 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/contact-card-24/
+package/icons.json → icons.contact-card-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+350 · 位置定位 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/location-ripple-24/
+package/icons.json → icons.location-ripple-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+351 · 应用列表 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/apps-list-24/
+package/icons.json → icons.apps-list-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+352 · 主页 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/home-24/
+package/icons.json → icons.home-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+353 · 联系人同步 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/people-sync-24/
+package/icons.json → icons.people-sync-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+354 · 文件夹 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/document-folder-24/
+package/icons.json → icons.document-folder-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+355 · 文本文件 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/document-text-24/
+package/icons.json → icons.document-text-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+357 · 应用切换 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Abstract/app-switch.svg
+source/Abstract/app-switch.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+358 · 应用列表 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Base/all-application.svg
+source/Base/all-application.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+359 · 返回首页 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Base/home.svg
+source/Base/home.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+360 · 浏览器窗口 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Others/browser.svg
+source/Others/browser.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+361 · 图文列表 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Edit/view-grid-list.svg
+source/Edit/view-grid-list.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+362 · 查看内容 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Base/preview-open.svg
+source/Base/preview-open.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+363 · 搜索入口 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Base/search.svg
+source/Base/search.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+364 · 用户头像 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Peoples/avatar.svg
+source/Peoples/avatar.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+365 · 上传个人头像 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Peoples/people-upload.svg
+source/Peoples/people-upload.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+366 · 编辑个人资料 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Peoples/edit-name.svg
+source/Peoples/edit-name.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+367 · 历史记录 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Time/history.svg
+source/Time/history.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+368 · 通讯录 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Peoples/address-book.svg
+source/Peoples/address-book.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+369 · 双方交互 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Peoples/user-to-user-transmission.svg
+source/Peoples/user-to-user-transmission.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+370 · 文字消息 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message.svg
+source/Communicate/message.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+371 · 未读消息 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-unread.svg
+source/Communicate/message-unread.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+372 · 消息保护 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-security.svg
+source/Communicate/message-security.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+373 · 私密消息 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-privacy.svg
+source/Communicate/message-privacy.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+374 · 搜索会话 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-search.svg
+source/Communicate/message-search.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+375 · 消息已发送 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-sent.svg
+source/Communicate/message-sent.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+376 · 消息失败 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/message-failed.svg
+source/Communicate/message-failed.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+377 · 共享入口 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Connect/share-one.svg
+source/Connect/share-one.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+378 · 转发箭头 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Edit/share-two.svg
+source/Edit/share-two.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+379 · 即时聊天 · IconPark
+ByteDance
+https://github.com/bytedance/IconPark/blob/8dc132da4c85671ba6a5962c87aa2bdafbf158e9/source/Communicate/communication.svg
+source/Communicate/communication.svg
+
+
+Apache-2.0
+V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性
+
+380 · 手机入口箭头 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mobile%20phone%20with%20arrow/Color/mobile_phone_with_arrow_color.svg
+assets/Mobile phone with arrow/Color/mobile_phone_with_arrow_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+381 · 手机应用桌面 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mobile%20phone/Color/mobile_phone_color.svg
+assets/Mobile phone/Color/mobile_phone_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+382 · 应用首页 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/House/Color/house_color.svg
+assets/House/Color/house_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+383 · 个人资料卡 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Identification%20card/Color/identification_card_color.svg
+assets/Identification card/Color/identification_card_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+384 · 个人头像 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bust%20in%20silhouette/Color/bust_in_silhouette_color.svg
+assets/Bust in silhouette/Color/bust_in_silhouette_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+385 · 双人头像 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Busts%20in%20silhouette/Color/busts_in_silhouette_color.svg
+assets/Busts in silhouette/Color/busts_in_silhouette_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+386 · 查找内容 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Magnifying%20glass%20tilted%20left/Color/magnifying_glass_tilted_left_color.svg
+assets/Magnifying glass tilted left/Color/magnifying_glass_tilted_left_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+387 · 消息提醒 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell/Color/bell_color.svg
+assets/Bell/Color/bell_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+388 · 免打扰 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Bell%20with%20slash/Color/bell_with_slash_color.svg
+assets/Bell with slash/Color/bell_with_slash_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+389 · 便笺 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Memo/Color/memo_color.svg
+assets/Memo/Color/memo_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+390 · 计时表 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Stopwatch/Color/stopwatch_color.svg
+assets/Stopwatch/Color/stopwatch_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+391 · 文字输入 · Microsoft Fluent Emoji Color
+Microsoft Corporation
+https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Keyboard/Color/keyboard_color.svg
+assets/Keyboard/Color/keyboard_color.svg
+
+
+MIT
+V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性
+
+392 · 域名解析 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/dns/
+package/icons.json → icons.dns
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+393 · IP地址 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/ip/
+package/icons.json → icons.ip
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+394 · 代理节点 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/proxy/
+package/icons.json → icons.proxy
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+395 · 接口调用 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/api/
+package/icons.json → icons.api
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+396 · 分支连接 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/endpoints-connected/
+package/icons.json → icons.endpoints-connected
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+397 · 数据保护 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/secure-data/
+package/icons.json → icons.secure-data
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+398 · 端点接收 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/connection--receive.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+399 · 端点发送 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/connection--send.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+400 · 双向连接 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/connection--two-way.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+401 · 域名解析服务 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/dns-services.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+402 · 二进制数据保护 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/encryption.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+403 · 接口网关 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/gateway--api.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+404 · 安全网关符号 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/gateway--security.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+405 · VPN 接入网关 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/gateway--vpn.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+406 · 网络负载均衡器 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/load-balancer--network.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+407 · 覆盖网络 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/network--overlay.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+408 · 公共网络 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/network--public.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+409 · 网络时间协议 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/network-time-protocol.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+410 · 专用网络符号 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/private-network.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+411 · 远程终端连接 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/remote-connection.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+412 · 无线接入路由 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/router--wifi.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+413 · 域名解析服务器 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/server--dns.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+414 · 代理服务器 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/server--proxy.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+415 · TCP-IP 网络服务 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/tcp-ip-service.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+416 · VPN 加密连接 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/vpn--connection.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+417 · 无线网络控制器 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/wifi--controller.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+418 · 安全无线连接 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/wifi--secure.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+419 · 无线网桥 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/wifi-bridge.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+420 · 应用互联 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/connect--applications.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+421 · 多终端接入云端 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/connected--nodes--to--the--cloud.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+422 · 内容分发网络 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/content-delivery-network.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+423 · 公网加密通信 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/global--security.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+424 · 双端请求与应答 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/networking--04.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+425 · 端到端专用网络 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/private--network--03.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+426 · 安全网关线稿 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/secure--gateway.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+427 · 无线调制解调器 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/wireless--modem.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+428 · 蜂窝网络基站 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/cell-tower-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+429 · 闭锁状态 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/lock-key-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+430 · 开锁状态 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/lock-key-open-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+431 · 移动用户识别卡 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/sim-card-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+432 · 无线接入 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/wifi-24/
+package/icons.json → icons.wifi-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+433 · 无线连接异常 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/wifi-warning-24/
+package/icons.json → icons.wifi-warning-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+434 · 互联网 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/globe-24/
+package/icons.json → icons.globe-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+435 · 网络防护 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/globe-shield-24/
+package/icons.json → icons.globe-shield-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+436 · 加密防护 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/lock-shield-24/
+package/icons.json → icons.lock-shield-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+437 · 上锁 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/lock-closed-24/
+package/icons.json → icons.lock-closed-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+438 · 加密文件 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/document-lock-24/
+package/icons.json → icons.document-lock-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+439 · 身份验证 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/person-key-24/
+package/icons.json → icons.person-key-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+440 · 证书 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/certificate-24/
+package/icons.json → icons.certificate-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+441 · 云服务 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/cloud-24/
+package/icons.json → icons.cloud-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+442 · 证书校验 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/certificate--check.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+443 · 云端监测面板 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/cloud--monitoring.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+444 · 数字身份 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/digital--identity.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+445 · 端到端监测 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/end-to-end--monitoring.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+446 · 入侵防御设备 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/intrusion-prevention.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+447 · 网络接口 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/network-interface.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+448 · 输入端口 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/port--input.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+449 · 输出端口 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/port--output.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+450 · 追踪日志 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/trace.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+451 · 双因素认证 · IBM Carbon Icons
+IBM Corp.
+https://www.npmjs.com/package/@carbon/icons/v/11.94.0
+package/svg/32/two-factor-authentication.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+452 · 匿名用户群 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/anonymous--users.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+453 · 数据隐私密钥 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/data--privacy--key.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+454 · 受保护的数据存储 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/data--security.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+455 · 终端防护 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/endpoint--protection.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+456 · 防火墙流向 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/firewall.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+457 · 身份核验 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/identity--trust--assessment.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+458 · 外部密钥存储 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/keystores--external.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+459 · 链路观测点 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/monitor.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+460 · 网络流量汇聚 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/network--traffic.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+461 · 多链路可观测性 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/observability--02.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+462 · 加密保护层 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/security--03.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+463 · 服务器机柜线稿 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/server--rack.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+464 · 存储区域网络 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/storage--area-networks.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+465 · 统一终端管理 · IBM Carbon Pictograms
+IBM Corp.
+https://www.npmjs.com/package/@carbon/pictograms/v/12.90.0
+package/svg/unify--endpoint--management.svg
+
+
+Apache-2.0
+V3 · 固定蓝色填充 #315E81，保留原路径，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+466 · 字段可见 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/eye-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+467 · 字段不可见 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/eye-slash-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+468 · 受保护的采集文件 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/file-lock-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+469 · 文件查找 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/file-magnifying-glass-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+470 · 身份凭据卡 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/identification-card-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+471 · 密钥双色图 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/key-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+472 · 处理速率仪表 · Phosphor Icons
+Phosphor Icons
+https://www.npmjs.com/package/@phosphor-icons/core/v/2.1.1
+package/assets/duotone/speedometer-duotone.svg
+
+
+MIT
+V3 · 固定蓝色填充 #315E81，保留原路径与透明度，按 viewBox 显式标注尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+473 · 数据采集 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-collection/
+package/icons.json → icons.data-collection
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+474 · 样本集 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-set/
+package/icons.json → icons.data-set
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+475 · 加密数据集 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-set-encryption/
+package/icons.json → icons.data-set-encryption
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+476 · 结构化数据 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-structured/
+package/icons.json → icons.data-structured
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+477 · 非结构化数据 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-unstructured/
+package/icons.json → icons.data-unstructured
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+478 · 类别数据 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-categorical/
+package/icons.json → icons.data-categorical
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+479 · 数据字典 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-dictionary/
+package/icons.json → icons.data-dictionary
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+480 · 数据核验 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-check/
+package/icons.json → icons.data-check
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+481 · 错误记录 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-error/
+package/icons.json → icons.data-error
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+482 · 缺失数据告警 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/missing-data-warning/
+package/icons.json → icons.missing-data-warning
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+483 · 格式转换 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-format/
+package/icons.json → icons.data-format
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+484 · 数据表 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-table/
+package/icons.json → icons.data-table
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+485 · 数据处理 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-refinery/
+package/icons.json → icons.data-refinery
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+486 · 数据关联 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-connected/
+package/icons.json → icons.data-connected
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+487 · 数据查看 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-view/
+package/icons.json → icons.data-view
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+488 · 单项标注 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/tag/
+package/icons.json → icons.tag
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+489 · 筛选 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/filter/
+package/icons.json → icons.filter
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+490 · 变换流程 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/transform-pipeline/
+package/icons.json → icons.transform-pipeline
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+491 · 数据流 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/flow-stream/
+package/icons.json → icons.flow-stream
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+492 · 流程分支 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/flow-branch/
+package/icons.json → icons.flow-branch
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+493 · 流程合并 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/flow-merge/
+package/icons.json → icons.flow-merge
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+494 · 顺序处理 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/flow-sequence/
+package/icons.json → icons.flow-sequence
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+495 · 深层神经网络 · CV GFX ML Icons
+tovacinni
+https://github.com/tovacinni/cv-gfx-ml-icons/blob/75bc108cd5777b96d702449d871e9067642c75b0/deepneuralnetwork.svg
+deepneuralnetwork.svg
+
+
+CC0 1.0
+V3 · 展开样式并设置显示尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+496 · 前馈神经网络 · CV GFX ML Icons
+tovacinni
+https://github.com/tovacinni/cv-gfx-ml-icons/blob/75bc108cd5777b96d702449d871e9067642c75b0/neuralnetwork.svg
+neuralnetwork.svg
+
+
+CC0 1.0
+V3 · 展开样式并设置显示尺寸 / V0 · 统一 XML 并清理编辑器属性
+
+497 · 神经网络 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/neural-network/
+package/icons.json → icons.neural-network
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+498 · 模式集合 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/patterns/
+package/icons.json → icons.patterns
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+499 · 状态比较 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/compare-states/
+package/icons.json → icons.compare-states
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+500 · 数据挖掘 · EOS Icons · Iconify 1.2.4
+SUSE UX/UI team
+https://icon-sets.iconify.design/eos-icons/data-mining/
+package/icons.json → icons.data-mining
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+501 · 机器学习模型 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/machine-learning-model/
+package/icons.json → icons.machine-learning-model
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+502 · 构建模型 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/model-builder/
+package/icons.json → icons.model-builder
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+503 · 模型调优 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/model-tuned/
+package/icons.json → icons.model-tuned
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+504 · 保存模型 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/save-model/
+package/icons.json → icons.save-model
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+505 · 类别划分 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/classification/
+package/icons.json → icons.classification
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+506 · 分类分组 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/classification-groups/
+package/icons.json → icons.classification-groups
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+507 · 特征选择 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/feature-picker/
+package/icons.json → icons.feature-picker
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+508 · 矩阵 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/matrix/
+package/icons.json → icons.matrix
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+509 · 多层表征 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/layers/
+package/icons.json → icons.layers
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+510 · 数学映射 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/function-math/
+package/icons.json → icons.function-math
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+511 · 循环计算 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/loop/
+package/icons.json → icons.loop
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+512 · 规则检验 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/rule-data-quality/
+package/icons.json → icons.rule-data-quality
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+513 · 阈值 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/threshold/
+package/icons.json → icons.threshold
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+514 · 决策树 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/decision-tree/
+package/icons.json → icons.decision-tree
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+515 · 支持向量机 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/support-vector-machine/
+package/icons.json → icons.support-vector-machine
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+516 · 逻辑回归 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/chart-logistic-regression/
+package/icons.json → icons.chart-logistic-regression
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+517 · 关系网络 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/chart-network/
+package/icons.json → icons.chart-network
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+518 · 网络节点图 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/network-3/
+package/icons.json → icons.network-3
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+519 · 网络连接图 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/network-4/
+package/icons.json → icons.network-4
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+520 · 流程连接 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/flow-connection/
+package/icons.json → icons.flow-connection
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+521 · 节点汇合 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/join-node/
+package/icons.json → icons.join-node
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+522 · 节点合并 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/merge-node/
+package/icons.json → icons.merge-node
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+523 · 树形结构 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/tree-view/
+package/icons.json → icons.tree-view
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+524 · 数据库 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/database-24/
+package/icons.json → icons.database-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+525 · 计时 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/clock-24/
+package/icons.json → icons.clock-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+526 · 回放历史 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/history-24/
+package/icons.json → icons.history-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+527 · 时间记录 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/calendar-clock-24/
+package/icons.json → icons.calendar-clock-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+528 · 任务清单 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/clipboard-task-24/
+package/icons.json → icons.clipboard-task-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+529 · 程序脚本 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/code-block-24/
+package/icons.json → icons.code-block-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+530 · 记录表格 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/table-24/
+package/icons.json → icons.table-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+531 · 性能仪表 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/gauge-24/
+package/icons.json → icons.gauge-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+532 · 评估面板 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/chart-multiple-24/
+package/icons.json → icons.chart-multiple-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+533 · 散点图符号 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/data-scatter-24/
+package/icons.json → icons.data-scatter-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+534 · 折线图符号 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/data-line-24/
+package/icons.json → icons.data-line-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+535 · 配置管理 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/settings-24/
+package/icons.json → icons.settings-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+536 · 告警 · Fluent UI System Color · Iconify 1.2.21
+Microsoft Corporation
+https://icon-sets.iconify.design/fluent-color/alert-24/
+package/icons.json → icons.alert-24
+
+
+MIT
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布 / V0 · 统一 XML 并清理编辑器属性
+
+544 · 耗时统计 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/timer/
+package/icons.json → icons.timer
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+545 · 数据回放 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-player/
+package/icons.json → icons.data-player
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+546 · 查询 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/query/
+package/icons.json → icons.query
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+547 · 查询队列 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/query-queue/
+package/icons.json → icons.query-queue
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+548 · 数据报告 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/report-data/
+package/icons.json → icons.report-data
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+549 · 推断结果 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/ai-results/
+package/icons.json → icons.ai-results
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+550 · 备份数据 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/data-backup/
+package/icons.json → icons.data-backup
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+551 · 热力分布符号 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/heat-map-02/
+package/icons.json → icons.heat-map-02
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+552 · 散点矩阵符号 · IBM Carbon · Iconify 1.2.30
+IBM
+https://icon-sets.iconify.design/carbon/scatter-matrix/
+package/icons.json → icons.scatter-matrix
+
+
+Apache-2.0
+V3 · 从版本包 icons.json 提取独立 SVG，沿用原画布，将 currentColor 固定为 #203442 / V0 · 统一 XML 并清理编辑器属性
+
+licenses/CC-BY-4.0.txt
+Attribution 4.0 International
+
+=======================================================================
+
+Creative Commons Corporation ("Creative Commons") is not a law firm and
+does not provide legal services or legal advice. Distribution of
+Creative Commons public licenses does not create a lawyer-client or
+other relationship. Creative Commons makes its licenses and related
+information available on an "as-is" basis. Creative Commons gives no
+warranties regarding its licenses, any material licensed under their
+terms and conditions, or any related information. Creative Commons
+disclaims all liability for damages resulting from their use to the
+fullest extent possible.
+
+Using Creative Commons Public Licenses
+
+Creative Commons public licenses provide a standard set of terms and
+conditions that creators and other rights holders may use to share
+original works of authorship and other material subject to copyright
+and certain other rights specified in the public license below. The
+following considerations are for informational purposes only, are not
+exhaustive, and do not form part of our licenses.
+
+     Considerations for licensors: Our public licenses are
+     intended for use by those authorized to give the public
+     permission to use material in ways otherwise restricted by
+     copyright and certain other rights. Our licenses are
+     irrevocable. Licensors should read and understand the terms
+     and conditions of the license they choose before applying it.
+     Licensors should also secure all rights necessary before
+     applying our licenses so that the public can reuse the
+     material as expected. Licensors should clearly mark any
+     material not subject to the license. This includes other CC-
+     licensed material, or material used under an exception or
+     limitation to copyright. More considerations for licensors:
+    wiki.creativecommons.org/Considerations_for_licensors
+
+     Considerations for the public: By using one of our public
+     licenses, a licensor grants the public permission to use the
+     licensed material under specified terms and conditions. If
+     the licensor's permission is not necessary for any reason--for
+     example, because of any applicable exception or limitation to
+     copyright--then that use is not regulated by the license. Our
+     licenses grant only permissions under copyright and certain
+     other rights that a licensor has authority to grant. Use of
+     the licensed material may still be restricted for other
+     reasons, including because others have copyright or other
+     rights in the material. A licensor may make special requests,
+     such as asking that all changes be marked or described.
+     Although not required by our licenses, you are encouraged to
+     respect those requests where reasonable. More considerations
+     for the public:
+    wiki.creativecommons.org/Considerations_for_licensees
+
+=======================================================================
+
+Creative Commons Attribution 4.0 International Public License
+
+By exercising the Licensed Rights (defined below), You accept and agree
+to be bound by the terms and conditions of this Creative Commons
+Attribution 4.0 International Public License ("Public License"). To the
+extent this Public License may be interpreted as a contract, You are
+granted the Licensed Rights in consideration of Your acceptance of
+these terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the
+Licensed Material available under these terms and conditions.
+
+
+Section 1 -- Definitions.
+
+  a. Adapted Material means material subject to Copyright and Similar
+     Rights that is derived from or based upon the Licensed Material
+     and in which the Licensed Material is translated, altered,
+     arranged, transformed, or otherwise modified in a manner requiring
+     permission under the Copyright and Similar Rights held by the
+     Licensor. For purposes of this Public License, where the Licensed
+     Material is a musical work, performance, or sound recording,
+     Adapted Material is always produced where the Licensed Material is
+     synched in timed relation with a moving image.
+
+  b. Adapter's License means the license You apply to Your Copyright
+     and Similar Rights in Your contributions to Adapted Material in
+     accordance with the terms and conditions of this Public License.
+
+  c. Copyright and Similar Rights means copyright and/or similar rights
+     closely related to copyright including, without limitation,
+     performance, broadcast, sound recording, and Sui Generis Database
+     Rights, without regard to how the rights are labeled or
+     categorized. For purposes of this Public License, the rights
+     specified in Section 2(b)(1)-(2) are not Copyright and Similar
+     Rights.
+
+  d. Effective Technological Measures means those measures that, in the
+     absence of proper authority, may not be circumvented under laws
+     fulfilling obligations under Article 11 of the WIPO Copyright
+     Treaty adopted on December 20, 1996, and/or similar international
+     agreements.
+
+  e. Exceptions and Limitations means fair use, fair dealing, and/or
+     any other exception or limitation to Copyright and Similar Rights
+     that applies to Your use of the Licensed Material.
+
+  f. Licensed Material means the artistic or literary work, database,
+     or other material to which the Licensor applied this Public
+     License.
+
+  g. Licensed Rights means the rights granted to You subject to the
+     terms and conditions of this Public License, which are limited to
+     all Copyright and Similar Rights that apply to Your use of the
+     Licensed Material and that the Licensor has authority to license.
+
+  h. Licensor means the individual(s) or entity(ies) granting rights
+     under this Public License.
+
+  i. Share means to provide material to the public by any means or
+     process that requires permission under the Licensed Rights, such
+     as reproduction, public display, public performance, distribution,
+     dissemination, communication, or importation, and to make material
+     available to the public including in ways that members of the
+     public may access the material from a place and at a time
+     individually chosen by them.
+
+  j. Sui Generis Database Rights means rights other than copyright
+     resulting from Directive 96/9/EC of the European Parliament and of
+     the Council of 11 March 1996 on the legal protection of databases,
+     as amended and/or succeeded, as well as other essentially
+     equivalent rights anywhere in the world.
+
+  k. You means the individual or entity exercising the Licensed Rights
+     under this Public License. Your has a corresponding meaning.
+
+
+Section 2 -- Scope.
+
+  a. License grant.
+
+       1. Subject to the terms and conditions of this Public License,
+          the Licensor hereby grants You a worldwide, royalty-free,
+          non-sublicensable, non-exclusive, irrevocable license to
+          exercise the Licensed Rights in the Licensed Material to:
+
+            a. reproduce and Share the Licensed Material, in whole or
+               in part; and
+
+            b. produce, reproduce, and Share Adapted Material.
+
+       2. Exceptions and Limitations. For the avoidance of doubt, where
+          Exceptions and Limitations apply to Your use, this Public
+          License does not apply, and You do not need to comply with
+          its terms and conditions.
+
+       3. Term. The term of this Public License is specified in Section
+          6(a).
+
+       4. Media and formats; technical modifications allowed. The
+          Licensor authorizes You to exercise the Licensed Rights in
+          all media and formats whether now known or hereafter created,
+          and to make technical modifications necessary to do so. The
+          Licensor waives and/or agrees not to assert any right or
+          authority to forbid You from making technical modifications
+          necessary to exercise the Licensed Rights, including
+          technical modifications necessary to circumvent Effective
+          Technological Measures. For purposes of this Public License,
+          simply making modifications authorized by this Section 2(a)
+          (4) never produces Adapted Material.
+
+       5. Downstream recipients.
+
+            a. Offer from the Licensor -- Licensed Material. Every
+               recipient of the Licensed Material automatically
+               receives an offer from the Licensor to exercise the
+               Licensed Rights under the terms and conditions of this
+               Public License.
+
+            b. No downstream restrictions. You may not offer or impose
+               any additional or different terms or conditions on, or
+               apply any Effective Technological Measures to, the
+               Licensed Material if doing so restricts exercise of the
+               Licensed Rights by any recipient of the Licensed
+               Material.
+
+       6. No endorsement. Nothing in this Public License constitutes or
+          may be construed as permission to assert or imply that You
+          are, or that Your use of the Licensed Material is, connected
+          with, or sponsored, endorsed, or granted official status by,
+          the Licensor or others designated to receive attribution as
+          provided in Section 3(a)(1)(A)(i).
+
+  b. Other rights.
+
+       1. Moral rights, such as the right of integrity, are not
+          licensed under this Public License, nor are publicity,
+          privacy, and/or other similar personality rights; however, to
+          the extent possible, the Licensor waives and/or agrees not to
+          assert any such rights held by the Licensor to the limited
+          extent necessary to allow You to exercise the Licensed
+          Rights, but not otherwise.
+
+       2. Patent and trademark rights are not licensed under this
+          Public License.
+
+       3. To the extent possible, the Licensor waives any right to
+          collect royalties from You for the exercise of the Licensed
+          Rights, whether directly or through a collecting society
+          under any voluntary or waivable statutory or compulsory
+          licensing scheme. In all other cases the Licensor expressly
+          reserves any right to collect such royalties.
+
+
+Section 3 -- License Conditions.
+
+Your exercise of the Licensed Rights is expressly made subject to the
+following conditions.
+
+  a. Attribution.
+
+       1. If You Share the Licensed Material (including in modified
+          form), You must:
+
+            a. retain the following if it is supplied by the Licensor
+               with the Licensed Material:
+
+                 i. identification of the creator(s) of the Licensed
+                    Material and any others designated to receive
+                    attribution, in any reasonable manner requested by
+                    the Licensor (including by pseudonym if
+                    designated);
+
+                ii. a copyright notice;
+
+               iii. a notice that refers to this Public License;
+
+                iv. a notice that refers to the disclaimer of
+                    warranties;
+
+                 v. a URI or hyperlink to the Licensed Material to the
+                    extent reasonably practicable;
+
+            b. indicate if You modified the Licensed Material and
+               retain an indication of any previous modifications; and
+
+            c. indicate the Licensed Material is licensed under this
+               Public License, and include the text of, or the URI or
+               hyperlink to, this Public License.
+
+       2. You may satisfy the conditions in Section 3(a)(1) in any
+          reasonable manner based on the medium, means, and context in
+          which You Share the Licensed Material. For example, it may be
+          reasonable to satisfy the conditions by providing a URI or
+          hyperlink to a resource that includes the required
+          information.
+
+       3. If requested by the Licensor, You must remove any of the
+          information required by Section 3(a)(1)(A) to the extent
+          reasonably practicable.
+
+       4. If You Share Adapted Material You produce, the Adapter's
+          License You apply must not prevent recipients of the Adapted
+          Material from complying with this Public License.
+
+
+Section 4 -- Sui Generis Database Rights.
+
+Where the Licensed Rights include Sui Generis Database Rights that
+apply to Your use of the Licensed Material:
+
+  a. for the avoidance of doubt, Section 2(a)(1) grants You the right
+     to extract, reuse, reproduce, and Share all or a substantial
+     portion of the contents of the database;
+
+  b. if You include all or a substantial portion of the database
+     contents in a database in which You have Sui Generis Database
+     Rights, then the database in which You have Sui Generis Database
+     Rights (but not its individual contents) is Adapted Material; and
+
+  c. You must comply with the conditions in Section 3(a) if You Share
+     all or a substantial portion of the contents of the database.
+
+For the avoidance of doubt, this Section 4 supplements and does not
+replace Your obligations under this Public License where the Licensed
+Rights include other Copyright and Similar Rights.
+
+
+Section 5 -- Disclaimer of Warranties and Limitation of Liability.
+
+  a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
+     EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
+     AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
+     ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
+     IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
+     WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
+     PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
+     ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
+     KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
+     ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
+
+  b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
+     TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
+     NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
+     INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
+     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
+     USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
+     ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
+     DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
+     IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
+
+  c. The disclaimer of warranties and limitation of liability provided
+     above shall be interpreted in a manner that, to the extent
+     possible, most closely approximates an absolute disclaimer and
+     waiver of all liability.
+
+
+Section 6 -- Term and Termination.
+
+  a. This Public License applies for the term of the Copyright and
+     Similar Rights licensed here. However, if You fail to comply with
+     this Public License, then Your rights under this Public License
+     terminate automatically.
+
+  b. Where Your right to use the Licensed Material has terminated under
+     Section 6(a), it reinstates:
+
+       1. automatically as of the date the violation is cured, provided
+          it is cured within 30 days of Your discovery of the
+          violation; or
+
+       2. upon express reinstatement by the Licensor.
+
+     For the avoidance of doubt, this Section 6(b) does not affect any
+     right the Licensor may have to seek remedies for Your violations
+     of this Public License.
+
+  c. For the avoidance of doubt, the Licensor may also offer the
+     Licensed Material under separate terms or conditions or stop
+     distributing the Licensed Material at any time; however, doing so
+     will not terminate this Public License.
+
+  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
+     License.
+
+
+Section 7 -- Other Terms and Conditions.
+
+  a. The Licensor shall not be bound by any additional or different
+     terms or conditions communicated by You unless expressly agreed.
+
+  b. Any arrangements, understandings, or agreements regarding the
+     Licensed Material not stated herein are separate from and
+     independent of the terms and conditions of this Public License.
+
+
+Section 8 -- Interpretation.
+
+  a. For the avoidance of doubt, this Public License does not, and
+     shall not be interpreted to, reduce, limit, restrict, or impose
+     conditions on any use of the Licensed Material that could lawfully
+     be made without permission under this Public License.
+
+  b. To the extent possible, if any provision of this Public License is
+     deemed unenforceable, it shall be automatically reformed to the
+     minimum extent necessary to make it enforceable. If the provision
+     cannot be reformed, it shall be severed from this Public License
+     without affecting the enforceability of the remaining terms and
+     conditions.
+
+  c. No term or condition of this Public License will be waived and no
+     failure to comply consented to unless expressly agreed to by the
+     Licensor.
+
+  d. Nothing in this Public License constitutes or may be interpreted
+     as a limitation upon, or waiver of, any privileges and immunities
+     that apply to the Licensor or You, including from the legal
+     processes of any jurisdiction or authority.
+
+
+=======================================================================
+
+Creative Commons is not a party to its public
+licenses. Notwithstanding, Creative Commons may elect to apply one of
+its public licenses to material it publishes and in those instances
+will be considered the “Licensor.” The text of the Creative Commons
+public licenses is dedicated to the public domain under the CC0 Public
+Domain Dedication. Except for the limited purpose of indicating that
+material is shared under a Creative Commons public license or as
+otherwise permitted by the Creative Commons policies published at
+creativecommons.org/policies, Creative Commons does not authorize the
+use of the trademark "Creative Commons" or any other trademark or logo
+of Creative Commons without its prior written consent including,
+without limitation, in connection with any unauthorized modifications
+to any of its public licenses or any other arrangements,
+understandings, or agreements concerning use of licensed material. For
+the avoidance of doubt, this paragraph does not form part of the
+public licenses.
+
+Creative Commons may be contacted at creativecommons.org.
+
+
+
+licenses/CC0-1.0.txt
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+    HEREUNDER.
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator
+and subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for
+the purpose of contributing to a commons of creative, cultural and
+scientific works ("Commons") that the public can reliably and without fear
+of later claims of infringement build upon, modify, incorporate in other
+works, reuse and redistribute as freely as possible in any form whatsoever
+and for any purposes, including without limitation commercial purposes.
+These owners may contribute to the Commons to promote the ideal of a free
+culture and the further production of creative, cultural and scientific
+works, or to gain reputation or greater distribution for their Work in
+part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any
+expectation of additional consideration or compensation, the person
+associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+is an owner of Copyright and Related Rights in the Work, voluntarily
+elects to apply CC0 to the Work and publicly distribute the Work under its
+terms, with knowledge of his or her Copyright and Related Rights in the
+Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be
+protected by copyright and related or neighboring rights ("Copyright and
+Related Rights"). Copyright and Related Rights include, but are not
+limited to, the following:
+
+  i. the right to reproduce, adapt, distribute, perform, display,
+     communicate, and translate a Work;
+ ii. moral rights retained by the original author(s) and/or performer(s);
+iii. publicity and privacy rights pertaining to a person's image or
+     likeness depicted in a Work;
+ iv. rights protecting against unfair competition in regards to a Work,
+     subject to the limitations in paragraph 4(a), below;
+  v. rights protecting the extraction, dissemination, use and reuse of data
+     in a Work;
+ vi. database rights (such as those arising under Directive 96/9/EC of the
+     European Parliament and of the Council of 11 March 1996 on the legal
+     protection of databases, and under any national implementation
+     thereof, including any amended or successor version of such
+     directive); and
+vii. other similar, equivalent or corresponding rights throughout the
+     world based on applicable law or treaty, and any national
+     implementations thereof.
+
+2. Waiver. To the greatest extent permitted by, but not in contravention
+of, applicable law, Affirmer hereby overtly, fully, permanently,
+irrevocably and unconditionally waives, abandons, and surrenders all of
+Affirmer's Copyright and Related Rights and associated claims and causes
+of action, whether now known or unknown (including existing as well as
+future claims and causes of action), in the Work (i) in all territories
+worldwide, (ii) for the maximum duration provided by applicable law or
+treaty (including future time extensions), (iii) in any current or future
+medium and for any number of copies, and (iv) for any purpose whatsoever,
+including without limitation commercial, advertising or promotional
+purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+member of the public at large and to the detriment of Affirmer's heirs and
+successors, fully intending that such Waiver shall not be subject to
+revocation, rescission, cancellation, termination, or any other legal or
+equitable action to disrupt the quiet enjoyment of the Work by the public
+as contemplated by Affirmer's express Statement of Purpose.
+
+3. Public License Fallback. Should any part of the Waiver for any reason
+be judged legally invalid or ineffective under applicable law, then the
+Waiver shall be preserved to the maximum extent permitted taking into
+account Affirmer's express Statement of Purpose. In addition, to the
+extent the Waiver is so judged Affirmer hereby grants to each affected
+person a royalty-free, non transferable, non sublicensable, non exclusive,
+irrevocable and unconditional license to exercise Affirmer's Copyright and
+Related Rights in the Work (i) in all territories worldwide, (ii) for the
+maximum duration provided by applicable law or treaty (including future
+time extensions), (iii) in any current or future medium and for any number
+of copies, and (iv) for any purpose whatsoever, including without
+limitation commercial, advertising or promotional purposes (the
+"License"). The License shall be deemed effective as of the date CC0 was
+applied by Affirmer to the Work. Should any part of the License for any
+reason be judged legally invalid or ineffective under applicable law, such
+partial invalidity or ineffectiveness shall not invalidate the remainder
+of the License, and in such case Affirmer hereby affirms that he or she
+will not (i) exercise any of his or her remaining Copyright and Related
+Rights in the Work or (ii) assert any associated claims and causes of
+action with respect to the Work, in either case contrary to Affirmer's
+express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+
+ a. No trademark or patent rights held by Affirmer are waived, abandoned,
+    surrendered, licensed or otherwise affected by this document.
+ b. Affirmer offers the Work as-is and makes no representations or
+    warranties of any kind concerning the Work, express, implied,
+    statutory or otherwise, including without limitation warranties of
+    title, merchantability, fitness for a particular purpose, non
+    infringement, or the absence of latent or other defects, accuracy, or
+    the present or absence of errors, whether or not discoverable, all to
+    the greatest extent permissible under applicable law.
+ c. Affirmer disclaims responsibility for clearing rights of other persons
+    that may apply to the Work or any use thereof, including without
+    limitation any person's Copyright and Related Rights in the Work.
+    Further, Affirmer disclaims responsibility for obtaining any necessary
+    consents, permissions or other rights required for any use of the
+    Work.
+ d. Affirmer understands and acknowledges that Creative Commons is not a
+    party to this document and has no duty or obligation with respect to
+    this CC0 or use of the Work.
+
+
+licenses/Carbon-LICENSE.txt
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "{}"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright 2015 IBM Corp.
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+licenses/EOS-MIT.txt
+MIT License
+
+Copyright (c) 2020 SUSE Software Solutions Germany GmbH
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+licenses/Fluent-MIT.txt
+MIT License
+
+Copyright (c) 2020 Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+licenses/FluentEmoji-MIT.txt
+    MIT License
+
+    Copyright (c) Microsoft Corporation.
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE
+
+
+licenses/IBM-Carbon-Apache-2.0.txt
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "{}"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright 2015 IBM Corp.
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+licenses/IconPark-Apache-2.0.txt
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright 2019-present Bytedance Inc.
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+
+licenses/ML-CC0.txt
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+    HEREUNDER.
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator
+and subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for
+the purpose of contributing to a commons of creative, cultural and
+scientific works ("Commons") that the public can reliably and without fear
+of later claims of infringement build upon, modify, incorporate in other
+works, reuse and redistribute as freely as possible in any form whatsoever
+and for any purposes, including without limitation commercial purposes.
+These owners may contribute to the Commons to promote the ideal of a free
+culture and the further production of creative, cultural and scientific
+works, or to gain reputation or greater distribution for their Work in
+part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any
+expectation of additional consideration or compensation, the person
+associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+is an owner of Copyright and Related Rights in the Work, voluntarily
+elects to apply CC0 to the Work and publicly distribute the Work under its
+terms, with knowledge of his or her Copyright and Related Rights in the
+Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be
+protected by copyright and related or neighboring rights ("Copyright and
+Related Rights"). Copyright and Related Rights include, but are not
+limited to, the following:
+
+  i. the right to reproduce, adapt, distribute, perform, display,
+     communicate, and translate a Work;
+ ii. moral rights retained by the original author(s) and/or performer(s);
+iii. publicity and privacy rights pertaining to a person's image or
+     likeness depicted in a Work;
+ iv. rights protecting against unfair competition in regards to a Work,
+     subject to the limitations in paragraph 4(a), below;
+  v. rights protecting the extraction, dissemination, use and reuse of data
+     in a Work;
+ vi. database rights (such as those arising under Directive 96/9/EC of the
+     European Parliament and of the Council of 11 March 1996 on the legal
+     protection of databases, and under any national implementation
+     thereof, including any amended or successor version of such
+     directive); and
+vii. other similar, equivalent or corresponding rights throughout the
+     world based on applicable law or treaty, and any national
+     implementations thereof.
+
+2. Waiver. To the greatest extent permitted by, but not in contravention
+of, applicable law, Affirmer hereby overtly, fully, permanently,
+irrevocably and unconditionally waives, abandons, and surrenders all of
+Affirmer's Copyright and Related Rights and associated claims and causes
+of action, whether now known or unknown (including existing as well as
+future claims and causes of action), in the Work (i) in all territories
+worldwide, (ii) for the maximum duration provided by applicable law or
+treaty (including future time extensions), (iii) in any current or future
+medium and for any number of copies, and (iv) for any purpose whatsoever,
+including without limitation commercial, advertising or promotional
+purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+member of the public at large and to the detriment of Affirmer's heirs and
+successors, fully intending that such Waiver shall not be subject to
+revocation, rescission, cancellation, termination, or any other legal or
+equitable action to disrupt the quiet enjoyment of the Work by the public
+as contemplated by Affirmer's express Statement of Purpose.
+
+3. Public License Fallback. Should any part of the Waiver for any reason
+be judged legally invalid or ineffective under applicable law, then the
+Waiver shall be preserved to the maximum extent permitted taking into
+account Affirmer's express Statement of Purpose. In addition, to the
+extent the Waiver is so judged Affirmer hereby grants to each affected
+person a royalty-free, non transferable, non sublicensable, non exclusive,
+irrevocable and unconditional license to exercise Affirmer's Copyright and
+Related Rights in the Work (i) in all territories worldwide, (ii) for the
+maximum duration provided by applicable law or treaty (including future
+time extensions), (iii) in any current or future medium and for any number
+of copies, and (iv) for any purpose whatsoever, including without
+limitation commercial, advertising or promotional purposes (the
+"License"). The License shall be deemed effective as of the date CC0 was
+applied by Affirmer to the Work. Should any part of the License for any
+reason be judged legally invalid or ineffective under applicable law, such
+partial invalidity or ineffectiveness shall not invalidate the remainder
+of the License, and in such case Affirmer hereby affirms that he or she
+will not (i) exercise any of his or her remaining Copyright and Related
+Rights in the Work or (ii) assert any associated claims and causes of
+action with respect to the Work, in either case contrary to Affirmer's
+express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+
+ a. No trademark or patent rights held by Affirmer are waived, abandoned,
+    surrendered, licensed or otherwise affected by this document.
+ b. Affirmer offers the Work as-is and makes no representations or
+    warranties of any kind concerning the Work, express, implied,
+    statutory or otherwise, including without limitation warranties of
+    title, merchantability, fitness for a particular purpose, non
+    infringement, or the absence of latent or other defects, accuracy, or
+    the present or absence of errors, whether or not discoverable, all to
+    the greatest extent permissible under applicable law.
+ c. Affirmer disclaims responsibility for clearing rights of other persons
+    that may apply to the Work or any use thereof, including without
+    limitation any person's Copyright and Related Rights in the Work.
+    Further, Affirmer disclaims responsibility for obtaining any necessary
+    consents, permissions or other rights required for any use of the
+    Work.
+ d. Affirmer understands and acknowledges that Creative Commons is not a
+    party to this document and has no duty or obligation with respect to
+    this CC0 or use of the Work.
+
+
+licenses/Phosphor-MIT.txt
+MIT License
+
+Copyright (c) 2023 Phosphor Icons
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+licenses/ShowNet-LICENSE.txt
+ShowNet Icons (c) by 2025 Interop Tokyo ShowNet NOC Team
+
+ShowNet Icons is licensed under a
+Creative Commons Attribution 4.0 International License.
+
+You should have received a copy of the license along with this
+work. If not, see <https://creativecommons.org/licenses/by/4.0/>.
+
+licenses/Tabler-MIT.txt
+MIT License
+
+Copyright (c) 2020-2026 Paweł Kuna
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+licenses/Tango-AUTHORS.txt
+Ulisse Perusin <uli.peru@gmail.com>
+Steven Garrity <sgarrity@silverorange.com>
+Lapo Calamandrei <calamandrei@gmail.com>
+Ryan Collier <rcollier@novell.com>
+Rodney Dawes <dobey@novell.com>
+Andreas Nilsson <nisses.mail@home.se>
+Tuomas Kuosmanen <tigert@tigert.com>
+Garrett LeSage <garrett@novell.com>
+Jakub Steiner <jimmac@novell.com>
+
+
+licenses/Tango-COPYING.txt
+The icons in this repository are herefore released into the Public Domain.

@@ -1,0 +1,64 @@
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg3973" viewBox="0 0 121.88 94.625" version="1.1" width="121.88" height="94.625">
+  <!-- 322 | deusinvictus | https://openclipart.org/detail/173567/rj-45-female | CC0 1.0 | V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽 --><g id="layer1" transform="translate(-314.07 -485.06)">
+    <g id="g3824" transform="translate(256.16 417.12)">
+      <rect id="rect3822" style="stroke:#0a0a0a;stroke-linecap:square;stroke-width:4;fill:#ffffff" rx="4.5139" ry="4.5139" height="90.625" width="117.88" y="69.931" x="59.896"/>
+      <g id="g3807">
+        <g id="g3791">
+          <path id="rect3787" d="m73.958 75.66h89.41c2.3083 0 4.1667 1.8583 4.1667 4.1667l0.00028 52.653h-21.742v9.414h-8.694l0.00004 12.586h-36.871l-0.00004-12.586h-8.694v-9.414h-21.742l-0.000336-52.653c-0.000011-2.3083 1.8583-4.1667 4.1667-4.1667z" style="stroke:#0a0a0a;stroke-linecap:square;stroke-width:2.5;fill:#dcdcdc"/>
+          <g id="g3777" transform="translate(-.36789)">
+            <rect id="rect2987" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="80.556"/>
+            <rect id="rect3757" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="153.6"/>
+            <rect id="rect3765" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="132.73"/>
+            <rect id="rect3767" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="122.3"/>
+            <rect id="rect3769" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="111.86"/>
+            <rect id="rect3771" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="101.43"/>
+            <rect id="rect3773" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="90.991"/>
+            <rect id="rect3775" style="stroke:#191919;stroke-linecap:square;fill:#666666" height="22.786" width="3.9062" y="75.747" x="143.17"/>
+          </g>
+        </g>
+        <rect id="rect3803" style="stroke:#0a0a0a;stroke-linecap:square;stroke-width:2;fill:#1dfe0a" height="13.889" width="17.101" y="137.03" x="69.542"/>
+        <rect id="rect3805" style="stroke:#0a0a0a;stroke-linecap:square;stroke-width:2;fill:#ffd10a" height="13.889" width="17.101" y="137.03" x="150.68"/>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>RJ 45 Female</dc:title>
+        <dc:date>2012-12-05T10:52:37</dc:date>
+        <dc:description>A female RJ 45 ethernet port</dc:description>
+        <dc:source>https://openclipart.org/detail/173567/rj-45-female-by-deusinvictus-173567</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>deusinvictus</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Cat 5</rdf:li>
+            <rdf:li>Cat 6</rdf:li>
+            <rdf:li>Cat V</rdf:li>
+            <rdf:li>Cat VI</rdf:li>
+            <rdf:li>Ethernet</rdf:li>
+            <rdf:li>RJ 45</rdf:li>
+            <rdf:li>RJ45</rdf:li>
+            <rdf:li>port</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

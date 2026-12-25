@@ -1,0 +1,7 @@
+# quickjs-ng provides the quickjs module, including wheels for newer CPython.
+quickjs-ng==0.18.0.2
+PyMuPDF>=1.24.3,<2
+Pillow>=10,<14
+numpy>=1.24,<3
+defusedxml>=0.7.1,<1
+python-pptx>=1.0.2,<2

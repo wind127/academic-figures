@@ -1,0 +1,60 @@
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg3222" viewBox="0 0 137.61 71.903" version="1.0" width="137.61" height="71.903">
+  <!-- 006 | rgtaylor_csc | https://openclipart.org/detail/17669 | CC0 1.0 | V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽 --><defs id="defs3224">
+    <linearGradient id="linearGradient4961" y2="608.25" xlink:href="#linearGradient4477" gradientUnits="userSpaceOnUse" x2="465.3" gradientTransform="matrix(.99277 0 0 1.0002 22.701 -8.1604)" y1="608.25" x1="577.98"/>
+    <linearGradient id="linearGradient4477">
+      <stop id="stop4479" style="stop-color:#99df59" offset="0"/>
+      <stop id="stop4481" style="stop-color:#1c830a" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4959" y2="584.94" xlink:href="#linearGradient4477" gradientUnits="userSpaceOnUse" x2="563.6" y1="577.03" x1="487.86"/>
+    <filter id="filter5494" height="1.3535" width="1.1934" y="-.17674" x="-.096695">
+      <feGaussianBlur id="feGaussianBlur5496" stdDeviation="2.698568"/>
+    </filter>
+  </defs>
+  <g id="layer1" transform="translate(-40.51 -44.577)">
+    <g id="g4950" transform="translate(-418.41 -513.01)">
+      <path id="path4535" d="m340.02 470.51l43.19-2.64-41.94-35.54-37.95 9.96 4.79 20.88 31.91 7.34z" style="opacity:.51064;filter:url(#filter5494);fill-rule:evenodd;fill:#252c4a" transform="matrix(1.1763 0 0 1.1778 102.13 75.328)"/>
+      <path id="path4462" style="stroke-linejoin:round;stroke:#000000;stroke-linecap:round;stroke-width:2.355;fill:url(#linearGradient4959)" d="m576.82 584.94a54.782 18.126 0 1 1 -109.56 0 54.782 18.126 0 1 1 109.56 0z" transform="translate(18.529 -8.0562)"/>
+      <path id="path4474" style="fill-rule:evenodd;stroke:#000000;stroke-width:2.2919;fill:url(#linearGradient4961)" d="m594.56 607.91l0.8-31.43c-8.54 25.79-102.65 21.76-109.58 0l0.8 32.23c15.2 15.04 81.58 25.25 107.98-0.8z"/>
+      <path id="path4499" style="fill-rule:evenodd;stroke:#000000;stroke-width:1.1344px;fill:#faf7f7" d="m540.34 571.55l8.11 3.13 13.64-6.57 4.66 3.23 1.94-7.71-16.44-0.06 5.92 2.4-17.83 5.58z"/>
+      <path id="path4501" style="fill-rule:evenodd;stroke:#000000;stroke-width:1.1344px;fill:#faf7f7" d="m537.4 580.39l-8.92-3.32-12.82 6.38-4.66-3.24-1.94 7.71 16.44 0.07-5.92-2.41 17.82-5.19z"/>
+      <path id="path4503" style="fill-rule:evenodd;stroke:#000000;stroke-width:1.1344px;fill:#faf7f7" d="m574.13 585.75l-8.11 3.13-13.63-6.57-4.67 3.23-1.93-7.7 16.43-0.07-5.92 2.4 17.83 5.58z"/>
+      <path id="path4505" style="fill-rule:evenodd;stroke:#000000;stroke-width:1.1344px;fill:#faf7f7" d="m506.61 566.31l8.11-3.13 13.64 6.57 4.66-3.23 1.94 7.71-16.44 0.07 5.92-2.41-17.83-5.58z"/>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>net_router</dc:title>
+        <dc:date>2008-07-08T17:55:16</dc:date>
+        <dc:description>stylized network symbol for router</dc:description>
+        <dc:source>https://openclipart.org/detail/17669/net_router-by-rgtaylor_csc</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>rgtaylor_csc</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>network</rdf:li>
+            <rdf:li>symbol</rdf:li>
+            <rdf:li>technology</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

@@ -1,0 +1,1142 @@
+{
+ "W": 820,
+ "H": 418,
+ "links": [
+  {
+   "id": "before-c0-0",
+   "keys": [
+    "before-cat-cat"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Cat",
+    "value": 84
+   },
+   "xy": [
+    122,
+    91
+   ],
+   "group": [
+    "before",
+    "before-c0-0"
+   ]
+  },
+  {
+   "id": "before-c0-1",
+   "keys": [
+    "before-cat-dog"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Dog",
+    "value": 10
+   },
+   "xy": [
+    218,
+    91
+   ],
+   "group": [
+    "before",
+    "before-c0-1"
+   ]
+  },
+  {
+   "id": "before-c0-2",
+   "keys": [
+    "before-cat-fox"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Fox",
+    "value": 6
+   },
+   "xy": [
+    314,
+    91
+   ],
+   "group": [
+    "before",
+    "before-c0-2"
+   ]
+  },
+  {
+   "id": "before-c1-0",
+   "keys": [
+    "before-dog-cat"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Cat",
+    "value": 4
+   },
+   "xy": [
+    122,
+    167
+   ],
+   "group": [
+    "before",
+    "before-c1-0"
+   ]
+  },
+  {
+   "id": "before-c1-1",
+   "keys": [
+    "before-dog-dog"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Dog",
+    "value": 78
+   },
+   "xy": [
+    218,
+    167
+   ],
+   "group": [
+    "before",
+    "before-c1-1"
+   ]
+  },
+  {
+   "id": "before-c1-2",
+   "keys": [
+    "before-dog-fox"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Fox",
+    "value": 18
+   },
+   "xy": [
+    314,
+    167
+   ],
+   "group": [
+    "before",
+    "before-c1-2"
+   ]
+  },
+  {
+   "id": "before-c2-0",
+   "keys": [
+    "before-fox-cat"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Cat",
+    "value": 8
+   },
+   "xy": [
+    122,
+    243
+   ],
+   "group": [
+    "before",
+    "before-c2-0"
+   ]
+  },
+  {
+   "id": "before-c2-1",
+   "keys": [
+    "before-fox-dog"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Dog",
+    "value": 28
+   },
+   "xy": [
+    218,
+    243
+   ],
+   "group": [
+    "before",
+    "before-c2-1"
+   ]
+  },
+  {
+   "id": "before-c2-2",
+   "keys": [
+    "before-fox-fox"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Fox",
+    "value": 64
+   },
+   "xy": [
+    314,
+    243
+   ],
+   "group": [
+    "before",
+    "before-c2-2"
+   ]
+  },
+  {
+   "id": "before-cat-cat-percent",
+   "keys": [
+    "before-cat-cat",
+    "before-cat-dog",
+    "before-cat-fox"
+   ],
+   "value": {
+    "numerator": "before-cat-cat",
+    "denominator": 200
+   },
+   "xy": [
+    122,
+    91
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-cat-dog-percent",
+   "keys": [
+    "before-cat-cat",
+    "before-cat-dog",
+    "before-cat-fox"
+   ],
+   "value": {
+    "numerator": "before-cat-dog",
+    "denominator": 200
+   },
+   "xy": [
+    218,
+    91
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-cat-fox-percent",
+   "keys": [
+    "before-cat-cat",
+    "before-cat-dog",
+    "before-cat-fox"
+   ],
+   "value": {
+    "numerator": "before-cat-fox",
+    "denominator": 200
+   },
+   "xy": [
+    314,
+    91
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-dog-cat-percent",
+   "keys": [
+    "before-dog-cat",
+    "before-dog-dog",
+    "before-dog-fox"
+   ],
+   "value": {
+    "numerator": "before-dog-cat",
+    "denominator": 200
+   },
+   "xy": [
+    122,
+    167
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-dog-dog-percent",
+   "keys": [
+    "before-dog-cat",
+    "before-dog-dog",
+    "before-dog-fox"
+   ],
+   "value": {
+    "numerator": "before-dog-dog",
+    "denominator": 200
+   },
+   "xy": [
+    218,
+    167
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-dog-fox-percent",
+   "keys": [
+    "before-dog-cat",
+    "before-dog-dog",
+    "before-dog-fox"
+   ],
+   "value": {
+    "numerator": "before-dog-fox",
+    "denominator": 200
+   },
+   "xy": [
+    314,
+    167
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-fox-cat-percent",
+   "keys": [
+    "before-fox-cat",
+    "before-fox-dog",
+    "before-fox-fox"
+   ],
+   "value": {
+    "numerator": "before-fox-cat",
+    "denominator": 200
+   },
+   "xy": [
+    122,
+    243
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-fox-dog-percent",
+   "keys": [
+    "before-fox-cat",
+    "before-fox-dog",
+    "before-fox-fox"
+   ],
+   "value": {
+    "numerator": "before-fox-dog",
+    "denominator": 200
+   },
+   "xy": [
+    218,
+    243
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "before-fox-fox-percent",
+   "keys": [
+    "before-fox-cat",
+    "before-fox-dog",
+    "before-fox-fox"
+   ],
+   "value": {
+    "numerator": "before-fox-fox",
+    "denominator": 200
+   },
+   "xy": [
+    314,
+    243
+   ],
+   "group": [
+    "before-labels"
+   ]
+  },
+  {
+   "id": "after-c0-0",
+   "keys": [
+    "after-cat-cat"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Cat",
+    "value": 82
+   },
+   "xy": [
+    500,
+    91
+   ],
+   "group": [
+    "after",
+    "after-c0-0"
+   ]
+  },
+  {
+   "id": "after-c0-1",
+   "keys": [
+    "after-cat-dog"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Dog",
+    "value": 11
+   },
+   "xy": [
+    596,
+    91
+   ],
+   "group": [
+    "after",
+    "after-c0-1"
+   ]
+  },
+  {
+   "id": "after-c0-2",
+   "keys": [
+    "after-cat-fox"
+   ],
+   "value": {
+    "row": "Cat",
+    "col": "Fox",
+    "value": 7
+   },
+   "xy": [
+    692,
+    91
+   ],
+   "group": [
+    "after",
+    "after-c0-2"
+   ]
+  },
+  {
+   "id": "after-c1-0",
+   "keys": [
+    "after-dog-cat"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Cat",
+    "value": 3
+   },
+   "xy": [
+    500,
+    167
+   ],
+   "group": [
+    "after",
+    "after-c1-0"
+   ]
+  },
+  {
+   "id": "after-c1-1",
+   "keys": [
+    "after-dog-dog"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Dog",
+    "value": 81
+   },
+   "xy": [
+    596,
+    167
+   ],
+   "group": [
+    "after",
+    "after-c1-1"
+   ]
+  },
+  {
+   "id": "after-c1-2",
+   "keys": [
+    "after-dog-fox"
+   ],
+   "value": {
+    "row": "Dog",
+    "col": "Fox",
+    "value": 16
+   },
+   "xy": [
+    692,
+    167
+   ],
+   "group": [
+    "after",
+    "after-c1-2"
+   ]
+  },
+  {
+   "id": "after-c2-0",
+   "keys": [
+    "after-fox-cat"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Cat",
+    "value": 6
+   },
+   "xy": [
+    500,
+    243
+   ],
+   "group": [
+    "after",
+    "after-c2-0"
+   ]
+  },
+  {
+   "id": "after-c2-1",
+   "keys": [
+    "after-fox-dog"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Dog",
+    "value": 8
+   },
+   "xy": [
+    596,
+    243
+   ],
+   "group": [
+    "after",
+    "after-c2-1"
+   ]
+  },
+  {
+   "id": "after-c2-2",
+   "keys": [
+    "after-fox-fox"
+   ],
+   "value": {
+    "row": "Fox",
+    "col": "Fox",
+    "value": 86
+   },
+   "xy": [
+    692,
+    243
+   ],
+   "group": [
+    "after",
+    "after-c2-2"
+   ]
+  },
+  {
+   "id": "after-cat-cat-percent",
+   "keys": [
+    "after-cat-cat",
+    "after-cat-dog",
+    "after-cat-fox"
+   ],
+   "value": {
+    "numerator": "after-cat-cat",
+    "denominator": 200
+   },
+   "xy": [
+    500,
+    91
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-cat-dog-percent",
+   "keys": [
+    "after-cat-cat",
+    "after-cat-dog",
+    "after-cat-fox"
+   ],
+   "value": {
+    "numerator": "after-cat-dog",
+    "denominator": 200
+   },
+   "xy": [
+    596,
+    91
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-cat-fox-percent",
+   "keys": [
+    "after-cat-cat",
+    "after-cat-dog",
+    "after-cat-fox"
+   ],
+   "value": {
+    "numerator": "after-cat-fox",
+    "denominator": 200
+   },
+   "xy": [
+    692,
+    91
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-dog-cat-percent",
+   "keys": [
+    "after-dog-cat",
+    "after-dog-dog",
+    "after-dog-fox"
+   ],
+   "value": {
+    "numerator": "after-dog-cat",
+    "denominator": 200
+   },
+   "xy": [
+    500,
+    167
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-dog-dog-percent",
+   "keys": [
+    "after-dog-cat",
+    "after-dog-dog",
+    "after-dog-fox"
+   ],
+   "value": {
+    "numerator": "after-dog-dog",
+    "denominator": 200
+   },
+   "xy": [
+    596,
+    167
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-dog-fox-percent",
+   "keys": [
+    "after-dog-cat",
+    "after-dog-dog",
+    "after-dog-fox"
+   ],
+   "value": {
+    "numerator": "after-dog-fox",
+    "denominator": 200
+   },
+   "xy": [
+    692,
+    167
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-fox-cat-percent",
+   "keys": [
+    "after-fox-cat",
+    "after-fox-dog",
+    "after-fox-fox"
+   ],
+   "value": {
+    "numerator": "after-fox-cat",
+    "denominator": 200
+   },
+   "xy": [
+    500,
+    243
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-fox-dog-percent",
+   "keys": [
+    "after-fox-cat",
+    "after-fox-dog",
+    "after-fox-fox"
+   ],
+   "value": {
+    "numerator": "after-fox-dog",
+    "denominator": 200
+   },
+   "xy": [
+    596,
+    243
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "after-fox-fox-percent",
+   "keys": [
+    "after-fox-cat",
+    "after-fox-dog",
+    "after-fox-fox"
+   ],
+   "value": {
+    "numerator": "after-fox-fox",
+    "denominator": 200
+   },
+   "xy": [
+    692,
+    243
+   ],
+   "group": [
+    "after-labels"
+   ]
+  },
+  {
+   "id": "comparison",
+   "keys": [
+    "before-fox-cat",
+    "before-fox-dog",
+    "before-fox-fox",
+    "after-fox-cat",
+    "after-fox-dog",
+    "after-fox-fox"
+   ],
+   "value": {
+    "before": 28,
+    "after": 8
+   },
+   "xy": [
+    590,
+    358
+   ],
+   "group": [
+    "comparison"
+   ]
+  }
+ ],
+ "used": [],
+ "width_mm": 182.0,
+ "height_mm": 92.7756,
+ "source": {
+  "data.csv": "f9442e421f3905b44b09affcaf893382b7c85352bcde338153a25285b00ea42e"
+ },
+ "recipe_sha256": "ffa14afb4ad29dcb545c19feee771e28a8deda4434008d3ea2809145261181b4",
+ "outside": [],
+ "overlap": [],
+ "rows": [
+  [
+   "text",
+   "Before",
+   150.98712158203125,
+   10.810232162475586,
+   214.75274658203125,
+   32.81023025512695,
+   ""
+  ],
+  [
+   "text",
+   "Cat",
+   31.7490291595459,
+   68.33566284179688,
+   55.1440315246582,
+   84.33566284179688,
+   "before"
+  ],
+  [
+   "text",
+   "Dog",
+   27.74903106689453,
+   132.08847045898438,
+   54.155277252197266,
+   148.08848571777344,
+   "before"
+  ],
+  [
+   "text",
+   "Fox",
+   30.15528106689453,
+   195.84129333496094,
+   54.94828414916992,
+   211.84129333496094,
+   "before"
+  ],
+  [
+   "text",
+   "Cat",
+   91.13691711425781,
+   240.6774444580078,
+   114.53192901611328,
+   256.67742919921875,
+   "before"
+  ],
+  [
+   "text",
+   "Dog",
+   169.66680908203125,
+   240.6774444580078,
+   196.07305908203125,
+   256.67742919921875,
+   "before"
+  ],
+  [
+   "text",
+   "Fox",
+   251.39979553222656,
+   240.6774444580078,
+   276.19281005859375,
+   256.67742919921875,
+   "before"
+  ],
+  [
+   "text",
+   "Predicted class",
+   134.08087158203125,
+   260.8370361328125,
+   231.65899658203125,
+   276.8370361328125,
+   "before"
+  ],
+  [
+   "text",
+   "Actual",
+   13.155281066894531,
+   22.0595645904541,
+   54.155277252197266,
+   38.05956268310547,
+   "before"
+  ],
+  [
+   "text",
+   "84%",
+   84.71504211425781,
+   66.33566284179688,
+   120.3027114868164,
+   86.33566284179688,
+   "before-labels"
+  ],
+  [
+   "text",
+   "10%",
+   165.24493408203125,
+   66.33566284179688,
+   200.83261108398438,
+   86.33566284179688,
+   "before-labels"
+  ],
+  [
+   "text",
+   "6%",
+   250.67324829101562,
+   66.33566284179688,
+   276.46710205078125,
+   86.33566284179688,
+   "before-labels"
+  ],
+  [
+   "text",
+   "4%",
+   88.61348724365234,
+   130.08848571777344,
+   115.4073257446289,
+   150.08848571777344,
+   "before-labels"
+  ],
+  [
+   "text",
+   "78%",
+   165.24493408203125,
+   130.08848571777344,
+   200.83261108398438,
+   150.08848571777344,
+   "before-labels"
+  ],
+  [
+   "text",
+   "18%",
+   245.77481079101562,
+   130.08848571777344,
+   281.36248779296875,
+   150.08848571777344,
+   "before-labels"
+  ],
+  [
+   "text",
+   "8%",
+   89.61348724365234,
+   193.84130859375,
+   115.4073257446289,
+   213.84130859375,
+   "before-labels"
+  ],
+  [
+   "text",
+   "28%",
+   165.24493408203125,
+   193.84130859375,
+   200.49493408203125,
+   213.84130859375,
+   "before-labels"
+  ],
+  [
+   "text",
+   "64%",
+   245.77481079101562,
+   193.84130859375,
+   281.36248779296875,
+   213.84130859375,
+   "before-labels"
+  ],
+  [
+   "text",
+   "After",
+   475.46417236328125,
+   10.810232162475586,
+   524.6036376953125,
+   32.81023025512695,
+   ""
+  ],
+  [
+   "text",
+   "Cat",
+   348.8354187011719,
+   68.33566284179688,
+   372.23040771484375,
+   84.33566284179688,
+   "after"
+  ],
+  [
+   "text",
+   "Dog",
+   344.8354187011719,
+   132.08847045898438,
+   371.2416687011719,
+   148.08848571777344,
+   "after"
+  ],
+  [
+   "text",
+   "Fox",
+   347.2416687011719,
+   195.84129333496094,
+   372.03466796875,
+   211.84129333496094,
+   "after"
+  ],
+  [
+   "text",
+   "Cat",
+   408.22332763671875,
+   240.6774444580078,
+   431.61834716796875,
+   256.67742919921875,
+   "after"
+  ],
+  [
+   "text",
+   "Dog",
+   486.7532043457031,
+   240.6774444580078,
+   513.159423828125,
+   256.67742919921875,
+   "after"
+  ],
+  [
+   "text",
+   "Fox",
+   568.4862060546875,
+   240.6774444580078,
+   593.2791748046875,
+   256.67742919921875,
+   "after"
+  ],
+  [
+   "text",
+   "Predicted class",
+   451.1672668457031,
+   260.8370361328125,
+   548.7454223632812,
+   276.8370361328125,
+   "after"
+  ],
+  [
+   "text",
+   "Actual",
+   330.24163818359375,
+   22.0595645904541,
+   371.2416687011719,
+   38.05956268310547,
+   "after"
+  ],
+  [
+   "text",
+   "0",
+   646.6705932617188,
+   227.71771240234375,
+   654.6862182617188,
+   243.7177276611328,
+   "after"
+  ],
+  [
+   "text",
+   "25",
+   646.6705932617188,
+   179.90310668945312,
+   662.6862182617188,
+   195.90310668945312,
+   "after"
+  ],
+  [
+   "text",
+   "50",
+   646.6705932617188,
+   132.08847045898438,
+   662.6862182617188,
+   148.08848571777344,
+   "after"
+  ],
+  [
+   "text",
+   "75",
+   646.6705932617188,
+   84.27387237548828,
+   662.6862182617188,
+   100.27388000488281,
+   "after"
+  ],
+  [
+   "text",
+   "100",
+   646.6705932617188,
+   36.459259033203125,
+   670.6862182617188,
+   52.459259033203125,
+   "after"
+  ],
+  [
+   "text",
+   "%",
+   632.2708740234375,
+   19.179628372192383,
+   645.0677490234375,
+   35.179630279541016,
+   "after"
+  ],
+  [
+   "text",
+   "82%",
+   401.80145263671875,
+   66.33566284179688,
+   437.3891296386719,
+   86.33566284179688,
+   "after-labels"
+  ],
+  [
+   "text",
+   "11%",
+   482.97979736328125,
+   66.33566284179688,
+   517.260498046875,
+   86.33566284179688,
+   "after-labels"
+  ],
+  [
+   "text",
+   "7%",
+   567.7596435546875,
+   66.33566284179688,
+   593.553466796875,
+   86.33566284179688,
+   "after-labels"
+  ],
+  [
+   "text",
+   "3%",
+   406.69989013671875,
+   130.08848571777344,
+   432.4936828613281,
+   150.08848571777344,
+   "after-labels"
+  ],
+  [
+   "text",
+   "81%",
+   482.33135986328125,
+   130.08848571777344,
+   517.9190673828125,
+   150.08848571777344,
+   "after-labels"
+  ],
+  [
+   "text",
+   "16%",
+   562.8612060546875,
+   130.08848571777344,
+   598.4488525390625,
+   150.08848571777344,
+   "after-labels"
+  ],
+  [
+   "text",
+   "6%",
+   406.69989013671875,
+   193.84130859375,
+   432.4936828613281,
+   213.84130859375,
+   "after-labels"
+  ],
+  [
+   "text",
+   "8%",
+   487.2297668457031,
+   193.84130859375,
+   512.682861328125,
+   213.84130859375,
+   "after-labels"
+  ],
+  [
+   "text",
+   "86%",
+   562.8612060546875,
+   193.84130859375,
+   598.4488525390625,
+   213.84130859375,
+   "after-labels"
+  ],
+  [
+   "text",
+   "Foxes misclassified as dogs",
+   156.02664184570312,
+   290.30938720703125,
+   394.0707702636719,
+   310.30938720703125,
+   "comparison"
+  ],
+  [
+   "text",
+   "28%",
+   429.47052001953125,
+   289.8093566894531,
+   468.0798645019531,
+   310.8093566894531,
+   "comparison"
+  ],
+  [
+   "text",
+   "8%",
+   522.6053466796875,
+   289.8093566894531,
+   550.4959716796875,
+   310.8093566894531,
+   "comparison"
+  ],
+  [
+   "text",
+   "Synthetic data   ·   200 cases per class   ·   Each row sums to 100%",
+   157.8203125,
+   323.0080871582031,
+   530.095947265625,
+   338.0080871582031,
+   ""
+  ]
+ ],
+ "outputs": {
+  "figure.pdf": "293d90c19154f5ebd6bf60c9fe4bbb84fbdae151b362c080f070f805b77bbe82",
+  "figure.svg": "6d3ca6fd85a1bfa2268279cf042edeb35d73da15ecbb1cd4a25ea91b5c967981",
+  "figure.png": "8f4a5b384e93dc260043e462717812c71ff88dcb2e9f1123821f6a2d39fb67b1"
+ }
+}

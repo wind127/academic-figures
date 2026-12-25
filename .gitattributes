@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.png binary
+*.pdf binary
+*.pptx binary
+*.csv -text
+skills/academic-figures/assets/** -text -whitespace

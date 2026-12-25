@@ -1,0 +1,64 @@
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg2" viewBox="0 0 331.09 426.4" version="1.0" width="331.09" height="426.4">
+  <!-- 318 | lnasto | https://openclipart.org/detail/171019/hard-drive-external | CC0 1.0 | V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽 --><defs id="defs4">
+    <radialGradient id="radialGradient3209" gradientUnits="userSpaceOnUse" cy="579.85" cx="392.72" gradientTransform="matrix(.11310 0 1.4187e-8 3.0131 368.51 -1157.2)" r="124.15">
+      <stop id="stop3205" style="stop-color:#ececec" offset="0"/>
+      <stop id="stop3207" style="stop-color:#ececec;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient3228" y2="437.84" gradientUnits="userSpaceOnUse" x2="416.43" gradientTransform="translate(20.203 10.102)" y1="380.22" x1="415.62">
+      <stop id="stop3224" style="stop-color:#666666" offset="0"/>
+      <stop id="stop3226" style="stop-color:#666666;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <filter id="filter3286" height="1.4555" width="1.122" y="-.22775" x="-0.061">
+      <feGaussianBlur id="feGaussianBlur3288" stdDeviation="6.9373835"/>
+    </filter>
+    <linearGradient id="linearGradient3290" y2="479.15" gradientUnits="userSpaceOnUse" x2="566.9" gradientTransform="translate(20.203 10.102)" y1="646.29" x1="287.86">
+      <stop id="stop3166" style="stop-color:#4d4d4d" offset="0"/>
+      <stop id="stop3168" style="stop-color:#4d4d4d;stop-opacity:0" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-238.88 -380.22)">
+    <path id="path3230" style="filter:url(#filter3286);fill:#000000" d="m414.18 792.7c67.88 8.82 135-42.15 135-42.15l-193.58-45-96.51 11.61 155.09 75.54z"/>
+    <path id="path2390" style="fill:#b3b3b3" d="m411.63 432.46c67.88 8.82 117.86-20 117.86-20s-141.43-22.14-141.43-22.14l-96.52 11.61 120.09 30.53z"/>
+    <path id="rect2383" style="fill:#666666" d="m411.63 432.46c69.4 7.81 117.86-20 117.86-20 18.57 215.17-2.86 337.15-2.86 337.15s-41 35.97-117.86 27.14c0 0 16.67-128.98 2.86-344.29z"/>
+    <path id="path2388" style="fill:#b3b3b3" d="m411.63 432.46l-120-30.71c18.57 215.17-2.86 315.71-2.86 315.71l120 59.29s16.67-128.98 2.86-344.29z"/>
+    <path id="path2392" style="fill:url(#linearGradient3290)" d="m411.63 432.46l-120-30.71c18.57 215.17-2.86 315.71-2.86 315.71l120 59.29s16.67-128.98 2.86-344.29z"/>
+    <path id="path3190" style="fill:url(#radialGradient3209)" d="m291.65 401.75c18.57 215.17-2.88 315.72-2.88 315.72l120 59.28c76.86 8.83 117.88-27.16 117.88-27.16s21.41-121.96 2.84-337.12c0 0-48.44 27.81-117.84 20l-120-30.72z"/>
+    <path id="path3211" style="fill:#5fbcd3" d="m510.77 598.14c-2.51-21.4-9.87-34.16-25.21-32.74-15.33 1.42-23.39 22.88-22.27 44.29s11.01 34.71 26.35 33.29c15.33-1.43 23.62-23.68 21.13-44.84z"/>
+    <path id="path3218" style="fill:#000000" d="m465.75 559.44c-5.83 0.54-10.52 4.84-13.94 12.25s-5.12 17.57-4.59 27.69c0.53 10.11 3.2 17.98 7 22.87s8.44 7.09 14.84 6.5c5.76-0.53 10.51-5.01 13.82-12.56 3.3-7.55 4.72-17.8 3.56-27.69-1.22-10.33-3.65-18.24-7.03-22.97-3.39-4.73-7.19-6.69-13.66-6.09z" transform="matrix(1.0103 0 0 1.0103 16.68 4.1754)"/>
+    <path id="path3216" style="fill:#999999" d="m465.75 559.44c-5.83 0.54-10.52 4.84-13.94 12.25s-5.12 17.57-4.59 27.69c0.53 10.11 3.2 17.98 7 22.87s8.44 7.09 14.84 6.5c5.76-0.53 10.51-5.01 13.82-12.56 3.3-7.55 4.72-17.8 3.56-27.69-1.22-10.33-3.65-18.24-7.03-22.97-3.39-4.73-7.19-6.69-13.66-6.09z" transform="translate(22.346 9.7444)"/>
+    <path id="path3220" style="fill:url(#linearGradient3228)" d="m411.63 432.46c67.88 8.82 117.86-20 117.86-20s-141.43-22.14-141.43-22.14l-96.52 11.61 120.09 30.53z"/>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>Hard Drive External</dc:title>
+        <dc:date>2012-07-03T05:23:22</dc:date>
+        <dc:description/>
+        <dc:source>https://openclipart.org/detail/171019/hard-drine-externel-by-lnasto-171019</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>lnasto</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>Hard Drive External</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

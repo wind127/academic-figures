@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="svg19253" viewBox="10 579.33 119.67 148" version="1.0" width="119.67" height="148.0">
+  <!-- 134 | dexMilano | https://openclipart.org/detail/27249/dexinfastructure | CC0 1.0 | V3 · 从原图层提取单个设备，保留原有路径和明暗，仅调整画布，去掉示例地址与标签。 / V0 · 统一 XML 并清理编辑器属性、补长宽 --><defs id="defs19255">
+    <radialGradient id="radialGradient4312" gradientUnits="userSpaceOnUse" cy="571.96" cx="384.7" r="24.998">
+      <stop id="stop5180" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop5186" style="stop-color:#ffffff;stop-opacity:.49804" offset=".89022"/>
+      <stop id="stop5188" style="stop-color:#ffffff;stop-opacity:.24706" offset=".95396"/>
+      <stop id="stop5182" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </radialGradient>
+    <linearGradient id="linearGradient4310" y2="1062" xlink:href="#linearGradient4068" spreadMethod="reflect" gradientUnits="userSpaceOnUse" x2="191.89" gradientTransform="scale(1.0036 .99639)" y1="993.39" x1="145.52"/>
+    <linearGradient id="linearGradient4068">
+      <stop id="stop4070" style="stop-color:#000000" offset="0"/>
+      <stop id="stop4490" style="stop-color:#000000;stop-opacity:.49804" offset=".67742"/>
+      <stop id="stop4492" style="stop-color:#000000;stop-opacity:.24706" offset=".86472"/>
+      <stop id="stop4072" style="stop-color:#000000;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4332" y2="390.78" gradientUnits="userSpaceOnUse" x2="311.27" gradientTransform="matrix(1.9519 0 0 1.8418 -297.02 74.953)" y1="377.95" x1="302.74">
+      <stop id="stop4556" style="stop-color:#ffffff" offset="0"/>
+      <stop id="stop4558" style="stop-color:#ffffff;stop-opacity:0" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient4330" y2="387.44" gradientUnits="userSpaceOnUse" x2="332.02" y1="369.98" x1="314.57">
+      <stop id="stop4888" style="stop-color:#1c97e1" offset="0"/>
+      <stop id="stop4890" style="stop-color:#006798" offset="1"/>
+    </linearGradient>
+    <radialGradient id="radialGradient3277" xlink:href="#linearGradient2202" gradientUnits="userSpaceOnUse" cy="265.86" cx="97.482" gradientTransform="matrix(3.4621 1.6839 -1.3244 2.7231 24.214 -863.95)" r="3"/>
+    <radialGradient id="radialGradient4324" xlink:href="#linearGradient2202" gradientUnits="userSpaceOnUse" cy="349.86" cx="109" gradientTransform="matrix(2.7721 0 0 4.3122 343.74 -552.89)" r="4.5"/>
+    <linearGradient id="linearGradient4322" y2="207.36" xlink:href="#linearGradient2202" gradientUnits="userSpaceOnUse" x2="195" gradientTransform="matrix(2.7721 0 0 2.7721 177.55 360.1)" y1="207.36" x1="175"/>
+    <pattern id="Strips1_1" height="1" width="2" patternUnits="userSpaceOnUse" patternTransform="matrix(0 5.5343 -7.4864 0 31.669 357.01)">
+      <rect id="rect5260" style="fill:black" height="2" width="1" y="-.5" x="0"/>
+    </pattern>
+    <pattern id="pattern118687" xlink:href="#Strips1_1" patternTransform="matrix(0 5.5343 -7.4864 0 521.75 337.36)"/>
+    <linearGradient id="linearGradient2202">
+      <stop id="stop2204" style="stop-color:rgb(121, 121, 121)" offset="0"/>
+      <stop id="stop2206" style="stop-color:rgb(203, 203, 203)" offset="1"/>
+    </linearGradient>
+  </defs>
+  <g id="layer1" transform="translate(-83.461 80.209)">
+    <g id="g3513" transform="translate(-139.9 37.327)">
+      <g id="g3767" transform="translate(-369.48 -385.43)">
+        <path id="path3769" style="fill-rule:evenodd;fill:#888888" d="m607.23 879.5l55.45-27.73 55.44 27.73-55.44 27.72-55.45-27.72z"/>
+        <path id="path3771" style="fill-rule:evenodd;fill:#888888" d="m607.23 879.5v83.16l55.45 27.72v-83.16l-55.45-27.72z"/>
+        <path id="path3773" style="fill:url(#linearGradient4322);fill-rule:evenodd" d="m662.68 990.38l55.44-27.72v-83.16l-55.44 27.72v83.16z"/>
+        <path id="path3775" style="fill:url(#radialGradient4324);fill-rule:evenodd" d="m634.82 937.77l22.18 11.09v24.95l-22.18-11.09v-24.95z"/>
+        <path id="path3777" style="fill-rule:evenodd;fill:#000000" d="m633.57 935.46v2.25 24.95 0.87l0.78 0.34 22.17 11.09 2 1.04v-2.25-24.95-0.87l-0.78-0.34-22.18-11.09-1.99-1.04zm2.77 4.5l19.41 9.71v21.83l-19.41-9.71v-21.83z"/>
+        <path id="path3779" style="fill-rule:evenodd;fill:#000000" d="m611.39 891.1v2.26 66.53 0.86l0.78 0.35 5.54 2.77 2 1.04v-2.25-66.53-0.87l-0.78-0.34-5.55-2.78-1.99-1.04zm2.77 4.51l2.78 1.38v63.42l-2.78-1.39v-63.41z"/>
+        <path id="path3781" style="fill-rule:evenodd;fill:#000000" d="m621.09 895.26v69.65l8.32 4.16v-69.65l-8.32-4.16z"/>
+        <path id="path3783" style="fill-rule:evenodd;fill:#000000" d="m633.57 899.42v2.25 27.72 0.87l0.78 0.35 11.09 5.54 1.99 1.04v-2.25-27.72-0.87l-0.78-0.35-11.09-5.54-1.99-1.04zm2.77 4.5l8.32 4.16v24.61l-8.32-4.16v-24.61z"/>
+        <path id="path3785" style="fill-rule:evenodd;fill:#000000" d="m650.2 907.74v2.25 30.49 0.87l0.78 0.35 5.54 2.77 2 1.04v-2.26-30.49-0.87l-0.78-0.34-5.55-2.77-1.99-1.04zm2.77 4.5l2.78 1.39v27.37l-2.78-1.38v-27.38z"/>
+        <path id="path3787" style="fill-rule:evenodd;fill:#000000" d="m662.68 850.21l-0.61 0.35-55.44 27.72-0.78 0.35v0.87 83.16 0.87l0.78 0.34 55.44 27.72 0.61 0.35 0.6-0.35 55.44-27.72 0.78-0.34v-0.87-83.16-0.87l-0.78-0.35-55.44-27.72-0.6-0.35zm0 3.12l54.05 27.03v81.43l-54.05 27.03-54.06-27.03v-81.43l54.06-27.03z"/>
+        <rect id="rect3789" ry="0" style="opacity:.5;fill:url(#pattern118687)" rx="0" transform="matrix(.89443 -.44721 0 1 0 0)" height="45.98" width="47.624" y="1269.7" x="747.37"/>
+      </g>
+      <g id="g3863" transform="matrix(.63640 -.31820 -.63640 -.31820 -304.11 883.79)">
+        <path id="path3865" style="stroke:#00ffff;stroke-width:1.0991;fill:#00ffff" d="m1042.9 100.27v78.9h78.9v-78.9h-78.9zm39.5 2.46c20.4 0 37 16.59 37 37 0 20.42-16.6 36.97-37 36.97-20.5 0-37-16.55-37-36.97 0-20.41 16.5-37 37-37z"/>
+        <g id="g3867" style="stroke:#ffffff;fill:#00ffff" transform="translate(606.96 -331.66)">
+          <path id="path3869" style="stroke:#ffffff;fill:#00ffff" d="m256.53 609.12l-11.54 6.66-11.55 6.67v-13.33-13.34l11.55 6.67 11.54 6.67z" transform="translate(212.65 -137.99)"/>
+          <rect id="rect3871" style="stroke:#ffffff;fill:#00ffff" height="34.387" width="7.669" y="454.18" x="471.77"/>
+          <path id="path3873" style="stroke:#ffffff;fill:#00ffff" transform="matrix(-1 0 0 1 738.13 -137.99)" d="m256.53 609.12l-11.54 6.66-11.55 6.67v-13.33-13.34l11.55 6.67 11.54 6.67z"/>
+        </g>
+      </g>
+    </g>
+    </g>
+  </svg>

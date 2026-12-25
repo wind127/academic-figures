@@ -1,0 +1,61 @@
+<svg xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.w3.org/2000/svg" xmlns:cc="http://creativecommons.org/ns#" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" id="svg2775" viewBox="0 0 211.71 155.72" version="1.0" width="211.71" height="155.72">
+  <!-- 129 | Anonymous | https://openclipart.org/detail/13145/router | CC0 1.0 | V3 · 原始 SVG / V0 · 统一 XML 并清理编辑器属性、补长宽 --><defs id="defs2777">
+    <linearGradient id="linearGradient7982">
+      <stop id="stop7984" style="stop-color:#7fffff" offset="0"/>
+      <stop id="stop7986" style="stop-color:#0000ff" offset="1"/>
+    </linearGradient>
+    <linearGradient id="linearGradient8772" y2="568.38" xlink:href="#linearGradient7982" gradientUnits="userSpaceOnUse" y1="568.38" x2="459.5" x1="247.5"/>
+    <radialGradient id="radialGradient8774" xlink:href="#linearGradient7982" gradientUnits="userSpaceOnUse" cy="589.78" cx="253.88" gradientTransform="matrix(1.4629 -.0037009 .0033403 1.3203 -119.87 -187.88)" r="106"/>
+  </defs>
+  <g id="layer1" transform="translate(-247.65 -518.76)">
+    <g id="g8749">
+      <g id="g8763" transform="matrix(1 0 0 .50083 0 336.63)">
+        <path id="path7240" style="stroke:#000000;fill:url(#linearGradient8772)" d="m353.5 462.88c-0.21 0-0.41 0.03-0.62 0.03h-104.88v99.4h0.31c-0.11 2.02-0.31 4.02-0.31 6.07 0 58.23 47.26 105.5 105.5 105.5s105.5-47.27 105.5-105.5c0-2.05-0.2-4.05-0.31-6.07h0.31v-99.4h-104.88c-0.21 0-0.41-0.03-0.62-0.03z"/>
+        <path id="path5773" style="stroke:#000000;fill:url(#radialGradient8774)" d="m442.5 528.86a105.5 105.5 0 1 1 -211 0 105.5 105.5 0 1 1 211 0z" transform="translate(16.5,-59)"/>
+        <g id="g8755" transform="matrix(.70711 .70711 -.70711 .70711 435.78 -112.34)">
+          <path id="rect8002" style="stroke:#000000;fill:#ffffff" d="m422.81 448.97v10.22h-42.9v21.34h42.9v10.22l36.19-20.87-36.19-20.91z"/>
+          <path id="path8743" style="stroke:#000000;fill:#ffffff" d="m284.19 490.75v-10.22h42.9v-21.34h-42.9v-10.22l-36.19 20.88 36.19 20.9z"/>
+          <path id="path8745" style="stroke:#000000;fill:#ffffff" d="m371.25 539.17h-10.22v-42.9h-21.34v42.9h-10.22l20.87 36.19 20.91-36.19z"/>
+          <path id="path8747" style="stroke:#000000;fill:#ffffff" d="m332.61 400.55h10.22v42.91h21.34v-42.91h10.22l-20.87-36.19-20.91 36.19z"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+        <cc:license rdf:resource="http://creativecommons.org/licenses/publicdomain/"/>
+        <dc:publisher>
+          <cc:Agent rdf:about="http://openclipart.org/">
+            <dc:title>Openclipart</dc:title>
+          </cc:Agent>
+        </dc:publisher>
+        <dc:title>router</dc:title>
+        <dc:date>2008-02-08T02:05:30</dc:date>
+        <dc:description/>
+        <dc:source>https://openclipart.org/detail/13145/router-by-anonymous</dc:source>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Anonymous</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>computer</rdf:li>
+            <rdf:li>diagram</rdf:li>
+            <rdf:li>hardware</rdf:li>
+            <rdf:li>network</rdf:li>
+            <rdf:li>router</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License rdf:about="http://creativecommons.org/licenses/publicdomain/">
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Reproduction"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#Distribution"/>
+        <cc:permits rdf:resource="http://creativecommons.org/ns#DerivativeWorks"/>
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+</svg>

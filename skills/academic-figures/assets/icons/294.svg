@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+<!-- 294 | Microsoft Corporation | https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Floppy%20disk/Color/floppy_disk_color.svg | MIT | V3 · 移除模糊、阴影等滤镜及其引用，保留矢量路径和原有配色 / V0 · 统一 XML 并清理编辑器属性 --><g>
+<path d="M24.2587 2.13892C25.0543 2.13892 25.8174 2.45499 26.38 3.0176L29 5.63759C29.5626 6.20019 29.8786 6.96326 29.8786 7.75891V26.6111C29.8786 28.406 28.4236 29.8611 26.6286 29.8611H5.37134C3.57641 29.8611 2.12134 28.406 2.12134 26.6111V5.38892C2.12134 3.59399 3.57641 2.13892 5.37134 2.13892H24.2587Z" fill="url(#paint0_linear_18_19812)"/>
+</g>
+<g>
+<path d="M25.0032 29.5236H6.33716V17.7645C6.33716 16.9764 7.0024 16.3375 7.82301 16.3375H23.5174C24.338 16.3375 25.0032 16.9764 25.0032 17.7645V29.5236Z" fill="#402360"/>
+</g>
+<g>
+<path d="M25.4219 29.8611H6.57812V17.5C6.57812 16.6716 7.24969 16 8.07812 16H23.9219C24.7503 16 25.4219 16.6716 25.4219 17.5V29.8611Z" fill="url(#paint1_linear_18_19812)"/>
+</g>
+<g>
+<path d="M25.4219 19.0312H6.57812V17.5C6.57812 16.6716 7.24969 16 8.07812 16H23.9219C24.7503 16 25.4219 16.6716 25.4219 17.5V19.0312Z" fill="url(#paint2_linear_18_19812)"/>
+</g>
+<g>
+<path d="M25.4219 2.37361V11.5625C25.4219 12.3909 24.7503 13.0625 23.9219 13.0625H8.07812C7.24969 13.0625 6.57812 12.3909 6.57812 11.5625V2.13892H24.2587C24.6621 2.13892 25.0571 2.22017 25.4219 2.37361Z" fill="url(#paint3_linear_18_19812)"/>
+</g>
+<g>
+<path d="M11.4688 3.13892C11.4688 2.58663 11.9165 2.13892 12.4688 2.13892H24V10.875C24 11.5654 23.4404 12.125 22.75 12.125H12.4687C11.9165 12.125 11.4688 11.6773 11.4688 11.125V3.13892Z" fill="url(#paint4_linear_18_19812)"/>
+</g>
+<g>
+<rect x="19" y="3.03125" width="3.8125" height="8.04688" rx="0.9" fill="url(#paint5_linear_18_19812)"/>
+</g>
+<defs>
+
+
+
+
+
+
+
+<linearGradient id="paint0_linear_18_19812" x1="16" y1="4.125" x2="16" y2="29.8611" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5C60AD"/>
+<stop offset="1" stop-color="#563675"/>
+</linearGradient>
+<linearGradient id="paint1_linear_18_19812" x1="16" y1="16" x2="16" y2="29.8611" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DDD1EB"/>
+<stop offset="1" stop-color="#D4C4E4"/>
+</linearGradient>
+<linearGradient id="paint2_linear_18_19812" x1="6.57813" y1="17.875" x2="25.4219" y2="17.875" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EA242B"/>
+<stop offset="1" stop-color="#C92E7F"/>
+</linearGradient>
+<linearGradient id="paint3_linear_18_19812" x1="16" y1="2.13892" x2="16" y2="13.0625" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3D2456"/>
+<stop offset="1" stop-color="#33285A"/>
+</linearGradient>
+<linearGradient id="paint4_linear_18_19812" x1="17.7344" y1="2.13892" x2="17.7344" y2="12.125" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E8DFF2"/>
+<stop offset="1" stop-color="#D0C6DC"/>
+</linearGradient>
+<linearGradient id="paint5_linear_18_19812" x1="20.9062" y1="3.03125" x2="20.9062" y2="11.0781" gradientUnits="userSpaceOnUse">
+<stop offset="0.108738" stop-color="#491C4F"/>
+<stop offset="1" stop-color="#222C60"/>
+</linearGradient>
+</defs>
+</svg>
