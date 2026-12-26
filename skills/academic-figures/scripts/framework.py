@@ -40,6 +40,10 @@ def finalize(folder):
     meta=json.loads((p/'mapping.json').read_text(encoding='utf8'))
     proof=json.loads((p/'figure-proof.json').read_text(encoding='utf8'))
     checks={'routes': inspect_routes(meta)}
+    if 'paths' in meta:
+        checks['paths'] = meta['paths']
+    if "paper_style" in meta:
+        checks["paper_style"] = meta["paper_style"]
     checks.update(inspect_layout(meta, proof))
     deck=p/'figure.pptx'
     try:
@@ -60,7 +64,7 @@ def finalize(folder):
         json.dump(checks,f,ensure_ascii=False,indent=2)
     # Keep the actionable summary near the start for bounded preview tools.
     summary = {}
-    for key in ("native_error", "typography", "routes"):
+    for key in ("native_error", "paths", "typography", "routes"):
         if key not in checks:
             continue
         item = checks[key]
@@ -70,11 +74,15 @@ def finalize(folder):
     for key, value in checks.items():
         if key not in summary:
             summary[key] = value[:8] if isinstance(value, list) else value
+    if "paper_style" in summary:
+        summary["paper_style"] = summary.pop("paper_style")
     return summary
 
 
 def style_issues(review):
-    return (not review.get("typography") or bool(review["typography"]["issues"])
+    return (bool(review.get("paper_style", {}).get("issues"))
+            or review.get("paths", {}).get("status") == "fail"
+            or not review.get("typography") or bool(review["typography"]["issues"])
             or bool(review["routes"]["warnings"]))
 
 
@@ -98,5 +106,7 @@ if __name__=='__main__':
     print(json.dumps(res,ensure_ascii=False))
     if 'native_error' in res['review']:
         raise SystemExit('Native export incomplete. See review.json. SVG and PDF retained.')
+    if res['review'].get('paper_style',{}).get('issues'):
+        raise SystemExit('Review paper_style in review.json. Draft retained.')
     if a.check_style and style_issues(res['review']):
         raise SystemExit('Review typography and routes in review.json. Draft retained.')

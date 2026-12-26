@@ -13,6 +13,9 @@ def inspect_type(svg, pdf, slide):
     """Check physical native sizes, OOXML runs and the fonts actually in the PDF."""
     labels = [e for e in xml.parse(svg, forbid_dtd=True).iter()
               if e.tag.rsplit("}", 1)[-1] == "text" and "".join(e.itertext()).strip()]
+    reverse = Counter("".join(e.itertext()).strip() for g in xml.parse(svg, forbid_dtd=True).iter()
+                      if g.get("data-af-chart") == "heat" for e in g.iter()
+                      if e.get("data-af-reverse") == "true" and e.get("fill") == "white")
     native = [e for e in slide.xpath(".//p:sp/p:txBody") if "".join(e.xpath(".//a:t/text()")).strip()]
     issues = []
     sizes = defaultdict(set)
@@ -48,7 +51,8 @@ def inspect_type(svg, pdf, slide):
                 sizes[role or "untyped"].add(size)
                 if size < 7:
                     flag("small-base", label)
-            if pr.xpath("./a:solidFill/a:srgbClr/@val") != ["000000"]:
+            required = "FFFFFF" if label in reverse and node.get("data-af-reverse") == "true" else "000000"
+            if pr.xpath("./a:solidFill/a:srgbClr/@val") != [required]:
                 flag("nonblack", label)
             latin = "Arial" if kind == "plain" else "Times New Roman"
             asian = "Microsoft YaHei" if kind == "plain" else latin
@@ -84,6 +88,9 @@ def inspect_type(svg, pdf, slide):
         if labels and not spans:
             flag("no-extractable-text")
         for span in spans:
+            if span["color"] == 0xFFFFFF and reverse[span["text"].strip()] > 0:
+                reverse[span["text"].strip()] -= 1
+                continue
             if span["color"] != 0:
                 flag("pdf-nonblack", span["text"])
         for face in sorted({s["font"] for s in spans}):

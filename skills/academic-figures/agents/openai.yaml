@@ -1,5 +1,5 @@
 interface:
   display_name: "Academic Figures · 学术插图"
-  short_description: "Editable paper diagrams, data plots and print checks"
+  short_description: "Methods, worked examples and verified data plots"
   brand_color: "#056B69"
   default_prompt: "Use $academic-figures to design a figure for the attached paper at its final print width."

@@ -3,6 +3,7 @@ import csv,json,sys,math,re,base64,hashlib,subprocess,os
 from pathlib import Path
 from defusedxml import ElementTree as xml
 import quickjs
+import paper_style
 from proof import proof
 from doctor import node_env
 HERE=Path(__file__).resolve().parent
@@ -24,6 +25,10 @@ def check_svg(s):
  return root
 def run(src,inp,width,allow=()):
  tables={};sources={}
+ style=None
+ profile=inp/paper_style.NAME
+ if profile.exists() or profile.is_symlink():
+  style,sources[profile.name]=paper_style.load_style(profile)
  for p in sorted(inp.glob('*.csv')):
   if p.is_symlink() or p.resolve().parent!=inp.resolve():raise ValueError('bad input')
   with p.open(encoding='utf-8-sig',newline='') as f:
@@ -35,8 +40,10 @@ def run(src,inp,width,allow=()):
   sources[p.name]=digest(p)
  ctx=quickjs.Context();ctx.set_memory_limit(64*1024**2);ctx.set_time_limit(3);ctx.set_max_stack_size(600000)
  prefix='const tables='+json.dumps(tables,ensure_ascii=False)+';const rows=tables["data.csv"]||[],widthMM='+str(float(width))+';\n'
- prefix+=(HERE/'vector.js').read_text(encoding='utf8')+'\n'+(HERE/'plots.js').read_text(encoding='utf8')
- if re.search(r'\bAF\s*[.\[]',src) and not re.search(r'\b(?:const|let|var|class|function)\s+AF\b',src):prefix+='\n'+(HERE/'structure.js').read_text(encoding='utf8')+'\n'
+ prefix+=(HERE/'vector.js').read_text(encoding='utf8')+'\n'
+ if style:prefix+=paper_style.inject(style)
+ prefix+=(HERE/'plots.js').read_text(encoding='utf8')
+ if style or (re.search(r'\bAF\s*[.\[]',src) and not re.search(r'\b(?:const|let|var|class|function)\s+AF\b',src)):prefix+='\n'+(HERE/'structure.js').read_text(encoding='utf8')+'\n'
  if allow:prefix+='\nfunction icon(id,x,y,w,h){used.push([String(id),x,y,w,h]);raw("<!--aficon"+(used.length-1)+"-->")}\n'
  res=json.loads(ctx.eval(prefix+'\n'+src+'\n;result();'))
  W,H=res['W'],res['H']
@@ -60,12 +67,20 @@ def run(src,inp,width,allow=()):
  final=xml.fromstring(s)
  ids=[e.attrib['id'] for e in final.iter() if 'id' in e.attrib]
  if len(set(ids))!=len(ids):raise ValueError('Nonunique IDs after attaching icons')
+ manifests=[item.get('data-af-paths') for item in final if item.tag.split('}')[-1]=='metadata' and 'data-af-paths' in item.attrib]
+ if manifests:
+  import path_check
+  if len(manifests)!=1:raise ValueError('Declare the critical paths once')
+  res['paths']=path_check.check(s,manifests[0])
+ if style:res['paper_style']=paper_style.inspect_svg(final,style,sources[profile.name])
  res.update(width_mm=width,height_mm=h,source=sources,recipe_sha256=hashlib.sha256(src.encode()).hexdigest())
  return s,res
 def build(src,inp,dest,width,allow=()):
  dest=Path(dest);dest.mkdir(parents=True,exist_ok=False)
  (dest/'draw.js').write_bytes(src.encode())
  s,meta=run(src,Path(inp),width,allow)
+ if 'data-af-chart=' in s and 'data.csv' not in meta['source']:
+  raise ValueError('An experimental chart requires a verified data.csv. No data, no export.')
  svg=dest/'figure.svg';svg.write_text(s,encoding='utf8')
  pdf=dest/'figure.pdf'
  q=subprocess.run(['node',str(HERE/'export.cjs'),str(svg),str(pdf),str(width),str(meta['height_mm'])],env=node_env(),capture_output=True,text=True,encoding='utf8',timeout=50,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
@@ -75,6 +90,13 @@ def build(src,inp,dest,width,allow=()):
  if pr['pages']!=1 or pr['blank']:raise ValueError('PDF page count or blank')
  meta['outputs']={p.name:digest(p) for p in [pdf,svg,dest/'figure.png']}
  (dest/'mapping.json').write_text(json.dumps(meta,ensure_ascii=False,indent=1),encoding='utf8')
- return dict(min_pt=pr['min_pt'],outside=meta['outside'][:6],text_pairs_to_review=meta['overlap'][:10],mappings=len(meta['links']),assets=meta['used'])
+ summary=dict(min_pt=pr['min_pt'],outside=meta['outside'][:6],text_pairs_to_review=meta['overlap'][:10],mappings=len(meta['links']),assets=meta['used'])
+ if 'data-af-chart=' in s:
+  import evidence
+  summary['evidence']=evidence.check(inp,dest)
+ if 'paper_style' in meta:summary['paper_style']=paper_style.brief(meta['paper_style'])
+ return summary
 if __name__=='__main__':
- print(build(Path(sys.argv[1]).read_text(encoding='utf8'),sys.argv[2],sys.argv[3],float(sys.argv[4]),set(sys.argv[5:])))
+ summary=build(Path(sys.argv[1]).read_text(encoding='utf8'),sys.argv[2],sys.argv[3],float(sys.argv[4]),set(sys.argv[5:]))
+ print(summary)
+ if summary.get('paper_style',{}).get('issues'):raise SystemExit('Review paper_style in mapping.json. Draft retained.')

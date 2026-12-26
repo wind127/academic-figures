@@ -1,6 +1,56 @@
 // Small schematic parts for vector.js. All coordinates are in the caller's viewBox.
 const AF = (() => {
   const ink = '#172637', white = '#FFFFFF';
+  const sheet = result.paperStyle;
+  const roleStyles = new Set(sheet ? Object.values(sheet.roles) : []);
+  function role(key) {
+    if (!sheet || typeof key!=='string' || !Object.prototype.hasOwnProperty.call(sheet.roles,key))
+      throw Error('AF.role: supply paper-style.json and a registered key: '+key);
+    return sheet.roles[key];
+  }
+  // Keep the group (including its ID) in editable output. Bind every occurrence,
+  // so the auditor can check the paint actually used by each descendant.
+  function entity(key,id,draw) {
+    const style=role(key);
+    if (typeof id!=='string' || !id || /\s/.test(id) || typeof draw!=='function')
+      throw Error('AF.entity: expected a unique group id and callback');
+    raw('<g'+attrs({id,'data-af-entity':key})+'>');
+    groups.push(id);
+    try { return draw(style); }
+    finally { groups.pop(); raw('</g>'); }
+  }
+  // Keep the same symbol in a path, its detail view and its legend.
+  // Emit simple editable primitives; the checker reads their actual coordinates.
+  function roleMark(key,id,x,y,radius) {
+    if (![x,y,radius].every(Number.isFinite) || radius<=0)
+      throw Error('AF.roleMark: finite centre and positive radius required');
+    return entity(key,id,r=>{
+      const a=radius, w=a*.34, c=r.color;
+      const i=elements.length-1;
+      elements[i]=elements[i].replace(/>$/,' data-af-symbol="mark">');
+      if (r.marker==='circle') circle(x,y,a,white,c,w);
+      else if (r.marker==='square') rect(x-a,y-a,2*a,2*a,white,c,w);
+      else if (r.marker==='cross') {
+        line(x-a,y-a,x+a,y+a,c,w);
+        line(x+a,y-a,x-a,y+a,c,w);
+      } else {
+        const vertices=r.marker==='triangle' ? [[x,y-a],[x+a,y+a],[x-a,y+a]]
+          : [[x,y-a],[x+a,y],[x,y+a],[x-a,y]];
+        path('M'+vertices.map(p=>p.join(' ')).join(' L')+' Z',c,w,white);
+      }
+    });
+  }
+  function roleLine(key,id,points,width=3) {
+    if (!Array.isArray(points) || points.length<2 || !Number.isFinite(width) || width<=0 ||
+        points.some(p=>!Array.isArray(p) || p.length!==2 || !p.every(Number.isFinite)) ||
+        points.every(p=>p[0]===points[0][0] && p[1]===points[0][1]))
+      throw Error('AF.roleLine: distinct points and a positive width required');
+    return entity(key,id,r=>{
+      const i=elements.length-1;
+      elements[i]=elements[i].replace(/>$/,' data-af-symbol="line">');
+      path('M'+points.map(p=>p.join(' ')).join(' L'),r.color,width,'none',r.dash);
+    });
+  }
   // Paper tint, object fill, outline. Assign meanings in the calling figure.
   const tones = {
     green:  ['#F5F8EE', '#D6EDE3', '#187768'],
@@ -11,6 +61,7 @@ const AF = (() => {
     gray:   ['#F7FAFC', '#EDF2F6', '#536D82']
   };
   function paint(t, i = 1) {
+    if (roleStyles.has(t)) return i===2?t.color:t.fill;
     if (Object.prototype.hasOwnProperty.call(tones, t)) return tones[t][i];
     if (/^#[0-9a-f]{6}$/i.test(t)) return i === 2 ? ink : t;
     throw Error('AF: unknown fill ' + t);
@@ -23,7 +74,9 @@ const AF = (() => {
   function paper(overrides={}) {
     if (elements.length || text.paper) throw Error('Call AF.paper() once before drawing');
     const pt={panel:9.6,part:10.13,module:8,note:7.47,system:10.93};
+    if (sheet) Object.assign(pt,sheet.type);
     for (const [key,value] of Object.entries(overrides)) {
+      if (sheet && value!==pt[key]) throw Error('AF.paper: change shared print sizes in paper-style.json');
       if (!Object.prototype.hasOwnProperty.call(pt,key) || !(Number.isFinite(value) && value>0))
         throw Error('AF.paper: expected a role and print size in pt');
       pt[key]=value;
@@ -298,7 +351,7 @@ const AF = (() => {
   // Recognizable silhouettes drawn entirely with native-compatible primitives.
   function symbol(kind,x,y,w,h,tone='blue') {
     const a=ports(x,y,w,h), s=Math.min(w,h)/100;
-    const edge=paint(tone,2), fill=paint(tone), detail=paint('green',2);
+    const edge=paint(tone,2), fill=paint(tone), detail=roleStyles.has(tone)?edge:paint('green',2);
     const p=(u,v)=>[a.cx+(u-50)*s,a.cy+(v-50)*s];
     const box=(u,v,b,d,c=white,stroke=edge,r=5)=>rect(...p(u,v),b*s,d*s,c,stroke,3*s,r*s);
     const dot=(u,v,r,c)=>circle(...p(u,v),r*s,c,'none',0);
@@ -344,6 +397,28 @@ const AF = (() => {
     } else throw Error('AF.symbol: unsupported kind '+kind);
     return a;
   }
-  return {paper,panel,label,sum,chip,slices,vec,matrix,stack,graph,net,focus,route,fork,bridge,track,concat,
+  // Write only declarative geometry and example conditions. No visible objects.
+  const exampleKeys = new Set();
+  let pathsDeclared = false;
+  function checkPaths(spec) {
+    if (pathsDeclared || !spec || !spec.nodes || !Array.isArray(spec.edges) || !spec.edges.length)
+      throw Error("AF.checkPaths: declare {nodes,edges} once, with at least one edge");
+    el("metadata", {"data-af-paths": JSON.stringify(spec)});
+    pathsDeclared = true;
+  }
+  function example(key, fields) {
+    const atom = v => Number.isFinite(v) || typeof v === "boolean" ||
+                      (typeof v === "string" && v.length > 0 && v.length <= 48);
+    if (typeof key !== "string" || !key.trim() || key.length > 48 || exampleKeys.has(key) ||
+        !fields || Array.isArray(fields) || typeof fields !== "object" ||
+        !Object.keys(fields).length || Object.keys(fields).length > 24 ||
+        !Object.entries(fields).every(([k,v]) => k.trim() && k.length <= 48 && atom(v)))
+      throw Error("AF.example: use a unique short key and simple named scalar fields");
+    const copy = Object.freeze({...fields});
+    exampleKeys.add(key);
+    el("metadata", {"data-af-example": JSON.stringify([key, copy])});
+    return copy;
+  }
+  return {paper,checkPaths,example,role,entity,roleMark,roleLine,panel,label,sum,chip,slices,vec,matrix,stack,graph,net,focus,route,fork,bridge,track,concat,
           panels,lanes,embed,pick,link,attention,layers,symbol};
 })();

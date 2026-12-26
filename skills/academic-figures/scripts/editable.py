@@ -2,8 +2,9 @@
 
 No raster fallback. Keep text editable, including its Chinese font and anchor.
 PowerPoint font metrics can differ; check text and arrow clearances after export.
-Only uniform positive scaling, translation, solid colors and named groups
-are portable here. CSS blocks, opacity, markers, arcs and images are rejected.
+Transforms support translation, positive uniform scaling and the centered
+vertical axis title emitted by plots.series. Other rotations are rejected.
+CSS blocks, opacity, markers, arcs and images are rejected.
 """
 import argparse
 from copy import deepcopy
@@ -17,6 +18,7 @@ from PIL import ImageColor
 from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import PP_ALIGN
 from pptx.oxml.xmlchemy import OxmlElement
+from pptx.util import Mm
 
 if __package__:
     from .native import Canvas
@@ -89,6 +91,22 @@ def _transform(parent, value):
             s *= args[0]
         value = value[match.end():]
     return s, x, y
+
+
+def _check_axis_rotation(group, value, style):
+    """Only plots.series' one centered label can rotate about its own anchor."""
+    match = re.fullmatch(r"rotate\s*\(([^()]*)\)", value)
+    if not match or len(group) != 1 or group[0].tag not in (
+            "text", "{http://www.w3.org/2000/svg}text"):
+        raise ValueError("Unsupported rotation: expected one centered axis label")
+    label = group[0]
+    attrs = _style(label, "text", style)
+    pivot = [_length(label.get(k, "0")) for k in ("x", "y")]
+    if (_tokens(match[1]) != [-90, *pivot] or label.get("transform")
+            or any(_length(label.get(k, "0")) for k in ("dx", "dy"))
+            or attrs.get("text-anchor") != "middle"
+            or attrs.get("dominant-baseline") != "central"):
+        raise ValueError("Unsupported rotation: use rotate(-90 x y) centered on the axis label")
 
 
 def _style(elem, tag, parent):
@@ -248,7 +266,7 @@ def _inline(elem):
     return parts
 
 
-def _text(canvas, name, value, x, y, scale, style, paint, parts=None):
+def _text(canvas, name, value, x, y, scale, style, paint, parts=None, *, vertical=False):
     if paint["stroke"]:
         raise ValueError("Outlined text is not supported")
     if not value or not paint["fill"]:
@@ -277,13 +295,24 @@ def _text(canvas, name, value, x, y, scale, style, paint, parts=None):
     # No wrapping or text-fit scaling. Only estimate the selectable textbox,
     # keeping the actual anchor fixed even at the boundary of the slide.
     w = em * (.35 + sum(1 if unicodedata.east_asian_width(c) in "WF" else .65 for c in value))
-    w = min(w, {"start": canvas.width-x, "end": x, "middle": 2*min(x, canvas.width-x)}[anchor])
-    h = min(em * 1.25, 2*y, 2*(canvas.height-y))
-    x -= w * {"start": 0, "middle": .5, "end": 1}[anchor]
-    obj = canvas.text(name, x, y-h/2, w, h, value, size=size/100,
+    if vertical:
+        # Validate the visible bounds first. The unrotated width can extend
+        # beyond the left edge even though the full vertical title fits.
+        w = min(w, 2*y, 2*(canvas.height-y))
+        h = min(em * 1.25, 2*x, 2*(canvas.width-x))
+        bounds = x-h/2, y-w/2, h, w
+    else:
+        w = min(w, {"start": canvas.width-x, "end": x, "middle": 2*min(x, canvas.width-x)}[anchor])
+        h = min(em * 1.25, 2*y, 2*(canvas.height-y))
+        bounds = x - w * {"start": 0, "middle": .5, "end": 1}[anchor], y-h/2, w, h
+    obj = canvas.text(name, *bounds, value, size=size/100,
                       align=aligns[anchor], font=latin, color=paint["fill"],
                       bold=weight in ("bold", "600", "700", "800", "900"),
                       italic=font_style == "italic")
+    if vertical:
+        obj.width, obj.height = Mm(w), Mm(h)
+        obj.left, obj.top = Mm(x-w/2), Mm(y-h/2)
+        obj.rotation = 270
     for run in obj._element.xpath(".//a:rPr"):
         run.set("sz", str(size))
     for font in obj._element.xpath(".//a:ea"):
@@ -316,7 +345,7 @@ def _text(canvas, name, value, x, y, scale, style, paint, parts=None):
     return obj
 
 
-def _draw(canvas, elem, tag, name, style, transform):
+def _draw(canvas, elem, tag, name, style, transform, *, vertical=False):
     scale, tx, ty = transform
 
     def length(key, default="0"):
@@ -335,7 +364,7 @@ def _draw(canvas, elem, tag, name, style, transform):
         x, y = point(length("x")+length("dx"), length("y")+length("dy"))
         parts = _inline(elem) if len(elem) else None
         value = "".join(p[0] for p in parts) if parts else elem.text or ""
-        return _text(canvas, name, value, x, y, scale, style, paint, parts)
+        return _text(canvas, name, value, x, y, scale, style, paint, parts, vertical=vertical)
     if tag == "rect":
         x, y = point(length("x"), length("y"))
         w, h = length("width")*scale, length("height")*scale
@@ -402,14 +431,19 @@ def convert(svg_path, pptx_path):
         raise ValueError("Missing or duplicate SVG id")
     canvas, base = _canvas(root)
 
-    def visit(elem, parent, transform):
+    def visit(elem, parent, transform, *, vertical=False):
         tag = elem.tag.removeprefix(prefix)
         if tag in ("title", "desc", "metadata"):
             return None
         if tag not in _ATTRS or (tag == "svg" and elem is not root):
             raise ValueError(f"Unsupported element {tag!r}; use basic SVG shapes")
         style = _style(elem, tag, parent)
-        transform = _transform(transform, elem.get("transform", ""))
+        value = elem.get("transform", "").strip()
+        axis = tag == "g" and value.startswith("rotate")
+        if axis:
+            _check_axis_rotation(elem, value, style)
+        else:
+            transform = _transform(transform, value)
         name = elem.get("id")
         if not name:
             number = len(canvas.objects) + 1
@@ -418,7 +452,7 @@ def convert(svg_path, pptx_path):
             name = f"{tag}-{number}"
             reserved.add(name)
         if tag in ("svg", "g"):
-            children = [visit(child, style, transform) for child in elem]
+            children = [visit(child, style, transform, vertical=axis) for child in elem]
             children = [obj for obj in children if obj is not None]
             if tag == "g" and children:
                 return canvas._add(name, canvas.slide.shapes.add_group_shape, children)
@@ -426,7 +460,7 @@ def convert(svg_path, pptx_path):
         if len(elem) and tag != "text":
             raise ValueError(f"Nested content in {tag} {name!r} is not supported")
         try:
-            return _draw(canvas, elem, tag, name, style, transform)
+            return _draw(canvas, elem, tag, name, style, transform, vertical=vertical)
         except ValueError as exc:
             raise ValueError(f"{tag} {name!r}: {exc}") from exc
 
