@@ -1,15 +1,17 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [下载 v0.2.0](https://github.com/wind127/academic-figures/releases/tag/v0.2.0)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [下载 v0.3.0](https://github.com/wind127/academic-figures/releases/tag/v0.3.0)
 
 **给 Codex 一篇论文，得到一张能在 PowerPoint 里继续修改的框架图。** 这款 Skill 面向写论文、投稿和返修的研究生与科研人员。用图讲清方法里的关键变化，按审稿意见局部改图，投稿前按实际栏宽检查文字和连线。
+
+新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。[排版与连线规则](skills/academic-figures/references/profiles.md)
 
 ## 一键安装
 
 将这一行复制给 Codex。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.2.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.3.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
 ```
 
 需要 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。安装脚本会创建独立环境并试导出 PDF。[手动安装、升级与排错](docs/setup.md#中文安装说明)
@@ -26,7 +28,7 @@ $academic-figures 请根据这篇论文直接绘制一张高质量的中文整�
 
 [![ET-BERT 把相邻字节组成词元，预测被遮住的词元，再将预训练编码器迁移到流量分类任务。](examples/et-bert/figure-zh.png)](examples/et-bert/figure-zh.pdf)
 
-**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.2.0/examples/et-bert/figure-zh.pptx)** · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](examples/et-bert/figure.png)
+**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.3.0/examples/et-bert/figure-zh.pptx)** · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](examples/et-bert/figure.png)
 
 这是依据 [Lin 等人的论文（WWW 2022）](https://arxiv.org/pdf/2202.06335#page=3)专门设计的原始示例。[查看逐步图解](examples/et-bert/README.md#中文)。
 
@@ -36,7 +38,7 @@ $academic-figures 请根据这篇论文直接绘制一张高质量的中文整�
 
 [![AutoCCL 测量双 GPU 执行 AllGather 的耗时，搜索配置，再将下一次试用的配置广播给组内节点。](examples/autoccl/figure.png)](examples/autoccl/figure.pdf)
 
-**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.2.0/examples/autoccl/figure.pptx)** · [矢量 PDF](examples/autoccl/figure.pdf) · [SVG](examples/autoccl/figure.svg) · [PNG](examples/autoccl/figure.png) · [绘图源码](examples/autoccl/draw.js) · [原始提示词与图解](examples/autoccl/README.md#中文)
+**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.3.0/examples/autoccl/figure.pptx)** · [矢量 PDF](examples/autoccl/figure.pdf) · [SVG](examples/autoccl/figure.svg) · [PNG](examples/autoccl/figure.png) · [绘图源码](examples/autoccl/draw.js) · [原始提示词与图解](examples/autoccl/README.md#中文)
 
 沿红色标出的线程数看它怎样从 **32 变成 64**。主节点根据通信耗时决定下一步尝试的参数，再将配置同步给组内所有节点。这里的 64 是论文算例中下一次要试的线程数，最优值仍需后续测量。
 
