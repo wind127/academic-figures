@@ -1,8 +1,8 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
 
-![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.6.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.6.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
 
 **Turn a paper into a figure you can edit in PowerPoint.** Give Codex a paper and a question. Show why a decision changes, trace an entire architecture, or plot measurements from a table. Researchers and graduate students can revise one branch for a reviewer and check the result at print width.
 
@@ -18,10 +18,10 @@ The English figure uses the same vector drawing as the original Chinese version 
 
 ## Install in Codex
 
-Paste this line into Codex or [download the standalone ZIP](https://github.com/wind127/academic-figures/releases/download/v0.6.0/academic-figures-v0.6.0.zip).
+Paste this line into Codex or [download the standalone ZIP](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip).
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.6.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
+Install or update https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
 ```
 
 Requires **Python 3.10+** with venv and **Node.js 18+** with npm. Setup creates an isolated environment and tests PDF export. [Manual install, upgrades and troubleshooting](docs/setup.md)
@@ -29,7 +29,7 @@ Requires **Python 3.10+** with venv and **Node.js 18+** with npm. Setup creates 
 Attach a paper in a new chat and try this.
 
 ```text
-$academic-figures Draw the full method from this paper as an editable figure. Include a vector PDF.
+$academic-figures Draw an editable mechanism diagram and a separate framework diagram from this paper.
 ```
 
 ## Choose the figure by the question
@@ -40,7 +40,7 @@ $academic-figures Draw the full method from this paper as an editable figure. In
 | Where does each input go? | A [framework diagram](skills/academic-figures/references/framework.md) connects each branch to the stage that uses its output. |
 | How large is the measured difference? | [Plotting code](skills/academic-figures/references/charts.md) reads verified records and checks the exported marks. Never use generative images or invented measurements for experimental results. |
 
-For figures in one paper, [share a style file](skills/academic-figures/references/paper-style.md) to keep object colors, line styles and markers consistent. If two diagrams should use the same worked example, supply the values and identifiers once for both. Check them together before submission.
+In v0.7.0 the [drawing workflow](skills/academic-figures/references/studio.md) starts with a reference for each diagram. It keeps a color and grayscale proof for each rendered draft. The diagrams can share [colors, markers and a worked example](skills/academic-figures/references/paper-style.md) while using different layouts. Check the selected pair against the paper before submission.
 
 [Print and routing checks](skills/academic-figures/references/profiles.md) cover type sizes and arrow detours. New diagrams use black labels and math by default, with editable subscripts and superscripts.
 

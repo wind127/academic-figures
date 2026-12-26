@@ -7,6 +7,7 @@ from pptx import Presentation
 
 import compose
 import editable
+import visual_review
 from routing import inspect_routes
 from typography import inspect_type
 
@@ -40,6 +41,7 @@ def finalize(folder):
     meta=json.loads((p/'mapping.json').read_text(encoding='utf8'))
     proof=json.loads((p/'figure-proof.json').read_text(encoding='utf8'))
     checks={'routes': inspect_routes(meta)}
+    checks["visual"] = visual_review.inspect_svg(p/"figure.svg")
     if 'paths' in meta:
         checks['paths'] = meta['paths']
     if "paper_style" in meta:
@@ -82,6 +84,7 @@ def finalize(folder):
 def style_issues(review):
     return (bool(review.get("paper_style", {}).get("issues"))
             or review.get("paths", {}).get("status") == "fail"
+            or bool(review.get("visual", {}).get("issues"))
             or not review.get("typography") or bool(review["typography"]["issues"])
             or bool(review["routes"]["warnings"]))
 

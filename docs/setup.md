@@ -5,14 +5,14 @@
 ## Install with Codex
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.6.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
+Install or update https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
 ```
 
-This pins the skill to v0.6.0. If a previous version is installed, back up any local changes outside the skills directory before updating. Keep one active copy of the skill. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
+This pins the skill to v0.7.0. If a previous version is installed, back up any local changes outside the skills directory before updating. Keep one active copy of the skill. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
 
 ## Manual installation
 
-Download the [standalone skill ZIP](https://github.com/wind127/academic-figures/releases/download/v0.6.0/academic-figures-v0.6.0.zip) and extract its `academic-figures` folder into `~/.agents/skills/`. For the examples shown here, download the [full repository ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip) and keep it separate from the installed skill. On Windows, `~` means your user home. If a copy is already present, compare versions before replacing it. Copy the **folder containing SKILL.md**.
+Download the [standalone skill ZIP](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip) and extract its `academic-figures` folder into `~/.agents/skills/`. For the examples shown here, download the [full repository ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip) and keep it separate from the installed skill. On Windows, `~` means your user home. If a copy is already present, compare versions before replacing it. Copy the **folder containing SKILL.md**.
 
 For the full toolchain, open a shell in that installed folder and run the following command. Use `python3` or `py -3` in place of `python` when required.
 
@@ -21,6 +21,10 @@ python scripts/setup_tools.py
 ```
 
 Start a fresh Codex chat. Attach a document and ask `$academic-figures Propose a figure for this section at 85 mm.` If the skill does not appear, restart Codex and confirm there is exactly one folder level between `skills` and `SKILL.md`. See [OpenAI's skill documentation](https://developers.openai.com/codex/skills/).
+
+## Draw a pair from one paper
+
+Attach the paper and ask `$academic-figures Draw an editable mechanism diagram and a separate framework diagram from this paper.` Use a session that can run local scripts and view images. The [workflow guide](../skills/academic-figures/references/studio.md) covers reference images, planning, draft proofs and the selected versions. An editor with independent sessions can use the optional [handoff tool](../skills/academic-figures/scripts/handoff.py). The tool does not open sessions or contact a model on its own.
 
 ## Rebuild the examples
 
@@ -66,12 +70,14 @@ For new method diagrams, call `AF.paper()` before drawing. Add `--check-style` t
 把下面一行发给 Codex 即可安装 Skill 和绘图工具。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.6.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
 ```
 
-手动安装时，下载[独立 Skill 包](https://github.com/wind127/academic-figures/releases/download/v0.6.0/academic-figures-v0.6.0.zip)，将其中的 `academic-figures` 文件夹解压到 `~/.agents/skills/`。如需复现主页示例，另行下载[主分支完整源码包](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip)，与已安装的 Skill 分开存放。从旧版升级时，先把本地修改备份到技能目录外，再更新原安装位置，只保留一个启用的版本。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。
+手动安装时，下载[独立 Skill 包](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip)，将其中的 `academic-figures` 文件夹解压到 `~/.agents/skills/`。如需复现主页示例，另行下载[主分支完整源码包](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip)，与已安装的 Skill 分开存放。从旧版升级时，先把本地修改备份到技能目录外，再更新原安装位置，只保留一个启用的版本。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。
 
 打开新对话后用 `$academic-figures` 调用。若未显示，重启 Codex 并核对目录层级。安装脚本会创建独立环境，自动检查依赖与无头浏览器导出能力。运行 `python scripts/doctor.py` 可复查。自定义环境目录用 `AF_RUNTIME`，已有浏览器可通过 `AF_CHROME` 指定。安装和绘图时保持设置一致。
+
+一次绘制同篇两张图时，选用能运行脚本和看图的会话，附上论文后输入 `请用 $academic-figures 根据所附论文直接绘制一张中文核心机制示意图和一张中文整体框架图。`。[绘图流程](../skills/academic-figures/references/studio.md)说明如何查看样张、独立构图、复查校样和选稿。支持独立会话的工具还可使用[分图交接脚本](../skills/academic-figures/scripts/handoff.py)。脚本本身不会启动新会话或调用模型。
 
 复现示例时请保留完整仓库，在仓库根目录按[对应平台命令](#rebuild-the-examples)运行。输出目录必须是新目录。
 

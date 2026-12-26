@@ -1,8 +1,8 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
 
-![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.6.0](https://img.shields.io/badge/版本-v0.6.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.6.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
+![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.0](https://img.shields.io/badge/版本-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
 
 **给 Codex 一篇论文，得到能在 PowerPoint 里继续修改的学术插图。** 这款 Skill 面向研究生和科研人员。用一张图讲清关键决策或整套方法，用代码把原始记录画成实验图。返修时可以只改一条支路，投稿前按实际栏宽检查文字和连线。
 
@@ -18,10 +18,10 @@
 
 ## 一键安装
 
-将这一行复制给 Codex，或[下载独立安装包](https://github.com/wind127/academic-figures/releases/download/v0.6.0/academic-figures-v0.6.0.zip)。
+将这一行复制给 Codex，或[下载独立安装包](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip)。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.6.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
 ```
 
 需要 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。安装脚本会创建独立环境并试导出 PDF。[手动安装、升级与排错](docs/setup.md#中文安装说明)
@@ -29,7 +29,7 @@
 在新对话中附上论文，试试这一句。
 
 ```text
-$academic-figures 请根据这篇论文直接绘制一张高质量的中文整体方法框架图。
+请用 $academic-figures 根据所附论文直接绘制一张中文核心机制示意图和一张中文整体框架图。
 ```
 
 ## 根据读者的问题选择图种
@@ -40,7 +40,7 @@ $academic-figures 请根据这篇论文直接绘制一张高质量的中文整�
 | 输入经过哪些模块？ | [框架图](skills/academic-figures/references/framework.md)沿对象追踪分支和汇合，画清每项产物的实际去向。 |
 | 实测差异有多大？ | [实验结果图](skills/academic-figures/references/charts.md)只用代码读取真实记录或已核实的原表，逐点核查。禁止用 AI 生成实验图或补造数据。 |
 
-同篇论文可用[共享样式表](skills/academic-figures/references/paper-style.md)统一对象配色、标记和线型。若两幅图需要沿用同一算例，请同时指定数值和对象编号，交稿前再并排核对。
+v0.7.0 的[绘图流程](skills/academic-figures/references/studio.md)会引导 Codex 按图种查看样张，为每次成功渲染的草稿保留彩色和灰度校样。两张图可以沿用[同一套颜色、标记和示意算例](skills/academic-figures/references/paper-style.md)，分别安排版面。投稿前请对照论文核查选定的两张图。
 
 新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。[排版与连线规则](skills/academic-figures/references/profiles.md)
 

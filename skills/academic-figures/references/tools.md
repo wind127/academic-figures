@@ -1,3 +1,5 @@
+> 新绘机制和框架时先用[制图与看图流程](studio.md)完成逐稿查看与成组检查。此页的 framework.py 用于底层导出、已有稿件修改或复绘。
+
 # 工具与验收证据
 
 使用 Python 3.10+。在副本或新目录工作。全套环境用 `python scripts/setup_tools.py` 建立，再用 `python scripts/doctor.py --python` 查询独立环境的 Python 路径。后文 python 指查到的解释器，所需模块已安装时可以直接复用。脚本相对 Skill 根。按所需功能安装到获准的独立环境，无须为只读审图改动全局软件。
@@ -12,7 +14,7 @@
 
 ## 框架图一套源文件
 
-新绘方法图或示意图在脚本开头声明画布后用 `AF.paper()`，交付前运行 `python scripts/framework.py draw.js input out 182 --check-style`。复现旧稿或保护已有排版时沿用原脚本，不加检查开关。参数同 compose.py，input 可为本次新建空目录。可按需使用[结构组件](structure.md)。只给受限工具时通过其 render 运行同一脚本。输出目录必须不存在。原生转换也可独立运行 `python scripts/editable.py out/figure.svg another.pptx`。只处理自己生成且可信的静态 SVG。
+新绘方法图或示意图在脚本开头声明画布后用 `AF.paper()`，按 studio 的 draw 与 finish 执行交付检查。独立复绘和开发时可另用 `python scripts/framework.py draw.js input out 182 --check-style`。复现旧稿或保护已有排版时沿用原脚本，不加检查开关。参数同 compose.py，input 可为本次新建空目录。可按需使用[结构组件](structure.md)。只给受限工具时通过其 render 运行同一脚本。输出目录必须不存在。原生转换也可独立运行 `python scripts/editable.py out/figure.svg another.pptx`。只处理自己生成且可信的静态 SVG。
 
 为保留原生文字和图形，优先使用 vector.js 的基本形状、独立单行 text、group 和简单路径。混排只支持 [AF.paper 生成的扁平 tspan](structure.md)，PPTX 中映射为同一文本框内的可编辑字符。填色用 #RRGGBB，虚线用 line 的 dash。避免 CSS、滤镜、透明度、任意嵌套文字、嵌套 SVG、弧命令和复杂变换。画布宽高均须在 25.4–1422.4 mm。复杂图标可能只保留 SVG，此时需改用自绘图元或按 native.md 另制可编辑层。只在所需格式实存且可重开后宣称交付。
 

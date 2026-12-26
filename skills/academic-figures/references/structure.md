@@ -46,7 +46,7 @@ AF.entity('source','source-at-entry',r=>{
 
 ## 分区和标注
 
-- `panel(x,y,w,h,title,tone='green')` 虚线外框和浅底标题，白色内区左右各缩 10、顶部缩 64。
+- `panel(x,y,w,h,title,tone='green')` 虚线外框和浅底标题，白色内区左右各缩 10、顶部缩 64。多栏用 `panels(x,y,w,h,[{title,weight,tone},…],gap=16)` 返回内区端口。默认调用这些组件，避免手写彩条边、去掉外框或把所有内部对象都放入圆角卡片。共用坐标场景可采用单一白底。
 - `label(cx,cy,s,size=28,bold=false,color)` 单行标签。启用排版后支持角色字号与混合字符数组。
 - `chip(x,y,w,h,s,tone='blue',size=26)` 带字小块。`slices(x,y,w,h,labels,tones='blue',gap=7)` 横排等宽块，传同一填色或与标签等长的填色数组。
 - `focus(x,y,w,h,color)` 红色虚线框圈出局部。
@@ -57,6 +57,31 @@ AF.entity('source','source-at-entry',r=>{
 - `stack(x,y,w,h,n=3,tone='blue')` 错开叠放 n 层，返回最前层 `{x,y,w,h}` 供绘制内部操作。省略重复层时另标实际层数。
 - `graph(nodes,edges,r=10)` 节点为 `[cx,cy,tone]`，边为 `[起点序号,终点序号,color,dash]`，从 0 编号，配色和线型可省。边无箭头。
 - `net(x,y,w,h,counts,tones)` 相邻层全连接。传各层节点数数组，填色数组默认蓝、紫、绿循环。
+
+## 同轴主路与局部变化
+
+- `ports(x,y,w,h)` 返回矩形的 `{x,y,w,h,cx,cy,left,right,top,bottom}`。四边端口为中点坐标对。用同一份尺寸画对象、定义交接区域、给支路定位。
+- `spine(boxes,{vertical:false,at,across:false})` 从左到右依次连接两个以上矩形，`vertical:true` 从上到下。自动取全部矩形公共区间中点，`at` 可指定共享的纵坐标或横坐标。默认画普通箭头，全部跨分区时传 `across:true` 留白穿框。可附加 `route` 参数。返回各段的 `[起点,终点]` 数组，供标注沿线对象。出现错位或空间不足先排齐端口。非连续关系、错位支路及回边单独绘制。仍须从原文独立声明关键边。
+- `angle(center,from,to,r,{color,sw})` 三点均为 `[x,y]`，用已经画出的两射线端点作起止，以它们的公共原点为圆心绘制较小夹角的圆弧，不重复画射线。返回 `{degrees,mid}`，`mid` 为弧中点。半径不超过短边。示意计算用同一组坐标，原量需保持等比例，不从透视投影或非等比例图上读角度。
+- `delta(x,y,w,h,before,after,{kept,added,removed})` 传同一坐标系中等大的二维 0/1 掩码。空白、保留、新增和移除分别画白底、实底、黑加号、黑减号。三种状态填色默认蓝、绿、橙，可传其他 `tone`。用对应短图例说明含义。返回与掩码同形的端口表，每个格子附 `state`，取值 `empty`、`kept`、`added` 或 `removed`。只用于原文明确支持的离散关系，每格边长至少 16 单位。连续实测量走数据图。
+
+同位差异示例，印宽 90 mm。先从同一索引导出前后两幅掩码，再就地标出变化。样式表为相关对象指定颜色时用 `AF.entity` 绑定。
+
+```js
+const W=900,H=320;
+AF.paper();
+const src=[[1,0,0],[1,1,0]],dst=src.map(row=>[0,...row.slice(0,-1)]);
+const bounds=[[40,100,180,120],[360,100,180,120],[680,100,180,120]];
+for(const [i,mask] of [src,dst].entries())
+  AF.matrix(...bounds[i],mask.map(row=>row.map(v=>v?'blue':'#FFFFFF')));
+AF.delta(...bounds[2],src,dst);
+const boxes=bounds.map(b=>AF.ports(...b));
+AF.spine(boxes);
+['原区域（示意）','向右移动一格','移前与移后对照'].forEach(
+  (s,i)=>AF.label(boxes[i].cx,50,s,'module',true));
+AF.label(720,270,[{math:'+'},' 新增    ',{math:'−'},' 移出'],'note');
+AF.checkPaths({nodes:{a:bounds[0],b:bounds[1],c:bounds[2]},edges:[['a','b'],['b','c']]});
+```
 
 ## 连接
 

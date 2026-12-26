@@ -72,7 +72,9 @@ const AF = (() => {
   // Activate once before drawing. Keep existing recipes reproducible unless opted in.
   // Reference: 341.3 mm source slide placed at 182 mm, rounded to print pt.
   function paper(overrides={}) {
-    if (elements.length || text.paper) throw Error('Call AF.paper() once before drawing');
+    // A shared example is non-visual and may be attached by the job runner.
+    if (elements.some(e=>!e.startsWith('<metadata data-af-example=')) || text.paper)
+      throw Error('Call AF.paper() once before drawing');
     const pt={panel:9.6,part:10.13,module:8,note:7.47,system:10.93};
     if (sheet) Object.assign(pt,sheet.type);
     for (const [key,value] of Object.entries(overrides)) {
@@ -250,6 +252,80 @@ const AF = (() => {
     const cx=x+w/2,cy=y+h/2;
     return {x,y,w,h,cx,cy,top:[cx,y],bottom:[cx,y+h],left:[x,cy],right:[x+w,cy]};
   }
+  // One monotone flow through objects of unequal size. Work on their shared
+  // interval rather than bending at every object's geometric center.
+  function spine(nodes,{vertical=false,at,across=false,...opts}={}) {
+    if (!Array.isArray(nodes) || nodes.length<2 ||
+        nodes.some(n=>!n || ![n.x,n.y,n.w,n.h].every(Number.isFinite) || n.w<=0 || n.h<=0))
+      throw Error('AF.spine needs at least two finite, positive boxes');
+    const [x,y,w,h]=vertical?['y','x','h','w']:['x','y','w','h'];
+    const lo=Math.max(...nodes.map(n=>n[y])),hi=Math.min(...nodes.map(n=>n[y]+n[h]));
+    const pos=at??(lo+hi)/2, tip=opts.tip??14, pad=across?(opts.pad??14):0;
+    if (!Number.isFinite(pos) || !(lo<pos && pos<hi))
+      throw Error('AF.spine: align the boxes to share an interior port');
+    const pt=u=>vertical?[pos,u]:[u,pos];
+    const joints=nodes.slice(1).map((n,i)=>{
+      const a=nodes[i][x]+nodes[i][w],b=n[x];
+      if (!(tip>0 && pad>=0 && b-a>Math.max(2*pad,tip*1.25)))
+        throw Error('AF.spine: leave a clear gap in reading order');
+      return [pt(a),pt(b)];
+    });
+    for (const [a,b] of joints) {
+      if (across) bridge(a,b,opts);
+      else route([a,b],opts);
+    }
+    return joints;
+  }
+
+  // Mark the smaller angle between actual rays. Cubic segments of at most
+  // 90 degrees stay editable and use the same endpoints as the source drawing.
+  function angle(center,from,to,r,{color=ink,sw=3}={}) {
+    if (![center,from,to].every(p=>Array.isArray(p) && p.length===2 && p.every(Number.isFinite))
+        || ![r,sw].every(v=>Number.isFinite(v) && v>0))
+      throw Error('AF.angle needs finite points and positive radius and width');
+    const [x,y]=center;
+    const direction=([u,v])=>{
+      if (Math.hypot(u-x,v-y)<r) throw Error('AF.angle: radius exceeds ray');
+      return Math.atan2(v-y,u-x);
+    };
+    const a=direction(from),d=direction(to)-a;
+    const sweep=Math.atan2(Math.sin(d),Math.cos(d));
+    if (Math.abs(sweep)<1e-9) throw Error('AF.angle: coincident rays');
+    const step=sweep/(Math.abs(sweep)>Math.PI/2?2:1),k=4/3*Math.tan(step/4);
+    const point=(t,b=0)=>[x+r*(Math.cos(t)-b*Math.sin(t)),y+r*(Math.sin(t)+b*Math.cos(t))];
+    let cmd='M '+point(a).join(' ');
+    for (let i=0;i<(step===sweep?1:2);i++) {
+      const t=a+i*step,u=t+step;
+      cmd+=' C '+[...point(t,k),...point(u,-k),...point(u)].join(' ');
+    }
+    path(cmd,color,sw,'none');
+    return {degrees:Math.abs(sweep)*180/Math.PI,mid:point(a+sweep/2)};
+  }
+
+  // Two categorical masks in the same coordinate frame. The two black
+  // strokes distinguish removals and additions even on a grayscale proof.
+  function delta(x,y,w,h,before,after,{kept='blue',added='green',removed='orange'}={}) {
+    const binary=m=>Array.isArray(m) && m.length && m.every(row=>
+      Array.isArray(row) && row.length && row.length===m[0].length && row.every(v=>v===0||v===1));
+    if (!binary(before) || !binary(after) || before.length!==after.length ||
+        before[0].length!==after[0].length || ![x,y,w,h].every(Number.isFinite))
+      throw Error('AF.delta requires two aligned rectangular 0/1 masks');
+    const dw=w/before[0].length,dh=h/before.length,size=Math.min(dw,dh);
+    if (size<16) throw Error('AF.delta: enlarge the cells or show a smaller region');
+    const fills=[white,paint(added),paint(removed),paint(kept)];
+    const states=['empty','added','removed','kept'];
+    return before.map((row,i)=>row.map((v,j)=>{
+      const key=2*v+after[i][j],a=ports(x+j*dw,y+i*dh,dw,dh);
+      rect(a.x,a.y,dw,dh,fills[key],'#536D82',1.5);
+      if (key===1 || key===2) {
+        const s=Math.min(size*.25,11);
+        line(a.cx-s,a.cy,a.cx+s,a.cy,'#000000',2.4);
+        if (key===1) line(a.cx,a.cy-s,a.cx,a.cy+s,'#000000',2.4);
+      }
+      return {...a,state:states[key]};
+    }));
+  }
+
   function panels(x,y,w,h,parts,gap=16) {
     const sum=parts.reduce((n,p)=>n+(p.weight??1),0);
     if (!parts.length || gap<0 || parts.some(p=>!((p.weight??1)>0)))
@@ -420,5 +496,5 @@ const AF = (() => {
     return copy;
   }
   return {paper,checkPaths,example,role,entity,roleMark,roleLine,panel,label,sum,chip,slices,vec,matrix,stack,graph,net,focus,route,fork,bridge,track,concat,
-          panels,lanes,embed,pick,link,attention,layers,symbol};
+          ports,spine,angle,delta,panels,lanes,embed,pick,link,attention,layers,symbol};
 })();
