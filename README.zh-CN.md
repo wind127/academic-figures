@@ -1,8 +1,8 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [下载 v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
 
-![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.6.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.6.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.6.0](https://img.shields.io/badge/版本-v0.6.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.6.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
 
 **给 Codex 一篇论文，得到能在 PowerPoint 里继续修改的学术插图。** 这款 Skill 面向研究生和科研人员。用一张图讲清关键决策或整套方法，用代码把原始记录画成实验图。返修时可以只改一条支路，投稿前按实际栏宽检查文字和连线。
 
@@ -10,9 +10,9 @@
 
 **轨迹 A 原本得分最高，为什么最后选了 B？** 沿蓝色轨迹看路口。按预测，自车沿 A 行驶会与橙色车辆在同一时刻发生碰撞，A 的分数从 0.5 降至 0。B 保留 0.4 分，成为首选。
 
-[![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
+[![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure-zh.png)](examples/sparsedrive/figure-zh.pdf)
 
-**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/sparsedrive/figure.pptx)** · [矢量 PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+**[可编辑 PPTX](examples/sparsedrive/figure-zh.pptx?raw=true)** · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
 
 这张原创示意图由 v0.3.0 结合项目绘图规范绘制。分数取自 [Sun 等人的 SparseDrive 论文图 4](https://arxiv.org/html/2405.19620v2#S3.F4)，仅用于说明选轨过程。
 
@@ -50,19 +50,9 @@ $academic-figures 请根据这篇论文直接绘制一张高质量的中文整�
 
 [![ET-BERT 把相邻字节组成词元，预测被遮住的词元，再将预训练编码器迁移到流量分类任务。](examples/et-bert/figure-zh.png)](examples/et-bert/figure-zh.pdf)
 
-**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/et-bert/figure-zh.pptx)** · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](examples/et-bert/figure.png)
+**[可编辑 PPTX](examples/et-bert/figure-zh.pptx?raw=true)** · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](README.md#et-bert)
 
 这是依据 [Lin 等人的论文（WWW 2022）](https://arxiv.org/pdf/2202.06335#page=3)专门设计的原始示例。[查看逐步图解](examples/et-bert/README.md#中文)。
-
-## AutoCCL
-
-**一篇论文，一句提示词，全程没有人工修图。** 在无历史对话的新会话中，Codex 加载本 Skill，读取去掉原图和图注的 [AutoCCL 论文文本](https://www.usenix.org/conference/nsdi25/presentation/xu-guanbin)，自主绘制并检查了三版，最终交付下图。
-
-[![AutoCCL 测量双 GPU 执行 AllGather 的耗时，搜索配置，再将下一次试用的配置广播给组内节点。](examples/autoccl/figure.png)](examples/autoccl/figure.pdf)
-
-**[可编辑 PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/autoccl/figure.pptx)** · [矢量 PDF](examples/autoccl/figure.pdf) · [SVG](examples/autoccl/figure.svg) · [PNG](examples/autoccl/figure.png) · [绘图源码](examples/autoccl/draw.js) · [原始提示词与图解](examples/autoccl/README.md#中文)
-
-沿红色标出的线程数看它怎样从 **32 变成 64**。主节点根据通信耗时决定下一步尝试的参数，再将配置同步给组内所有节点。这里的 64 是论文算例中下一次要试的线程数，最优值仍需后续测量。
 
 ## 更多用法
 
@@ -76,7 +66,7 @@ $academic-figures 请根据这篇论文直接绘制一张高质量的中文整�
 
 ## 复现示例
 
-[本地复现步骤](docs/setup.md#rebuild-the-examples) · [Skill 入口](skills/academic-figures/SKILL.md) · [SparseDrive](examples/sparsedrive/) · [ET-BERT](examples/et-bert/) · [AutoCCL](examples/autoccl/) · [单步示意图](examples/mechanism/) · [掩码自编码器](examples/mae/) · [图块颜色统计](examples/patches/) · [合成数据混淆矩阵](examples/calibration/)
+[本地复现步骤](docs/setup.md#rebuild-the-examples) · [Skill 入口](skills/academic-figures/SKILL.md) · [SparseDrive](examples/sparsedrive/) · [ET-BERT](examples/et-bert/) · [单步示意图](examples/mechanism/) · [掩码自编码器](examples/mae/) · [图块颜色统计](examples/patches/) · [合成数据混淆矩阵](examples/calibration/)
 
 ## 许可
 

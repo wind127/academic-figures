@@ -1,6 +1,6 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [Download v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.6.0](https://github.com/wind127/academic-figures/releases/tag/v0.6.0)
 
 ![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.6.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.6.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
 
@@ -10,11 +10,11 @@
 
 **Why does the car choose B when A starts with the highest score?** Follow the blue paths through the intersection. A would meet another car at the same time, so its score drops from 0.5 to zero. B keeps its 0.4 and wins.
 
-[![SparseDrive example with Chinese labels. A blue car has three right turns. The orange car’s predicted path conflicts with A. The score bars show why B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
+[![SparseDrive compares three right turns for the blue car. A predicted collision with the orange car drops A’s score to zero, so B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
 
-**[Editable PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/sparsedrive/figure.pptx)** · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [English walkthrough](examples/sparsedrive/README.md#english)
+**[Editable PPTX](examples/sparsedrive/figure.pptx?raw=true)** · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [English walkthrough](examples/sparsedrive/README.md#english)
 
-This original illustration was drawn with v0.3.0 using project-specific guidance. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
+The English figure uses the same vector drawing as the original Chinese version created with v0.3.0. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
 
 ## Install in Codex
 
@@ -50,19 +50,9 @@ For figures in one paper, [share a style file](skills/academic-figures/reference
 
 [![ET-BERT turns pairs of bytes into tokens, predicts a masked token and transfers the encoder to traffic classification.](examples/et-bert/figure.png)](examples/et-bert/figure.pdf)
 
-**[Editable PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/et-bert/figure.pptx)** · [Vector PDF](examples/et-bert/figure.pdf) · [SVG](examples/et-bert/figure.svg) · [PNG](examples/et-bert/figure.png) · [Python source](examples/et-bert/build.py) · [Chinese figure](examples/et-bert/figure-zh.png)
+**[Editable PPTX](examples/et-bert/figure.pptx?raw=true)** · [Vector PDF](examples/et-bert/figure.pdf) · [SVG](examples/et-bert/figure.svg) · [PNG](examples/et-bert/figure.png) · [Python source](examples/et-bert/build.py) · [Chinese version](README.zh-CN.md#et-bert)
 
 The original reference example is a custom illustration based on [Lin et al., WWW 2022](https://arxiv.org/pdf/2202.06335#page=3). [Walk through the example](examples/et-bert/README.md#english).
-
-## AutoCCL
-
-**One paper, one request, no manual edits.** In a fresh session, Codex used this skill to draw the Chinese diagram below from the [AutoCCL paper](https://www.usenix.org/conference/nsdi25/presentation/xu-guanbin). The session had the paper text without the authors’ figures or captions. It rendered three drafts and selected the final one.
-
-[![AutoCCL measures an AllGather operation on two GPUs, searches configurations and broadcasts the next setting to both GPUs. Labels are in Chinese.](examples/autoccl/figure.png)](examples/autoccl/figure.pdf)
-
-**[Editable PPTX](https://raw.githubusercontent.com/wind127/academic-figures/v0.6.0/examples/autoccl/figure.pptx)** · [Vector PDF](examples/autoccl/figure.pdf) · [SVG](examples/autoccl/figure.svg) · [PNG](examples/autoccl/figure.png) · [Drawing source](examples/autoccl/draw.js) · [Exact prompt and English walkthrough](examples/autoccl/README.md#english)
-
-Follow the highlighted thread count from **32 to 64**. The leader measures a communication task, chooses the next configuration to try, then sends it to the group. The paper uses this example to explain one search step. The best setting is still unknown.
 
 ## More ways to use the skill
 
@@ -76,7 +66,7 @@ The skill supports English and Chinese, [editable diagrams](skills/academic-figu
 
 ## Reproduce the examples
 
-[Build from source](docs/setup.md#rebuild-the-examples) · [Skill instructions](skills/academic-figures/SKILL.md) · [SparseDrive](examples/sparsedrive/) · [ET-BERT](examples/et-bert/) · [AutoCCL](examples/autoccl/) · [Single-step example](examples/mechanism/) · [Masked autoencoder](examples/mae/) · [Patch colors](examples/patches/) · [Synthetic confusion matrices](examples/calibration/)
+[Build from source](docs/setup.md#rebuild-the-examples) · [Skill instructions](skills/academic-figures/SKILL.md) · [SparseDrive](examples/sparsedrive/) · [ET-BERT](examples/et-bert/) · [Single-step example](examples/mechanism/) · [Masked autoencoder](examples/mae/) · [Patch colors](examples/patches/) · [Synthetic confusion matrices](examples/calibration/)
 
 ## License
 

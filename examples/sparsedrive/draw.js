@@ -1,6 +1,9 @@
 // Original native vector geometry. All coordinates use the same 1800 x 1004 canvas.
 const W=1800,H=1004;
 AF.paper();
+// The standalone recipe retains the original Chinese labels.
+const zh=typeof language==='undefined'||language==='zh';
+const tr=(english,chinese)=>zh?chinese:english;
 const ink='#1B3247',white='#FFFFFF',muted='#557589',outline='#7593A7',
       blue='#1261AC',sky='#74B9EE',ice='#EAF5FF',org='#B85713',amber='#F9AF5D',sand='#FFF2DE',
       jade='#107966',sea='#DDF4EB',violet='#6959A3',lav='#F2EFFC',red='#BD3045',rose='#FDE7E8';
@@ -116,21 +119,21 @@ branch.forEach(a=>a.newScore=a.hit?0:a.raw);
 const winner=branch.reduce((a,b)=>a.newScore>b.newScore?a:b);
 if(winner.id!=='B'||branch[0].at.join()!==carMotion[0][1].slice(-2).join())throw Error('check the example');
 group('zones',()=>{
- AF.panel(6,6,486,992,'(a) 并行解码多模态轨迹','green');
- AF.panel(508,6,746,992,'(b) 右转候选的碰撞检查','orange');
- AF.panel(1270,6,524,992,'(c) 重评分后选择轨迹','purple');
+ AF.panel(6,6,486,992,tr('(a) Parallel path decoding','(a) 并行解码多模态轨迹'),'green');
+ AF.panel(508,6,746,992,tr('(b) Check right turns for collisions','(b) 右转候选的碰撞检查'),'orange');
+ AF.panel(1270,6,524,992,tr('(c) Rescore and select a path','(c) 重评分后选择轨迹'),'purple');
 });
 group('parallel-input',()=>{
- big(249,108,'时空交互后的实例特征');
+ big(zh?249:280,108,tr('Spatiotemporal features','时空交互后的实例特征'));
  AF.fork([101,111],[[82,166],[82,573]],42,{tip:13});
 });
 function decode(prefix,y,isEgo){
  const f=isEgo?ice:sand,c=isEgo?blue:org;
  group(prefix+'-decode',()=>{
   const a=y+14;
-  big(153,a,isEgo?'自车规划':'周车预测');
-  const label=isEgo?'规划':'运动';
-  txt(153,a+50,isEgo?'自车特征':'周车特征');txt(360,a+50,label+'模式查询');
+  big(zh?153:264,a,isEgo?tr('Plan the ego car’s path','自车规划'):tr('Predict other cars’ paths','周车预测'));
+  txt(153,a+50,isEgo?tr('Ego features','自车特征'):tr('Car features','周车特征'));
+  txt(360,a+50,isEgo?tr('Plan queries','规划模式查询'):tr('Motion queries','运动模式查询'));
   box(83,a+77,140,45,f,c,7);
   const sub=isEgo?'e':'d';
   AF.label(153,a+96,[{v:'F'},{sub}],'module');
@@ -152,7 +155,7 @@ group('vehicle-forecast',()=>{
    dot(106,y,5.8,c);
  }
  car('agent-input',389,425,.77,'other',-Math.PI/2);
- txt(262,509,'每辆周车 6 条，各 12 个时刻');
+ txt(262,509,tr('6 paths per car, 12 steps each','每辆周车 6 条，各 12 个时刻'));
 });
 group('ego-forecast',()=>{
  for(let k=-1;k<=1;k++){
@@ -164,30 +167,31 @@ group('ego-forecast',()=>{
   }
  }
  car('ego-input',264,901,.65);
- txt(124,909,'左转');bold(402,909,'右转');txt(264,773,'直行');
- txt(253,956,'每个指令 6 条，各 6 个时刻');
+ txt(124,909,tr('Left','左转'));bold(402,909,tr('Right','右转'));txt(264,773,tr('Straight','直行'));
+ txt(253,956,tr('6 plans per command, 6 steps each','每个指令 6 条，各 6 个时刻'));
 });
 group('intersection-caption',()=>{
- bold(881,113,'每辆周车取置信度最高的 2 条预测轨迹');
- line(565,160,619,160,org,6,'14 9');txt(689,160,'周车预测');
- line(774,160,827,160,blue,6.4);txt(896,160,'自车候选');circle(989,160,9,white,blue,4);txt(1109,160,'同一时刻位置');
+ bold(881,113,tr('Check the two most likely paths for each other car','每辆周车取置信度最高的 2 条预测轨迹'));
+ line(565,160,619,160,org,6,'14 9');txt(689,160,tr('Other car','周车预测'));
+ line(774,160,827,160,blue,6.4);txt(896,160,tr('Ego plans','自车候选'));
+ circle(989,160,9,white,blue,4);txt(1109,160,tr('Same time step','同一时刻位置'));
 });
 roadway('same-time-check');
 group('impact-callout',()=>{
- box(604,368,200,64,white,red,10);big(704,400,'同一时刻碰撞');
+ box(604,368,200,64,white,red,10);big(704,400,tr('Collision','同一时刻碰撞'));
  line(790,432,825,458,red,2.8);
 });
 group('drive-command',()=>{
  box(550,847,353,58,ice,blue,10);
- bold(632,876,'驾驶指令');turnGlyph(736,876,.85,1,blue);
- big(828,876,'右转');
- rt(904,876,965,blue);bold(1091,876,'保留右转候选');
- txt(881,950,'右转候选仅绘 3 条（示意）');
+ bold(632,876,tr('Command','驾驶指令'));turnGlyph(736,876,.85,1,blue);
+ big(828,876,tr('Right','右转'));
+ rt(904,876,965,blue);bold(1091,876,tr('Keep right turns','保留右转候选'));
+ txt(881,950,tr('Three of the six right turns are shown','右转候选仅绘 3 条（示意）'));
 });
 group('scores',()=>{
- big(1532,118,'预测碰撞则置零，否则保留原分');
+ big(1532,118,tr('Set scores to 0 for collisions','预测碰撞则置零，否则保留原分'));
  box(1307,156,456,307,white,outline,10,1.7);
- bold(1351,194,'轨迹');bold(1468,194,'原始分');bold(1663,194,'调整后');
+ bold(1351,194,tr('Path','轨迹'));bold(1468,194,tr('Original','原始分'));bold(1663,194,tr('Adjusted','调整后'));
  const bar=(x,y,v,c)=>{
   const w=100*v/.5;
   rect(x,y-13,100,26,'#EBF0F4');
@@ -202,11 +206,11 @@ group('scores',()=>{
   bind('right-'+a.id,['Fig4',a.id],{before:a.raw,hit:a.hit,after:a.newScore},[1351,y]);
  })
  dn(1532,463,510);
- big(1532,538,'取调整后得分最高的轨迹');
+ big(1532,538,tr('Select the top-scoring path','取调整后得分最高的轨迹'));
 });
 const outScale=.61;
 roadway('chosen-path',1532-881*outScale,578-194*outScale,outScale,true);
-group('path-id',()=>{tag(1615,901,winner.id,jade,white,22);bold(1679,901,'入选')});
+group('path-id',()=>{tag(1615,901,winner.id,jade,white,22);bold(1679,901,tr('wins','入选'))});
 
 group('pass-modes',()=>{
  link(440,546,435,org);link(451,546,876,blue);link(1213,1307,334);
