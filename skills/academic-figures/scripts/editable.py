@@ -6,6 +6,7 @@ Only uniform positive scaling, translation, solid colors and named groups
 are portable here. CSS blocks, opacity, markers, arcs and images are rejected.
 """
 import argparse
+from copy import deepcopy
 from math import isfinite
 from pathlib import Path
 import re
@@ -222,7 +223,32 @@ def _line_style(obj, style, width):
     _child(line, join, **({"lim": "400000"} if join == "miter" else {}))
 
 
-def _text(canvas, name, value, x, y, scale, style, paint):
+def _inline(elem):
+    """Only accept the flat, relative script runs emitted by AF.paper."""
+    if elem.text:
+        raise ValueError("Use a tspan for each inline run")
+    parts = []
+    for child in elem:
+        kind = child.get("data-af-kind")
+        if (child.tag not in ("tspan", "{http://www.w3.org/2000/svg}tspan")
+                or len(child) or child.tail or not child.text
+                or kind not in ("v", "math", "plain", "sub", "sup")):
+            raise ValueError("Unsupported nested text")
+        font = "Arial" if kind == "plain" else "Times New Roman"
+        family = "Arial,Microsoft YaHei,sans-serif" if kind == "plain" else "Times New Roman,serif"
+        italic = child.get("font-style") == "italic"
+        expected = {"data-af-kind": kind, "font-family": family,
+                    "font-style": "italic" if italic else "normal"}
+        shift = {"sub": -22500, "sup": 30000}.get(kind, 0)
+        if shift:
+            expected.update({"font-size": "75%", "baseline-shift": "-46%" if shift < 0 else "23%"})
+        if child.attrib != expected or (not shift and italic != (kind == "v")):
+            raise ValueError("Use AF.paper inline styles without positioning or custom CSS")
+        parts.append((child.text, font, italic, shift))
+    return parts
+
+
+def _text(canvas, name, value, x, y, scale, style, paint, parts=None):
     if paint["stroke"]:
         raise ValueError("Outlined text is not supported")
     if not value or not paint["fill"]:
@@ -262,6 +288,31 @@ def _text(canvas, name, value, x, y, scale, style, paint):
         run.set("sz", str(size))
     for font in obj._element.xpath(".//a:ea"):
         font.set("typeface", east_asian)
+    if parts:
+        # Keep a mixed label in one editable textbox. DrawingML baseline is
+        # measured in thousandths of a percent of the parent font size.
+        runs = obj._element.xpath(".//a:r")
+        if len(runs) != 1:
+            raise ValueError("Inline labels must fit on a single line")
+        original = runs[0]
+        for content, face, italic, shift in parts:
+            child = deepcopy(original)
+            child.t.text = content
+            props = child.get_or_add_rPr()
+            props.set("i", "1" if italic else "0")
+            props.find("{*}latin").set("typeface", face)
+            if face == "Times New Roman":
+                props.find("{*}ea").set("typeface", face)
+            if shift:
+                # The tested Impress reader reduces shifted text to 58%.
+                # Match SVG's 75% script height; keep the absolute baseline shift.
+                script_size = round(size * 75 / 58)
+                if script_size > 400000:
+                    raise ValueError("Script size outside PowerPoint range")
+                props.set("sz", str(script_size))
+                props.set("baseline", str(round(shift * size / script_size)))
+            original.addprevious(child)
+        original.getparent().remove(original)
     return obj
 
 
@@ -282,7 +333,9 @@ def _draw(canvas, elem, tag, name, style, transform):
                  width=width*scale*_PT_MM)
     if tag == "text":
         x, y = point(length("x")+length("dx"), length("y")+length("dy"))
-        return _text(canvas, name, elem.text or "", x, y, scale, style, paint)
+        parts = _inline(elem) if len(elem) else None
+        value = "".join(p[0] for p in parts) if parts else elem.text or ""
+        return _text(canvas, name, value, x, y, scale, style, paint, parts)
     if tag == "rect":
         x, y = point(length("x"), length("y"))
         w, h = length("width")*scale, length("height")*scale
@@ -370,7 +423,7 @@ def convert(svg_path, pptx_path):
             if tag == "g" and children:
                 return canvas._add(name, canvas.slide.shapes.add_group_shape, children)
             return None
-        if len(elem):
+        if len(elem) and tag != "text":
             raise ValueError(f"Nested content in {tag} {name!r} is not supported")
         try:
             return _draw(canvas, elem, tag, name, style, transform)

@@ -7,6 +7,8 @@ from pptx import Presentation
 
 import compose
 import editable
+from routing import inspect_routes
+from typography import inspect_type
 
 
 def inspect_layout(meta, proof):
@@ -37,7 +39,8 @@ def finalize(folder):
     p=Path(folder)
     meta=json.loads((p/'mapping.json').read_text(encoding='utf8'))
     proof=json.loads((p/'figure-proof.json').read_text(encoding='utf8'))
-    checks=inspect_layout(meta,proof)
+    checks={'routes': inspect_routes(meta)}
+    checks.update(inspect_layout(meta, proof))
     deck=p/'figure.pptx'
     try:
         if deck.exists():
@@ -50,11 +53,29 @@ def finalize(folder):
             raise ValueError('Unexpected page count, duplicate object IDs or bitmap')
         checks['native']=dict(text=len(page.xpath('.//a:t')),groups=len(page.xpath('.//p:grpSp')),
                               sha256=hashlib.sha256(deck.read_bytes()).hexdigest())
+        checks['typography'] = inspect_type(p/'figure.svg', p/'figure.pdf', page)
     except (ValueError,KeyError,TypeError,NotImplementedError,OverflowError) as exc:
         checks['native_error']=str(exc)[:260]
     with (p/'review.json').open('x',encoding='utf8') as f:
         json.dump(checks,f,ensure_ascii=False,indent=2)
-    return {k:(v[:8] if isinstance(v,list) else v) for k,v in checks.items()}
+    # Keep the actionable summary near the start for bounded preview tools.
+    summary = {}
+    for key in ("native_error", "typography", "routes"):
+        if key not in checks:
+            continue
+        item = checks[key]
+        if isinstance(item, dict):
+            item = {k: (v[:3] if isinstance(v, list) else v) for k, v in item.items()}
+        summary[key] = item
+    for key, value in checks.items():
+        if key not in summary:
+            summary[key] = value[:8] if isinstance(value, list) else value
+    return summary
+
+
+def style_issues(review):
+    return (not review.get("typography") or bool(review["typography"]["issues"])
+            or bool(review["routes"]["warnings"]))
 
 
 def build(src,inp,dest,width=182,allow=()):
@@ -70,8 +91,12 @@ if __name__=='__main__':
     ap.add_argument('output',type=Path)
     ap.add_argument('width',type=float,nargs='?',default=182)
     ap.add_argument('icons',nargs='*')
+    ap.add_argument('--check-style', action='store_true',
+                    help='Exit nonzero after saving if typography or routing needs revision')
     a=ap.parse_args()
     res=build(a.source.read_text(encoding='utf-8-sig'),a.inputs,a.output,a.width,set(a.icons))
     print(json.dumps(res,ensure_ascii=False))
     if 'native_error' in res['review']:
         raise SystemExit('Native export incomplete. See review.json. SVG and PDF retained.')
+    if a.check_style and style_issues(res['review']):
+        raise SystemExit('Review typography and routes in review.json. Draft retained.')

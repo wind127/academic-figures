@@ -18,8 +18,60 @@ const AF = (() => {
   function span(w,h) {
     if (!(w > 0 && h > 0)) throw Error('AF: insufficient space');
   }
+  // Activate once before drawing. Keep existing recipes reproducible unless opted in.
+  // Reference: 341.3 mm source slide placed at 182 mm, rounded to print pt.
+  function paper(overrides={}) {
+    if (elements.length || text.paper) throw Error('Call AF.paper() once before drawing');
+    const pt={panel:9.6,part:10.13,module:8,note:7.47,system:10.93};
+    for (const [key,value] of Object.entries(overrides)) {
+      if (!Object.prototype.hasOwnProperty.call(pt,key) || !(Number.isFinite(value) && value>0))
+        throw Error('AF.paper: expected a role and print size in pt');
+      pt[key]=value;
+    }
+    const units=W*25.4/(72*widthMM);
+    // Numeric sizes from existing component calls are grouped by design tier.
+    function tier(size) {
+      if (typeof size==='string' && Object.prototype.hasOwnProperty.call(pt,size)) return size;
+      if (!(Number.isFinite(size) && size>0)) throw Error('AF.paper: invalid size or role');
+      return size>=32?'panel':size>=27?'module':'note';
+    }
+    const bodyFont='Arial,Microsoft YaHei,sans-serif', formula='Times New Roman,serif';
+    function spanOf(run) {
+      if (typeof run==='string' || typeof run==='number') run={plain:run};
+      const kinds=['plain','math','v','sub','sup'].filter(k=>run!=null && run[k]!=null);
+      if (kinds.length!==1) throw Error('Expected plain, math, v, sub or sup');
+      const kind=kinds[0], value=run[kind];
+      if (!['string','number'].includes(typeof value) || !String(value)) throw Error('Expected nonempty inline text');
+      const shifted=kind==='sub'||kind==='sup';
+      const italic=kind==='v'||(shifted&&run.italic===true);
+      const a={'data-af-kind':kind,'font-family':kind==='plain'?bodyFont:formula,
+               'font-style':italic?'italic':'normal'};
+      if (shifted) {
+        a['font-size']='75%';
+        a['baseline-shift']=kind==='sub'?'-46%':'23%';
+      }
+      return '<tspan'+attrs(a)+'>'+esc(value)+'</tspan>';
+    }
+    text.paper=(x,y,value,size,weight,anchor,font)=>{
+      const role=tier(size), px=pt[role]*units;
+      const mixed=Array.isArray(value);
+      if (mixed && !value.length) throw Error('Expected at least one inline run');
+      const body=mixed?value.map(spanOf).join(''):esc(value);
+      el('text',{x,y,'data-af-role':role,'text-anchor':anchor,'dominant-baseline':'central',
+         'font-family':!mixed && /Times New Roman/i.test(font)?formula:bodyFont,
+         'font-size':px,'font-weight':role==='part'?700:weight,fill:'#000000'},body);
+    };
+  }
   function label(cx,cy,s,size = 28,bold = false,color = ink) {
     text(cx,cy,s,size,bold ? 700 : 400,color);
+  }
+  // A branch may own the outline, never the mathematical sign.
+  function sum(cx,cy,r,stroke=ink,sw=3) {
+    if (!(r>sw && sw>0)) throw Error('AF.sum needs room for a visible sign');
+    circle(cx,cy,r,white,stroke,sw);
+    const d=r*.57;
+    line(cx-d,cy,cx+d,cy,'#000000',sw);
+    line(cx,cy-d,cx,cy+d,'#000000',sw);
   }
   function focus(x,y,w,h,color = '#A64350') {
     span(w,h);
@@ -87,9 +139,10 @@ const AF = (() => {
     });
     graph(nodes,edges,r);
   }
-  function route(points,{color = ink,sw = 3,dash = 'none',tip = 14} = {}) {
+  function route(points,{color = ink,sw = 3,dash = 'none',tip = 14,purpose,reason} = {},kind = 'route') {
     const p = points.filter(([x,y],i) => !i || x!==points[i-1][0] || y!==points[i-1][1]);
     if (p.length<2) throw Error('AF: empty route');
+    result.recordRoute(kind,points,tip,purpose,reason);
     for (let i=1; i<p.length; i++) {
       const [x,y] = p[i-1], [u,v] = p[i];
       if (!tip || i<p.length-1) { line(x,y,u,v,color,sw,dash); continue; }
@@ -106,9 +159,9 @@ const AF = (() => {
     const joint = point(root[i]), slots = [root[i],...ends.map(p => p[i])];
     const plain = {...opts,tip:0};
     if (Math.min(...slots) < Math.max(...slots))
-      route([point(Math.min(...slots)),point(Math.max(...slots))],plain);
-    route(opts.merge ? [joint,root] : [root,joint],opts.merge ? opts : plain);
-    ends.forEach(p => route(opts.merge ? [p,point(p[i])] : [point(p[i]),p],opts.merge ? plain : opts));
+      route([point(Math.min(...slots)),point(Math.max(...slots))],plain,'fork');
+    route(opts.merge ? [joint,root] : [root,joint],opts.merge ? opts : plain,'fork');
+    ends.forEach(p => route(opts.merge ? [p,point(p[i])] : [point(p[i]),p],opts.merge ? plain : opts,'fork'));
     circle(joint[0],joint[1],4,opts.color || ink,'none',0);
   }
   // Leave a gap in two adjacent panel borders. Keep channel clear of other content.
@@ -184,7 +237,7 @@ const AF = (() => {
       const v=y+i*(height+gapY);
       if (name) text(x-12,v+height/2,name,size,700,ink,'end');
       const cells=lanes(x,v,w,height,items,opts);
-      if (i && op) cells.forEach(a=>label(a.cx,v-gapY/2,op,size,true));
+      if (i && op) cells.forEach(a=>label(a.cx,v-gapY/2,text.paper?[{math:op}]:op,size,true));
       return cells;
     });
   }
@@ -291,6 +344,6 @@ const AF = (() => {
     } else throw Error('AF.symbol: unsupported kind '+kind);
     return a;
   }
-  return {panel,label,chip,slices,vec,matrix,stack,graph,net,focus,route,fork,bridge,track,concat,
+  return {paper,panel,label,sum,chip,slices,vec,matrix,stack,graph,net,focus,route,fork,bridge,track,concat,
           panels,lanes,embed,pick,link,attention,layers,symbol};
 })();

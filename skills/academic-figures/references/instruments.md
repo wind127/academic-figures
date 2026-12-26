@@ -13,6 +13,7 @@
 
 ```js
 const W=780,H=600, ids=['a','b','c','d'], target='c';
+AF.paper();
 const row=f=>ids.map((id,i)=>({id,...f(i)}));
 group('sum',()=>AF.embed(136,28,590,119,[
   {name:'词元',items:row(i=>({label:ids[i]}))},
@@ -27,7 +28,7 @@ group('encoder',()=>AF.layers(78,205,625,208,[
 group('select',()=>{
   AF.route([[431,416],[431,451]]);
   AF.label(72,480,'隐状态');
-  const r=AF.lanes(136,456,590,48,row(i=>({label:'h'+(i+1)})));
+  const r=AF.lanes(136,456,590,48,row(i=>({label:[{v:'h'},{sub:i+1}]})));
   AF.pick(r,target,[r[ids.indexOf(target)].cx,550]);
   AF.label(r[ids.indexOf(target)].cx,573,'送入分类器');
 });
@@ -37,6 +38,7 @@ group('select',()=>{
 
 ```js
 const W=860,H=310;
+AF.paper();
 group('zones',()=>AF.panels(6,6,848,298,[
   {title:'文档采集',weight:2},{title:'存储',tone:'purple'}
 ]));

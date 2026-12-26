@@ -2,12 +2,29 @@
 
 在 `draw.js` 按需组合。用位置和颜色追踪同一对象，对齐并行路径，把分叉和汇合连到实际操作。用 `group('唯一名称',()=>{…})` 分组。
 
-下列接口省略 `AF.`。矩形给左上角和总宽高，节点和文字给中心。[印宽](profiles.md) 182 mm 时建议画布宽 1800，字号 26–34。`color` 用 `#RRGGBB`，填色 `tone` 还可选 `blue green orange purple red gray`。
+下列接口省略 `AF.`。矩形给左上角和总宽高，节点和文字给中心。[印宽](profiles.md) 182 mm 时建议画布宽 1800。字号按印宽和层级确定。`color` 用 `#RRGGBB`，填色 `tone` 还可选 `blue green orange purple red gray`。
+
+## 新绘时先启用排版规范
+
+在 `const W=…,H=…` 后、任何图元之前调用一次 `AF.paper()`。普通 `text` 和 AF 组件的文字随之统一为黑色，原来的填色参数仍作用于图形和箭头。旧脚本不调用时保留原样，复现旧稿或保护局改范围时勿自动套用。原始 `el`、`raw` 和短线组成的运算符要另核。
+
+```js
+const W=1800,H=410;
+AF.paper();
+AF.panel(10,10,1780,390,'(a) 逐层变换');
+AF.label(900,150,['第 ',{v:'L'},' 层输出'],'module',true);
+AF.label(900,234,[{v:'x'},{sub:'i',italic:true},{math:' = 2 × '},{v:'t'},{sup:2}],'module');
+AF.label(900,314,'MLP  ·  32 ms','note');
+```
+
+- 普通中文、英文缩写和普通数值直接写。标签含公式时传数组，各段在同一个文本框内编辑。`{v:'x'}` 是斜体变量，`{math:' = 2 × '}` 是公式中的正体运算符和数字。上下标用 `{sub:0}`、`{sup:2}`，变量下标用 `{sub:'i',italic:true}`。各段只传单行文字，按含义拆分。不要把 `F × C`、有下标的变量或整条公式作为普通字符串。索引基线单独检查。
+- 新标签优先传 `'panel'`、`'part'`、`'module'`、`'note'` 或 `'system'`。用 `AF.paper({module:8.5,note:8})` 可按期刊修改整级的**成品 pt**。在规范模式下，兼容组件传入的数值只作层级选择，低于 27、27 至小于 32、32 及以上分别映射为说明、模块和栏标题。缩放组还会改变最终字号，优先用原比例。不要给单个长词另降一级。
+- 圈内加号用 `AF.sum(cx,cy,r,stroke,sw=3)` 画白底圆圈和黑色加号，stroke 只控制圈边。若自行画十字，笔画也用纯黑。没有层级标记或不确定的公式请查看 `review.json`。
 
 ## 分区和标注
 
 - `panel(x,y,w,h,title,tone='green')` 虚线外框和浅底标题，白色内区左右各缩 10、顶部缩 64。
-- `label(cx,cy,s,size=28,bold=false,color)` 深色单行短标签。
+- `label(cx,cy,s,size=28,bold=false,color)` 单行标签。启用排版后支持角色字号与混合字符数组。
 - `chip(x,y,w,h,s,tone='blue',size=26)` 带字小块。`slices(x,y,w,h,labels,tones='blue',gap=7)` 横排等宽块，传同一填色或与标签等长的填色数组。
 - `focus(x,y,w,h,color)` 红色虚线框圈出局部。
 
@@ -20,7 +37,8 @@
 
 ## 连接
 
-- `route(points,opts)` 按 `[[x,y],…]` 连到末端箭头，转角逐点给出。`opts` 可省，支持 `color`、线宽 `sw`（3）、虚线 `dash`（如 `'9 6'`）、箭头长 `tip`（14，设 0 去箭头）。
+- `route(points,opts)` 按 `[[x,y],…]` 连到末端箭头，先使端口同轴。可直连时只传起点和终点，确需转弯时逐点给出直角。`opts` 可省，支持 `color`、线宽 `sw`（3）、虚线 `dash`（如 `'9 6'`）、箭头长 `tip`（14，设 0 去箭头）。
+- 必要的残差、反馈或避障可传 `{purpose:'residual',reason:'跳过两个模块后接加法器'}`，另有 `feedback`、`avoidance`。保留整条路径供复查，避免为消除提示把同一路径拆成散线。线段折返和箭头净空仍检查。核实没有必要的弯折应先调整端口。
 - `fork(root,ends,bend,opts)` 从一点 `[x,y]` 分到多个端点 `[[x,y],…]`，共用折线的横坐标为 `bend`。设 `vertical:true` 改用纵坐标，`merge:true` 反向汇入根点。折线与各端点间留出箭头长度。
 
 - `bridge([x1,y1],[x2,y2],opts)` 仅用于**对齐的相邻跨区端口**。预留纯白通道，端点放在两边内框各自向内约 24 单位，线段中间的白色底衬断开两侧边框；勿压住对象或文字。支持 route 选项及 gap（通道宽 23）、pad（两端各保留 14 不盖白）。
@@ -34,6 +52,7 @@
 
 ```js
 const W=820,H=260;
+AF.paper();
 const a=[2,4,6,10], t=['blue','orange'];
 AF.panel(8,8,804,244,'相邻分组（示意）');
 AF.slices(48,144,290,48,a,[t[0],t[0],t[1],t[1]]);
