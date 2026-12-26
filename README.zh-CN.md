@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文** · [一键安装](#一键安装) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [下载 v0.3.0](https://github.com/wind127/academic-figures/releases/tag/v0.3.0)
 
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.3.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.3.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+
 **给 Codex 一篇论文，得到一张能在 PowerPoint 里继续修改的框架图。** 这款 Skill 面向写论文、投稿和返修的研究生与科研人员。用图讲清方法里的关键变化，按审稿意见局部改图，投稿前按实际栏宽检查文字和连线。
 
 新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。[排版与连线规则](skills/academic-figures/references/profiles.md)

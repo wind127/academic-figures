@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [ET-BERT](#et-bert) · [AutoCCL](#autoccl) · [Download v0.3.0](https://github.com/wind127/academic-figures/releases/tag/v0.3.0)
 
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.3.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.3.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+
 **Turn a paper into a method diagram you can edit in PowerPoint.** This Codex skill helps researchers and graduate students show how a method works, revise one branch without redrawing the figure, and check whether labels still read at column width.
 
 New diagrams use black labels and math by default. The skill sizes text for the final print width, keeps subscripts and superscripts editable, and flags unnecessary arrow bends. [Typography and routing](skills/academic-figures/references/profiles.md)
