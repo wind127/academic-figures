@@ -14,9 +14,11 @@ from defusedxml import ElementTree as xml
 from defusedxml.common import DefusedXmlException
 
 if __package__:
+    from . import dividers
     from .editable import _transform
     from .path_check import _scan
 else:
+    import dividers
     from editable import _transform
     from path_check import _scan
 
@@ -137,6 +139,11 @@ def _review(root, result):
     _, _, width, height = map(float, root.get("viewBox", "").replace(",", " ").split())
     if not all(isfinite(n) and n > 0 for n in (width, height)):
         raise ValueError("expected a finite positive viewBox")
+    result["dividers"] = dividers.inspect_root(root)
+    stats["possible_dividers"] = len(result["dividers"])
+    if result["dividers"]:
+        warnings.append("Check dividers by ID. Remove decorative rules and redraw. "
+                        "For semantic lines record divider_reasons before finish.")
     boxes, labels, counts, echoes, skipped, strokes = _geometry(root)
     columns = _columns(boxes, labels, width, height)
     titles = [t for t, _, _ in labels if t.get("data-af-role") == "panel"]

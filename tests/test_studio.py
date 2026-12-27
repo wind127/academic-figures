@@ -112,6 +112,56 @@ class StudioTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "registered roles"):
             studio.design(self.work)
 
+    def test_divider_requires_a_reason_for_each_current_candidate(self):
+        work = self.work.parent / "interface"
+        with patch.object(studio.secrets, "randbelow", return_value=106041):
+            studio.start(work, ["concept"])
+        put(work / "plan.json", {"paper": "synthetic", "concept": dict(
+            self.plan["concept"], question="Which phase contains the sample?",
+            layout="Layers", alternative="Separate panels",
+            reason="Keep both phases adjacent at their interface.")})
+        src = work / "concept.js"
+        src.write_text("""
+const W=720,H=420; AF.paper();
+AF.label(360,30,"Air","panel");
+line(24,56,696,56,"#91a7bb",1.5);
+AF.label(170,82,"Water","module");
+AF.label(550,82,"Sample","module");
+circle(550,122,12,"#ddd","black",1);
+""", encoding="utf8")
+        with patch.object(studio.secrets, "randbelow", return_value=432100):
+            render = studio.draw(work, "concept", src)
+        self.assertEqual(render["blocked"], [])
+        rows = render["dividers"]
+        self.assertIsInstance(rows, list)
+        self.assertEqual([r["orientation"] for r in rows], ["horizontal"])
+        folder = work / render["edition"]
+        self.assertEqual(studio.read(folder / "inspection.json")["dividers"], rows)
+        self.assertEqual(studio.read(folder / "review.json")["visual"]["dividers"], rows)
+
+        answer = {"edition": render["edition"], "proof": "532100",
+                  "trace": "The sample lies below the surface, in water.",
+                  "countercheck": "Moving it above the surface puts it in air.",
+                  "visual": "The sample mark is clear of the labels.",
+                  "ports": "The scene has no directional transfers."}
+        key = rows[0]["id"]
+        reason = "The line marks the air-water interface used to locate the sample."
+        for invalid in ({}, {"exception": reason}, {"divider_reasons": {"old": reason}},
+                        {"divider_reasons": {key: reason, "old": reason}},
+                        {"divider_reasons": {key: "ok"}}):
+            with self.subTest(invalid=invalid):
+                put(work / "decisions.json", {"concept": {**answer, **invalid}})
+                with self.assertRaisesRegex(ValueError, "divider"):
+                    studio.finish(work)
+                self.assertFalse((work / "approved.json").exists())
+
+        answer["divider_reasons"] = {key: reason}
+        put(work / "decisions.json", {"concept": answer})
+        studio.finish(work)
+        approved = studio.read(work / "approved.json")["figures"]["concept"]
+        self.assertEqual(approved["dividers"], rows)
+        self.assertEqual(approved["reading"], answer)
+
     def test_two_renders_bind_receipts_example_and_files(self):
         start = """
 const W=600,H=350; AF.paper();

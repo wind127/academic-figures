@@ -2,12 +2,14 @@
 name: academic-figures
 description: 从论文、公式、授权数据或已有图稿自主绘制、局改和审核学术插图。用于完整方法框架图、系统架构和部署图、论文核心机制与局部原理示意图、可复现实验结果图、混合图和真实界面编排。支持可编辑 PPTX、SVG、矢量 PDF 和印宽核查。Use for academic figures, system diagrams, worked visual explanations, data plots and print review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
 ---
 
 # 先定读图问题，再选指南和样张
 
 先核用户指定版本、用途、语言、尺寸、交付格式与修改范围。只审图或只要提示词时给意见或提示词，不改文件。局改先锁定底稿、页序、可改属性和保留区，读[改图判断](references/decisions.md)和[范围保护](references/review.md)，只交版本化副本。新绘按[构图](references/design.md)形成简短方案，默认交方案等确认。用户要求直接绘制、交成品或自主完成时，内部核对方案后连续做到成图、复看、修订和交付。
+
+**用留白和对齐分组，默认不画装饰性横竖分隔线，浅色和虚线也一样。** 保留传达图意的线。按[图形与分区](references/profiles.md#图形与分区)逐条核对方法图的 `dividers`，删除装饰线后重绘，保留的语义线按[验收流程](references/studio.md#分隔线检查)逐条说明用途。
 
 ## 直接出图的默认入口
 
@@ -45,4 +47,4 @@ metadata:
 4. 保留首稿和后续渲染。按[成品复核](references/review.md)先看缩图，再看实际印宽、灰度及最密局部。读导出报告中的排版、走线、数据或角色异常，逐项解决或说明。框架从产物逆查各输入，机制换一个条件重算并确认仍可辨认本论文的贡献，证据独立核源键、分母和点值。首稿讲错问题时先重排。图组再按[论文级样式](references/paper-style.md)核对文件摘要与角色，目视检查同一实体的方向、位置、图例和标记。缺少绑定或检查能力时明确列为未核。
 5. 按约定交同名可编辑源、单页矢量 PDF 和由该 PDF 渲染的 PNG，另附来源、复现方法、实际尺寸和未核项。保留用户原稿及同期修改。替换原图、写回论文、安装和公开分发各按授权范围执行。
 
-Follow the manuscript’s language and target width. All paths are relative to this skill. For new method diagrams follow references/studio.md and open both the reference and the proof images for each requested kind. Use the interpreter printed by `python scripts/doctor.py --python` when available. Keep outputs in the task folder. In a restricted editor, use the selected guide’s attached sample and available rendering tools. Inspect the actual image before delivery.
+Follow the manuscript’s language and target width. All paths are relative to this skill. For new method diagrams follow references/studio.md and open both the reference and the proof images for each requested kind. Use the interpreter printed by `python scripts/doctor.py --python` when available. Keep outputs in the task folder. In a restricted editor, use the selected guide’s attached sample and available rendering tools. Use spacing and alignment instead of decorative horizontal or vertical rules. Review each flagged line in the proof, redraw without decoration and document the meaning of each retained candidate in `divider_reasons`. Inspect the actual image before delivery.

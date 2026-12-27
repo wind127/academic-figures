@@ -47,6 +47,16 @@ python scripts/studio.py draw work framework framework.js
 
 检查 blocked、issues、warnings 及 review.json。阻断项先修复，预警逐项目视。版式偏离时优先恢复组件，只有用户指定样式、出版要求或明确的几何误报可注明 exception。修订时修改自己的源文件再运行同一 draw 命令，追加 `--after 上一次成功渲染的六位码`。失败稿仍保留。不要从注入变量后的归档版 draw.js 再次注入。
 
+### 分隔线检查
+
+`draw` 和 `inspection.json` 的 `dividers` 列出可疑线段的编号、方向、两端坐标和线宽。坐标使用 SVG 的 viewBox 单位。完整记录在 `review.json` 的 `visual.dividers`。可用 `python scripts/dividers.py work/concept-01/figure.svg` 单独复查旧稿。
+
+1. 在校样中找到对应位置，遮住线条再读。仅作排版分隔时，在绘图源码中去掉该线，改用间距和对齐。按上一步重新出图并查看新校样。不要直接改导出文件，也不要给装饰线套上数据或实体标记。
+2. 若确有语义，在 `decisions.json` 对应图种内增加 `divider_reasons`。键用所选稿的实际编号，值写出它区分的对象或编码的量。例如 `"divider_reasons":{"rule-0123456789ab":"该线表示水面，样品在其下方才算浸没。"}`。每条候选都要有对应说明。无候选时省略此字段。
+3. `finish` 对所选 SVG 重新检查。缺项、多余编号或过短的说明会阻止验收，通用 `exception` 不能代替逐条说明。通过后可在 `approved.json` 对应图种的 `dividers` 和 `reading` 查到线段和理由。
+
+程序按尺寸、两侧内容、连接和标记识别可疑线条，不自动删线。主要检查随包绘图工具生成的直线、直线路径、共线折线和窄长矩形。真实语义由看图者确认。留意短线、拼接线、复杂路径和未纳入检查的图表或实体内部，空列表也要目视核对。实验结果图仍由真实数据与代码绘制，保留轴、刻度、参考线和误差线。
+
 ## 4　合看同篇，交付
 
 用所选实际版本和观察结果写 `work/decisions.json`。每种图各一项，单图省去 together。若没有可声明的直达边，补 ports 说明逐项人工核查的关系。程序提示版式相似时先重看，确需沿用时补 distinct 解释分工。角色未共用时核对并补 roles 说明。

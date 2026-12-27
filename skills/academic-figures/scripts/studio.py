@@ -17,6 +17,7 @@ import pymupdf as fitz
 from PIL import Image
 from defusedxml import ElementTree as XML
 
+import dividers
 import framework
 import paper_style
 import visual_review
@@ -197,13 +198,17 @@ def draw(work, kind, source, after=None, icons=()):
     report = read(folder/"review.json")
     blocked, issues, warnings, stats = problems(folder, report)
     sheet = receipt([folder/"figure.png", folder/"figure-gray.png"], folder/"proof.png")
+    candidates = report.get("visual", {}).get("dividers")
+    if candidates is None:
+        candidates = dividers.inspect_svg(folder/"figure.svg")
     info = dict(sheet=sheet, plan=stamp(work), kind=kind, blocked=blocked,
+                dividers=candidates,
                 issues=issues, warnings=warnings, stats=stats,
                 previous=reviewed[-1].name if reviewed else None,
                 files={f:digest(folder/f) for f in FILES if (folder/f).is_file()})
     save(folder/"inspection.json", info)
     return dict(edition=folder.name, open_image=folder.name+"/proof.png",
-                blocked=blocked, issues=issues, warnings=warnings,
+                blocked=blocked, issues=issues, warnings=warnings, dividers=candidates,
                 paths=report.get("paths", {}).get("checked", 0),
                 next="Inspect this proof. Revise with --after CODE or write decisions.json and finish.")
 
@@ -253,6 +258,9 @@ def finish(work):
         blocked, issues, warnings, _ = problems(folder, review)
         require(not blocked, f"{tag}: repair before approval: {str(blocked)[:900]}")
         require(review["native"]["sha256"] == digest(folder/"figure.pptx"), "Native file changed")
+        # Recheck the selected SVG, including jobs with older inspection records.
+        candidates = dividers.inspect_svg(folder/"figure.svg")
+        dividers.verify(candidates, answer.get("divider_reasons", {}))
         for key in ("trace", "countercheck", "visual"):
             note(answer, key, tag+".")
         if issues:
@@ -265,7 +273,7 @@ def finish(work):
                     "Derive the illustrated case from sharedExample in the recipe")
         sheets.append(folder)
         verdicts[kind] = dict(edition=tag, warnings=warnings, exceptions=issues,
-                              files=info["files"], reading=answer)
+                              dividers=candidates, files=info["files"], reading=answer)
     require(len({digest(folder/"draw.js") for folder in sheets}) == len(sheets),
             "Use independent recipes for distinct questions")
     shared = {}

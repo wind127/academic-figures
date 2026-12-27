@@ -85,6 +85,7 @@ def style_issues(review):
     return (bool(review.get("paper_style", {}).get("issues"))
             or review.get("paths", {}).get("status") == "fail"
             or bool(review.get("visual", {}).get("issues"))
+            or bool(review.get("visual", {}).get("dividers"))
             or not review.get("typography") or bool(review["typography"]["issues"])
             or bool(review["routes"]["warnings"]))
 
@@ -103,7 +104,7 @@ if __name__=='__main__':
     ap.add_argument('width',type=float,nargs='?',default=182)
     ap.add_argument('icons',nargs='*')
     ap.add_argument('--check-style', action='store_true',
-                    help='Exit nonzero after saving if typography or routing needs revision')
+                    help='Exit nonzero after saving if style or possible dividers need review')
     a=ap.parse_args()
     res=build(a.source.read_text(encoding='utf-8-sig'),a.inputs,a.output,a.width,set(a.icons))
     print(json.dumps(res,ensure_ascii=False))
@@ -112,4 +113,4 @@ if __name__=='__main__':
     if res['review'].get('paper_style',{}).get('issues'):
         raise SystemExit('Review paper_style in review.json. Draft retained.')
     if a.check_style and style_issues(res['review']):
-        raise SystemExit('Review typography and routes in review.json. Draft retained.')
+        raise SystemExit('Review typography, routes and visual checks in review.json. Draft retained.')

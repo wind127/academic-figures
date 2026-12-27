@@ -1,6 +1,6 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.7.1](https://github.com/wind127/academic-figures/releases/tag/v0.7.1)
 
 **审稿人只要求改一条箭头，整张图还得重画吗？**
 
@@ -21,7 +21,7 @@
 复制给 Codex。首次安装需联网，准备 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。
 
 ```text
-安装 https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py 验证 PDF 导出。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py 验证 PDF 导出。
 ```
 
 导出测试通过后会显示 `Ready`。自行安装可看 [ZIP 安装与排错](docs/setup.md#中文安装说明)。
@@ -40,9 +40,9 @@
 | 输入经过哪些模块？ | [框架图](skills/academic-figures/references/framework.md)沿对象追踪分支和汇合，画清每项产物的实际去向。 |
 | 实测差异有多大？ | [实验结果图](skills/academic-figures/references/charts.md)只用代码读取真实记录或已核实的原表，逐点核查。禁止用 AI 生成实验图或补造数据。 |
 
-v0.7.0 的[绘图流程](skills/academic-figures/references/studio.md)会引导 Codex 按图种查看样张，为每次成功渲染的草稿保留彩色和灰度校样。两张图可以沿用[同一套颜色、标记和示意算例](skills/academic-figures/references/paper-style.md)，分别安排版面。投稿前请对照论文核查选定的两张图。
+v0.7.1 的[绘图流程](skills/academic-figures/references/studio.md)会引导 Codex 按图种查看样张，为每次成功渲染的草稿保留彩色和灰度校样。两张图可以沿用[同一套颜色、标记和示意算例](skills/academic-figures/references/paper-style.md)，分别安排版面。投稿前请对照论文核查选定的两张图。
 
-新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。[排版与连线规则](skills/academic-figures/references/profiles.md)
+新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。绘制示意图和框架图时，程序会自动筛查疑似装饰性的横竖分隔线，请逐条复核，保留坐标轴、网格等有实际含义的线条。[排版与连线规则](skills/academic-figures/references/profiles.md)
 
 ## ET-BERT
 
@@ -74,4 +74,4 @@ v0.7.0 的[绘图流程](skills/academic-figures/references/studio.md)会引导 
 
 ---
 
-![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.0](https://img.shields.io/badge/版本-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
+![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.1](https://img.shields.io/badge/版本-v0.7.1-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.1) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)

@@ -1,6 +1,6 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.7.1](https://github.com/wind127/academic-figures/releases/tag/v0.7.1)
 
 **A reviewer asks you to move one arrow. Can you still edit the figure?**
 
@@ -21,7 +21,7 @@ The English figure uses the same vector drawing as the original Chinese version 
 Copy this prompt into Codex. The first setup needs a network connection, **Python 3.10+** with venv and **Node.js 18+** with npm.
 
 ```text
-Install https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures and verify PDF export with python scripts/setup_tools.py in the skill folder.
+Install or update https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures and verify PDF export with python scripts/setup_tools.py in the skill folder.
 ```
 
 Look for `Ready` after the export test. To run the setup yourself, follow the [ZIP installation guide](docs/setup.md#manual-installation).
@@ -40,9 +40,9 @@ $academic-figures Draw an editable mechanism diagram and a separate framework di
 | Where does each input go? | A [framework diagram](skills/academic-figures/references/framework.md) connects each branch to the stage that uses its output. |
 | How large is the measured difference? | [Plotting code](skills/academic-figures/references/charts.md) reads verified records and checks the exported marks. Never use generative images or invented measurements for experimental results. |
 
-In v0.7.0 the [drawing workflow](skills/academic-figures/references/studio.md) starts with a reference for each diagram. It keeps a color and grayscale proof for each rendered draft. The diagrams can share [colors, markers and a worked example](skills/academic-figures/references/paper-style.md) while using different layouts. Check the selected pair against the paper before submission.
+In v0.7.1 the [drawing workflow](skills/academic-figures/references/studio.md) starts with a reference for each diagram. It keeps a color and grayscale proof for each rendered draft. The diagrams can share [colors, markers and a worked example](skills/academic-figures/references/paper-style.md) while using different layouts. Check the selected pair against the paper before submission.
 
-[Print and routing checks](skills/academic-figures/references/profiles.md) cover type sizes and arrow detours. New diagrams use black labels and math by default, with editable subscripts and superscripts.
+[Print and routing checks](skills/academic-figures/references/profiles.md) cover type sizes and arrow detours. New diagrams use black labels and math by default, with editable subscripts and superscripts. For mechanism and framework diagrams, the workflow flags potentially decorative horizontal and vertical lines for review so you can keep meaningful lines such as axes and grids.
 
 ## ET-BERT
 
@@ -74,4 +74,4 @@ Original code, documentation and examples use the [MIT license](LICENSE). Third-
 
 ---
 
-![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.1-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.1) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
