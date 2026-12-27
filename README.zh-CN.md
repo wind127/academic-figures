@@ -2,29 +2,29 @@
 
 [English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
 
-![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.0](https://img.shields.io/badge/版本-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
+**审稿人只要求改一条箭头，整张图还得重画吗？**
 
-**给 Codex 一篇论文，得到能在 PowerPoint 里继续修改的学术插图。** 这款 Skill 面向研究生和科研人员。用一张图讲清关键决策或整套方法，用代码把原始记录画成实验图。返修时可以只改一条支路，投稿前按实际栏宽检查文字和连线。
+研究生和科研人员把论文交给 Codex，就能拿到可在 PowerPoint 里逐项修改的示意图和框架图。实验图由代码读取真实数据绘制，投稿前还能按实际栏宽检查。
 
 ## SparseDrive
 
-**轨迹 A 原本得分最高，为什么最后选了 B？** 沿蓝色轨迹看路口。按预测，自车沿 A 行驶会与橙色车辆在同一时刻发生碰撞，A 的分数从 0.5 降至 0。B 保留 0.4 分，成为首选。
-
 [![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure-zh.png)](examples/sparsedrive/figure-zh.pdf)
 
-**[可编辑 PPTX](examples/sparsedrive/figure-zh.pptx?raw=true)** · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+**[下载可编辑幻灯片](examples/sparsedrive/figure-zh.pptx?raw=true)** · [一键安装](#一键安装) · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+
+**先试改一个分数。** 用 PowerPoint 打开幻灯片，选中分数标签就能改。图里 A 原本有 0.5 分，因预测到碰撞降为零，B 以 0.4 分胜出。
 
 这张原创示意图由 v0.3.0 结合项目绘图规范绘制。分数取自 [Sun 等人的 SparseDrive 论文图 4](https://arxiv.org/html/2405.19620v2#S3.F4)，仅用于说明选轨过程。
 
 ## 一键安装
 
-将这一行复制给 Codex，或[下载独立安装包](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip)。
+复制给 Codex。首次安装需联网，准备 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py。
+安装 https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py 验证 PDF 导出。
 ```
 
-需要 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。安装脚本会创建独立环境并试导出 PDF。[手动安装、升级与排错](docs/setup.md#中文安装说明)
+导出测试通过后会显示 `Ready`。自行安装可看 [ZIP 安装与排错](docs/setup.md#中文安装说明)。
 
 在新对话中附上论文，试试这一句。
 
@@ -71,3 +71,7 @@ v0.7.0 的[绘图流程](skills/academic-figures/references/studio.md)会引导 
 ## 许可
 
 原创代码、文档和示例采用 [MIT 许可](LICENSE)。第三方图标沿用各自许可，使用前请查阅[来源和署名说明](skills/academic-figures/ARTWORK.md)。
+
+---
+
+![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.0](https://img.shields.io/badge/版本-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)

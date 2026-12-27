@@ -2,29 +2,29 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.7.0](https://github.com/wind127/academic-figures/releases/tag/v0.7.0)
 
-![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+**A reviewer asks you to move one arrow. Can you still edit the figure?**
 
-**Turn a paper into a figure you can edit in PowerPoint.** Give Codex a paper and a question. Show why a decision changes, trace an entire architecture, or plot measurements from a table. Researchers and graduate students can revise one branch for a reviewer and check the result at print width.
+With this Codex skill, researchers can turn a paper into editable PowerPoint diagrams, plot real measurements with code and check readability at the final column width.
 
 ## SparseDrive
 
-**Why does the car choose B when A starts with the highest score?** Follow the blue paths through the intersection. A would meet another car at the same time, so its score drops from 0.5 to zero. B keeps its 0.4 and wins.
-
 [![SparseDrive compares three right turns for the blue car. A predicted collision with the orange car drops A’s score to zero, so B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
 
-**[Editable PPTX](examples/sparsedrive/figure.pptx?raw=true)** · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [English walkthrough](examples/sparsedrive/README.md#english)
+**[Open the editable slide](examples/sparsedrive/figure.pptx?raw=true)** · [Install in Codex](#install-in-codex) · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [Walkthrough](examples/sparsedrive/README.md#english)
+
+**Try one edit.** Open the slide in PowerPoint and change a score label. In the illustration, a predicted collision drops A from 0.5 to zero, so B wins with 0.4.
 
 The English figure uses the same vector drawing as the original Chinese version created with v0.3.0. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
 
 ## Install in Codex
 
-Paste this line into Codex or [download the standalone ZIP](https://github.com/wind127/academic-figures/releases/download/v0.7.0/academic-figures-v0.7.0.zip).
+Copy this prompt into Codex. The first setup needs a network connection, **Python 3.10+** with venv and **Node.js 18+** with npm.
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures and run python scripts/setup_tools.py in the skill folder.
+Install https://github.com/wind127/academic-figures/tree/v0.7.0/skills/academic-figures and verify PDF export with python scripts/setup_tools.py in the skill folder.
 ```
 
-Requires **Python 3.10+** with venv and **Node.js 18+** with npm. Setup creates an isolated environment and tests PDF export. [Manual install, upgrades and troubleshooting](docs/setup.md)
+Look for `Ready` after the export test. To run the setup yourself, follow the [ZIP installation guide](docs/setup.md#manual-installation).
 
 Attach a paper in a new chat and try this.
 
@@ -71,3 +71,7 @@ The skill supports English and Chinese, [editable diagrams](skills/academic-figu
 ## License
 
 Original code, documentation and examples use the [MIT license](LICENSE). Third-party icons retain their own licenses. See [artwork credits and terms](skills/academic-figures/ARTWORK.md).
+
+---
+
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
