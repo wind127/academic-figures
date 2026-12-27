@@ -4,19 +4,21 @@
 
 **A reviewer asks you to move one arrow. Can you still edit the figure?**
 
-With this Codex skill, researchers can turn a paper into editable PowerPoint diagrams, plot real measurements with code and check readability at the final column width.
+With this Codex skill, researchers can turn a paper into editable PowerPoint or draw.io diagrams, plot real measurements with code and check readability at the final column width.
 
 ## SparseDrive
 
 [![SparseDrive compares three right turns for the blue car. A predicted collision with the orange car drops A’s score to zero, so B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
 
-**[Open the editable slide](examples/sparsedrive/figure.pptx?raw=true)** · [Install in Codex](#install-in-codex) · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [Walkthrough](examples/sparsedrive/README.md#english)
+**[Open the editable slide](examples/sparsedrive/figure.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure.drawio?raw=true) · [Install in Codex](#install-in-codex) · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [Walkthrough](examples/sparsedrive/README.md#english)
 
 **Try one edit.** Open the slide in PowerPoint and change a score label. In the illustration, a predicted collision drops A from 0.5 to zero, so B wins with 0.4.
 
 The English figure uses the same vector drawing as the original Chinese version created with v0.3.0. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
 
 ## Install in Codex
+
+For editable `.drawio` files, use the [drawing tools in this checkout](docs/setup.md#edit-in-drawio). The v0.7.1 installer below predates this exporter.
 
 Copy this prompt into Codex. The first setup needs a network connection, **Python 3.10+** with venv and **Node.js 18+** with npm.
 
@@ -50,7 +52,7 @@ In v0.7.1 the [drawing workflow](skills/academic-figures/references/studio.md) s
 
 [![ET-BERT turns pairs of bytes into tokens, predicts a masked token and transfers the encoder to traffic classification.](examples/et-bert/figure.png)](examples/et-bert/figure.pdf)
 
-**[Editable PPTX](examples/et-bert/figure.pptx?raw=true)** · [Vector PDF](examples/et-bert/figure.pdf) · [SVG](examples/et-bert/figure.svg) · [PNG](examples/et-bert/figure.png) · [Python source](examples/et-bert/build.py) · [Chinese version](README.zh-CN.md#et-bert)
+**[Editable PPTX](examples/et-bert/figure.pptx?raw=true)** · [draw.io](examples/et-bert/figure.drawio?raw=true) · [Vector PDF](examples/et-bert/figure.pdf) · [SVG](examples/et-bert/figure.svg) · [PNG](examples/et-bert/figure.png) · [Python source](examples/et-bert/build.py) · [Chinese version](README.zh-CN.md#et-bert)
 
 The original reference example is a custom illustration based on [Lin et al., WWW 2022](https://arxiv.org/pdf/2202.06335#page=3). [Walk through the example](examples/et-bert/README.md#english).
 

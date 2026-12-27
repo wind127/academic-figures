@@ -1,5 +1,7 @@
 # Confusion matrices · 合成数据教学示例
 
+[draw.io](figure.drawio?raw=true) · [PDF](figure.pdf) · [SVG](figure.svg) · [PNG](figure.png)
+
 The [counts](data.csv) are synthetic and illustrate row normalization. They carry no experimental claim. The original exports, mapping and recipe are preserved together. For v0.7.1, use the [build command](../../docs/setup.md#rebuild-the-examples) in place of the legacy command in the recipe header.
 
 [build.py](build.py) keeps the counts and keys, then adds the actual class, predicted class and percentage as `row`, `col` and `value` in `out-calibration/input/data.csv`. Every denominator uses the same stage and actual class. The original recipe computes percentages independently. The exporter checks both panels against this table and writes new files to `out-calibration/result/`.

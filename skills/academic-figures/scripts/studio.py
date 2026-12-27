@@ -24,9 +24,14 @@ import visual_review
 
 HERE = Path(__file__).resolve().parent.parent
 SAMPLES = {"concept": "scene.png", "framework": "plate.png", "step": "concept.png"}
-FILES = ["figure.svg", "figure.pdf", "figure.png", "figure.pptx", "draw.js",
+FILES = ["figure.svg", "figure.pdf", "figure.png", "figure.pptx", "figure.drawio", "draw.js",
          "review.json", "mapping.json", "figure-proof.json", "figure-gray.png",
          "figure-protan.png", "figure-deutan.png", "figure-view.png"]
+
+
+def edition_files(recorded):
+    """Older editions and unsupported drawings have no draw.io file."""
+    return [name for name in FILES if name != "figure.drawio" or name in recorded]
 
 
 def digest(path):
@@ -168,6 +173,8 @@ def problems(folder, report):
         blocking.append(["outside", report["check_outside"][:6]])
     visual = report.get("visual") or visual_review.inspect_svg(folder/"figure.svg")
     warnings = list(visual["warnings"])
+    if report.get("drawio_error"):
+        warnings.append(["drawio_error", report["drawio_error"]])
     if report.get("paths", {}).get("status") != "pass":
         warnings.append("No checked direct dependencies. Inspect the actual ports.")
     for key in ("check_text_pairs", "check_line_through_label", "glyph_pairs", "check_below_7pt"):
@@ -246,15 +253,23 @@ def finish(work):
         info = read(folder/"inspection.json")
         seen(folder, info["sheet"], answer.get("proof"))
         require(info["plan"] == stamp(work), "Plan or input changed. Render again.")
-        for name in FILES:
-            require(name in info["files"] and digest(folder/name) == info["files"][name],
+        files = edition_files(info["files"])
+        for name in files:
+            path = folder/name
+            require(name in info["files"] and path.is_file() and not path.is_symlink()
+                    and digest(path) == info["files"][name],
                     f"{tag}/{name} changed or absent")
         review = read(folder/"review.json")
         mapping = read(folder/"mapping.json")
         require(info.get("kind") == kind and mapping.get("recipe_sha256") == digest(folder/"draw.js"),
                 "Selected recipe does not match this drawing")
-        require(all(mapping.get("outputs", {}).get("figure."+ext) == digest(folder/("figure."+ext))
-                    for ext in ("svg", "pdf", "png")), "Drawing does not match its export")
+        outputs = mapping.get("outputs", {})
+        require(set(edition_files(outputs)) == set(info["files"]) and
+                all(outputs.get(name) == info["files"][name]
+                    for name in ("figure.svg", "figure.pdf", "figure.png", "figure.drawio") if name in files),
+                "Drawing does not match its export")
+        require(review.get("drawio", {}).get("sha256") == outputs.get("figure.drawio"),
+                "draw.io file does not match its review")
         blocked, issues, warnings, _ = problems(folder, review)
         require(not blocked, f"{tag}: repair before approval: {str(blocked)[:900]}")
         require(review["native"]["sha256"] == digest(folder/"figure.pptx"), "Native file changed")

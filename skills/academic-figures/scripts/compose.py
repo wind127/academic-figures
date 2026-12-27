@@ -4,6 +4,7 @@ from pathlib import Path
 from defusedxml import ElementTree as xml
 import quickjs
 import paper_style
+import drawio
 from proof import proof
 from doctor import node_env
 HERE=Path(__file__).resolve().parent
@@ -89,8 +90,17 @@ def build(src,inp,dest,width,allow=()):
  pr=proof(pdf,dest/'figure',width)
  if pr['pages']!=1 or pr['blank']:raise ValueError('PDF page count or blank')
  meta['outputs']={p.name:digest(p) for p in [pdf,svg,dest/'figure.png']}
+ try:
+  diagram=drawio.convert(svg,dest/'figure.drawio')
+ except (ValueError,OverflowError) as exc:
+  # Custom SVG may use effects outside the editable subset. Keep the print exports.
+  meta['drawio_error']=str(exc)[:260]
+ else:
+  meta['outputs'][diagram.name]=digest(diagram)
  (dest/'mapping.json').write_text(json.dumps(meta,ensure_ascii=False,indent=1),encoding='utf8')
  summary=dict(min_pt=pr['min_pt'],outside=meta['outside'][:6],text_pairs_to_review=meta['overlap'][:10],mappings=len(meta['links']),assets=meta['used'])
+ if 'drawio_error' in meta:summary['drawio_error']=meta['drawio_error']
+ else:summary['drawio']=diagram.name
  if 'data-af-chart=' in s:
   import evidence
   summary['evidence']=evidence.check(inp,dest)

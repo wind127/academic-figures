@@ -83,6 +83,10 @@ plots.heat({id:'heat',x:120,y:45,w:530,h:285,data:rows,rowKeys:['X'],colKeys:['Y
         self.assertFalse(export["review"].get("native_error"), export["review"])
         self.assertNotIn("nonblack", export["review"]["typography"]["issues"])
         self.assertNotIn("pdf-nonblack", export["review"]["typography"]["issues"])
+        drawing = self.out/"figure.drawio"
+        drawing.write_bytes(drawing.read_bytes() + b" ")
+        with self.assertRaisesRegex(ValueError, "figure.drawio"):
+            evidence.check(self.home, self.out)
 
     def test_interval(self):
         self.data.write_text("id,series,x,y,lo,hi\na,A,1,1,0,2\nb,B,2,2,1,3\n",encoding="utf8")

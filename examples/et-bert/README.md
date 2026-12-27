@@ -14,7 +14,7 @@
 
 The adjacent packet bars indicate direction and order. The vectors, edges and class icons are illustrative. They show neither measured values nor a model prediction. In the paper, MBM selects tokens with probability 15%. Of these, 80% receive `[MASK]`, 10% a random token and 10% keep their original value. The figure traces one possible masked position.
 
-[Editable PPTX](figure.pptx) · [SVG](figure.svg) · [PDF](figure.pdf) · [PNG](figure.png)
+[Editable PPTX](figure.pptx) · [draw.io](figure.drawio?raw=true) · [SVG](figure.svg) · [PDF](figure.pdf) · [PNG](figure.png)
 
 ## 中文
 
@@ -28,7 +28,7 @@ The adjacent packet bars indicate direction and order. The vectors, edges and cl
 
 图中正负柱分别示意客户端发包和收包，颜色向量、网络连线和类别图标仅用于解释结构，不代表实测值或预测结果。论文中每个普通词元以 15% 的概率被选中。选中后，以 80% 的概率换成 `[MASK]`，10% 的概率换成随机词元，10% 的概率保持原样。图中只演示一次掩码替换。
 
-[可编辑 PPTX](figure-zh.pptx) · [SVG](figure-zh.svg) · [PDF](figure-zh.pdf) · [PNG](figure-zh.png)
+[可编辑 PPTX](figure-zh.pptx) · [draw.io](figure-zh.drawio?raw=true) · [SVG](figure-zh.svg) · [PDF](figure-zh.pdf) · [PNG](figure-zh.png)
 
 ## Method references / 方法依据
 

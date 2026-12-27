@@ -4,19 +4,21 @@
 
 **审稿人只要求改一条箭头，整张图还得重画吗？**
 
-研究生和科研人员把论文交给 Codex，就能拿到可在 PowerPoint 里逐项修改的示意图和框架图。实验图由代码读取真实数据绘制，投稿前还能按实际栏宽检查。
+研究生和科研人员把论文交给 Codex，就能拿到可在 PowerPoint 或 draw.io 里逐项修改的示意图和框架图。实验图由代码读取真实数据绘制，投稿前还能按实际栏宽检查。
 
 ## SparseDrive
 
 [![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure-zh.png)](examples/sparsedrive/figure-zh.pdf)
 
-**[下载可编辑幻灯片](examples/sparsedrive/figure-zh.pptx?raw=true)** · [一键安装](#一键安装) · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+**[下载可编辑幻灯片](examples/sparsedrive/figure-zh.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure-zh.drawio?raw=true) · [一键安装](#一键安装) · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
 
 **先试改一个分数。** 用 PowerPoint 打开幻灯片，选中分数标签就能改。图里 A 原本有 0.5 分，因预测到碰撞降为零，B 以 0.4 分胜出。
 
 这张原创示意图由 v0.3.0 结合项目绘图规范绘制。分数取自 [Sun 等人的 SparseDrive 论文图 4](https://arxiv.org/html/2405.19620v2#S3.F4)，仅用于说明选轨过程。
 
 ## 一键安装
+
+如需导出可编辑的 `.drawio` 文件，请使用[当前源码中的绘图工具](docs/setup.md#用-drawio-编辑)。下方 v0.7.1 安装包尚未包含此功能。
 
 复制给 Codex。首次安装需联网，准备 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。
 
@@ -50,7 +52,7 @@ v0.7.1 的[绘图流程](skills/academic-figures/references/studio.md)会引导 
 
 [![ET-BERT 把相邻字节组成词元，预测被遮住的词元，再将预训练编码器迁移到流量分类任务。](examples/et-bert/figure-zh.png)](examples/et-bert/figure-zh.pdf)
 
-**[可编辑 PPTX](examples/et-bert/figure-zh.pptx?raw=true)** · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](README.md#et-bert)
+**[可编辑 PPTX](examples/et-bert/figure-zh.pptx?raw=true)** · [draw.io](examples/et-bert/figure-zh.drawio?raw=true) · [矢量 PDF](examples/et-bert/figure-zh.pdf) · [SVG](examples/et-bert/figure-zh.svg) · [PNG](examples/et-bert/figure-zh.png) · [Python 源码](examples/et-bert/build.py) · [英文版](README.md#et-bert)
 
 这是依据 [Lin 等人的论文（WWW 2022）](https://arxiv.org/pdf/2202.06335#page=3)专门设计的原始示例。[查看逐步图解](examples/et-bert/README.md#中文)。
 

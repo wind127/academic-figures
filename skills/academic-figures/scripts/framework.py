@@ -41,6 +41,10 @@ def finalize(folder):
     meta=json.loads((p/'mapping.json').read_text(encoding='utf8'))
     proof=json.loads((p/'figure-proof.json').read_text(encoding='utf8'))
     checks={'routes': inspect_routes(meta)}
+    if 'drawio_error' in meta:
+        checks['drawio_error'] = meta['drawio_error']
+    elif 'figure.drawio' in meta.get('outputs', {}):
+        checks['drawio'] = {'sha256': meta['outputs']['figure.drawio']}
     checks["visual"] = visual_review.inspect_svg(p/"figure.svg")
     if 'paths' in meta:
         checks['paths'] = meta['paths']

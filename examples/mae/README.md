@@ -4,7 +4,7 @@
 
 [![An original schematic of the MAE pretraining path with four visible patches and a loss map for twelve masked patches.](figure.png)](figure.pdf)
 
-[PowerPoint](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/mae/figure.pptx) · [Vector PDF](figure.pdf) · [SVG](figure.svg) · [Python](build.py) · [Shared drawing code](../artwork.py) · [Rebuild](../../docs/setup.md#rebuild-the-examples)
+[PowerPoint](https://raw.githubusercontent.com/wind127/academic-figures/main/examples/mae/figure.pptx) · [draw.io](figure.drawio?raw=true) · [Vector PDF](figure.pdf) · [SVG](figure.svg) · [Python](build.py) · [Shared drawing code](../artwork.py) · [Rebuild](../../docs/setup.md#rebuild-the-examples)
 
 **Suggested caption.** Masked autoencoder pretraining on an illustrative 4 × 4 grid. The encoder receives only the four visible patch tokens. Projected features and copies of a learned mask token return to their spatial positions before decoding. The decoder predicts pixels for all patches. Only masked positions contribute to the reconstruction loss.
 

@@ -72,8 +72,12 @@ def check(inp, folder):
     data = inp / "data.csv"
     meta = json.loads((folder / "mapping.json").read_text("utf8"))
     require(meta["source"].get("data.csv") == digest(data), "Changed data.csv")
-    for name in ("figure.svg", "figure.pdf", "figure.png"):
-        require(digest(folder/name) == meta["outputs"][name], f"Changed {name}")
+    for name in ("figure.svg", "figure.pdf", "figure.png", "figure.drawio"):
+        if name == "figure.drawio" and name not in meta["outputs"]:
+            continue
+        path = folder/name
+        require(path.is_file() and not path.is_symlink() and digest(path) == meta["outputs"].get(name),
+                f"Changed or missing {name}")
     require(digest(folder / "draw.js") == meta["recipe_sha256"], "Changed recipe")
     with data.open(encoding="utf-8-sig", newline="") as stream:
         records = list(csv.DictReader(stream, strict=True))

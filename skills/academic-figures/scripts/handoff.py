@@ -103,17 +103,19 @@ def _verify(child, unit, kind, merged):
     save(unit/"decisions.json", decisions)
     folder = unit/tag
     folder.mkdir()
-    for name in [*studio.FILES, "proof.png", "inspection.json"]:
-        shutil.copyfile(_local(child, tag+"/"+name), folder/name)
+    shutil.copyfile(_local(child, tag+"/inspection.json"), folder/"inspection.json")
     info = read(folder/"inspection.json")
     require(info["kind"] == kind and info["sheet"]["file"] == "proof.png", "Wrong proof")
+    files = [*studio.edition_files(info["files"]), "proof.png"]
+    for name in files:
+        shutil.copyfile(_local(child, tag+"/"+name), folder/name)
     studio.finish(unit)
     approved = _local(child, "approved.json")
     require(read(approved) == read(unit/"approved.json"), f"{kind} approval changed")
     # Rebind only the inspection record. Retain the original in the worker's job.
     target = merged/tag
     target.mkdir()
-    for name in [*studio.FILES, "proof.png"]:
+    for name in files:
         (folder/name).rename(target/name)
     info["handoff"] = dict(plan=info["plan"], approval=studio.digest(approved))
     info["plan"] = studio.stamp(merged)

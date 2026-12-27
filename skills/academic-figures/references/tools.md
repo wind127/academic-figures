@@ -12,6 +12,14 @@
 |印宽|运行 `python scripts/proof.py paper.pdf out/proof 89 --page 2`。保留实际目标宽的彩色、灰度和缩略色觉模拟、有效字号、线宽和图像分辨率。有效值随字体替代、复用对象和裁框变化。嵌入字体另查 pdffonts，图上复查所有警告。|
 |保护范围|对 PPTX 运行 `python scripts/scope.py old.pptx new.pptx --pages 2` 检查真实页序、递归依赖与非目标部件。对同分辨率页面运行 `python scripts/scope.py old.png new.png --rect 10 20 50 65`，矩形右、下边界排除，可重复。未授权差异退出 1，关系异常或额外部件须逐一查明。像素比较不识别对象，需另查框内未授权属性、共享资源、字体及母版。|
 
+## draw.io 导出
+
+`compose.py`、`framework.py` 和 `studio.py draw` 自动从同次生成的 SVG 导出 `figure.drawio`，无需安装 draw.io。已有项目 SVG 可用 `python scripts/drawio.py out/figure.svg another.drawio` 单独转换，也可向 `editable.py` 传入同样的两个路径。输出文件必须尚不存在。
+
+- 打开文件后可直接编辑文字、基本图形、折线和分组。项目公式的上下标保留在同一标签中。箭头两端精确匹配同组内两个唯一的边中点时会连接到图形，其他端点可手工连接。
+- 曲线和复合路径使用 draw.io 自定义矢量形状。素材库图标和内嵌 PNG 各保留为一个图片对象。请在目标编辑器复查字体与连线，印宽以 PDF 为准。
+- 遇到不支持的 SVG 特性，单独转换以非零状态退出。常规构建保留其他格式，在 `mapping.json` 中记录 `drawio_error`。成功时文件摘要写入 `outputs`。对归档稿件的手工编辑应另存副本，数据图的数值变更请从源表重新生成并核查。
+
 ## 框架图一套源文件
 
 新绘方法图或示意图在脚本开头声明画布后用 `AF.paper()`，按 studio 的 draw 与 finish 执行交付检查。独立复绘和开发时可另用 `python scripts/framework.py draw.js input out 182 --check-style`。复现旧稿或保护已有排版时沿用原脚本，不加检查开关。参数同 compose.py，input 可为本次新建空目录。可按需使用[结构组件](structure.md)。只给受限工具时通过其 render 运行同一脚本。输出目录必须不存在。原生转换也可独立运行 `python scripts/editable.py out/figure.svg another.pptx`。只处理自己生成且可信的静态 SVG。

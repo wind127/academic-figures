@@ -12,7 +12,7 @@
 
 The road, vehicles, paths and score bars are original vector drawings created with Academic Figures v0.3.0 and project guidance. The scores come from the paper’s illustrative example. They are not road-test measurements. [Rebuild from source](../../docs/setup.md#rebuild-the-examples) or open the PowerPoint file to edit the shapes and labels.
 
-[Editable PPTX](figure.pptx?raw=true) · [SVG](figure.svg) · [PDF](figure.pdf) · [PNG](figure.png)
+[Editable PPTX](figure.pptx?raw=true) · [draw.io](figure.drawio?raw=true) · [SVG](figure.svg) · [PDF](figure.pdf) · [PNG](figure.png)
 
 ## 中文
 
@@ -24,7 +24,7 @@ The road, vehicles, paths and score bars are original vector drawings created wi
 
 道路、车辆、轨迹和分数条均由 Academic Figures v0.3.0 结合项目规范独立绘制。分数取自论文示意算例，仅用于解释计算过程。可[按步骤复现](../../docs/setup.md#rebuild-the-examples)，也可在 PowerPoint 中修改原生图形和文字。
 
-[可编辑 PPTX](figure-zh.pptx?raw=true) · [SVG](figure-zh.svg) · [PDF](figure-zh.pdf) · [PNG](figure-zh.png)
+[可编辑 PPTX](figure-zh.pptx?raw=true) · [draw.io](figure-zh.drawio?raw=true) · [SVG](figure-zh.svg) · [PDF](figure-zh.pdf) · [PNG](figure-zh.png)
 
 ## Source · 论文出处
 

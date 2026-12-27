@@ -19,7 +19,7 @@ class HomepageFigures(unittest.TestCase):
                 with self.subTest(page=name, example=example):
                     base = f"examples/{example}/{stem}"
                     self.assertIn(f"]({base}.png)]({base}.pdf)", page)
-                    for ext in ("png", "pdf", "svg", "pptx"):
+                    for ext in ("png", "pdf", "svg", "pptx", "drawio"):
                         path = f"{base}.{ext}"
                         self.assertIn(path, links)
                         self.assertTrue((ROOT / path).is_file(), path)

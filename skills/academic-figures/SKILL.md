@@ -1,6 +1,6 @@
 ---
 name: academic-figures
-description: 从论文、公式、授权数据或已有图稿自主绘制、局改和审核学术插图。用于完整方法框架图、系统架构和部署图、论文核心机制与局部原理示意图、可复现实验结果图、混合图和真实界面编排。支持可编辑 PPTX、SVG、矢量 PDF 和印宽核查。Use for academic figures, system diagrams, worked visual explanations, data plots and print review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
+description: 从论文、公式、授权数据或已有图稿自主绘制、局改和审核学术插图。用于完整方法框架图、系统架构和部署图、论文核心机制与局部原理示意图、可复现实验结果图、混合图和真实界面编排。支持可编辑 PPTX 和 draw.io（.drawio）、SVG、矢量 PDF 和印宽核查。Use for academic figures, system diagrams, worked visual explanations, data plots and print review. 仅改图题、普通幻灯片美化或只计算统计量时不触发。
 metadata:
   version: "0.7.1"
 ---
@@ -45,6 +45,7 @@ metadata:
 2. 新 JS 方法图和示意图在声明 `W,H` 后先调用 `AF.paper()`。同级同字号，中文微软雅黑，普通英文与数字 Arial，公式 Times New Roman，变量斜体，上下标用可编辑字符格式。文字、数字、公式和符号默认纯黑。先安排对应对象与端口，再连短线。用户指定样式和保护区优先。
 3. **实验结果图禁止 AI 生成。** 只可编写、运行、复核从真实记录或已核验原表读取数据的绘图代码。不得把测量值、点位或曲线写死在绘图脚本里，不用图片模型、手工描摹或示意数值代替实验。先对照用户指定的同类实验图，继承其图形、字体、轴框、网格、线标、图例、分图布局。尺度、单位与点位取自当前数据。内置数据绘图用 `plots.series` 或 `plots.heat`，渲染后运行 `python scripts/evidence.py input figure-v1` 逐条核验。换用外部绘图脚本时独立复核同等项目。
 4. 保留首稿和后续渲染。按[成品复核](references/review.md)先看缩图，再看实际印宽、灰度及最密局部。读导出报告中的排版、走线、数据或角色异常，逐项解决或说明。框架从产物逆查各输入，机制换一个条件重算并确认仍可辨认本论文的贡献，证据独立核源键、分母和点值。首稿讲错问题时先重排。图组再按[论文级样式](references/paper-style.md)核对文件摘要与角色，目视检查同一实体的方向、位置、图例和标记。缺少绑定或检查能力时明确列为未核。
-5. 按约定交同名可编辑源、单页矢量 PDF 和由该 PDF 渲染的 PNG，另附来源、复现方法、实际尺寸和未核项。保留用户原稿及同期修改。替换原图、写回论文、安装和公开分发各按授权范围执行。
+5. 用户需要 draw.io 时，交付同次构建的 `figure.drawio`。已有 SVG 可按[导出说明](references/tools.md#drawio-导出)单独转换。检查文件和 `drawio_error`，转换失败时说明原因。
+6. 按约定交同名可编辑源、单页矢量 PDF 和由该 PDF 渲染的 PNG，另附来源、复现方法、实际尺寸和未核项。保留用户原稿及同期修改。替换原图、写回论文、安装和公开分发各按授权范围执行。
 
 Follow the manuscript’s language and target width. All paths are relative to this skill. For new method diagrams follow references/studio.md and open both the reference and the proof images for each requested kind. Use the interpreter printed by `python scripts/doctor.py --python` when available. Keep outputs in the task folder. In a restricted editor, use the selected guide’s attached sample and available rendering tools. Use spacing and alignment instead of decorative horizontal or vertical rules. Review each flagged line in the proof, redraw without decoration and document the meaning of each retained candidate in `divider_reasons`. Inspect the actual image before delivery.

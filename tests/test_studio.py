@@ -83,6 +83,14 @@ class StudioTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "sheet changed"):
             studio.design(self.work)
 
+    def test_unsupported_drawio_is_a_warning(self):
+        report = {"native": {}, "typography": {"issues": {}}, "paths": {"status": "pass"},
+                  "drawio_error": "Unsupported image",
+                  "visual": {"warnings": [], "issues": []}}
+        blocked, _, warnings, _ = studio.problems(self.work, report)
+        self.assertFalse(blocked)
+        self.assertEqual(warnings, [["drawio_error", "Unsupported image"]])
+
     def test_reject_duplicate_plans_and_invalid_conditions(self):
         for attr in ("layout", "question"):
             broken = studio.read(self.brief)
@@ -225,7 +233,7 @@ AF.checkPaths({nodes:{a:[60,40,130,55],b:[125,245,45]},edges:[["a","b"]]});
         self.brief.write_bytes(original)
 
         folder = self.work / answers["concept"]["edition"]
-        for name in ["proof.png", "figure.pptx", "figure.svg", "review.json", "draw.js"]:
+        for name in ["proof.png", "figure.pptx", "figure.svg", "figure.drawio", "review.json", "draw.js"]:
             with self.subTest(name=name):
                 f = folder / name
                 original = f.read_bytes()
@@ -250,6 +258,21 @@ AF.checkPaths({nodes:{a:[60,40,130,55],b:[125,245,45]},edges:[["a","b"]]});
             studio.finish(self.work)
         src.write_bytes(original)
         ins.write_bytes(saved)
+        # Re-indexing a changed draw.io file must still fail against mapping.json.
+        drawing = folder / "figure.drawio"
+        original = drawing.read_bytes()
+        drawing.write_bytes(original + b" ")
+        rec = studio.read(ins)
+        rec["files"][drawing.name] = studio.digest(drawing)
+        put(ins, rec)
+        with self.assertRaisesRegex(ValueError, "does not match its export"):
+            studio.finish(self.work)
+        drawing.write_bytes(original)
+        del rec["files"][drawing.name]
+        put(ins, rec)
+        with self.assertRaisesRegex(ValueError, "does not match its export"):
+            studio.finish(self.work)
+        ins.write_bytes(saved)
         summary = studio.finish(self.work)
         approved = studio.read(self.work / summary["record"])
         self.assertEqual(approved["status"], "self-reviewed")
@@ -258,6 +281,7 @@ AF.checkPaths({nodes:{a:[60,40,130,55],b:[125,245,45]},edges:[["a","b"]]});
         for kind, entry in approved["figures"].items():
             self.assertEqual(entry["reading"], answers[kind])
             self.assertEqual(set(entry["files"]), set(studio.FILES))
+            self.assertIn("figure.drawio", entry["files"])
             for name, sha in entry["files"].items():
                 self.assertEqual(studio.digest(self.work / entry["edition"] / name), sha)
 

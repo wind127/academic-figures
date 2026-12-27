@@ -52,11 +52,33 @@ PY="$(python3 skills/academic-figures/scripts/doctor.py --python)"
 "$PY" examples/calibration/build.py out-calibration
 ```
 
-The [SparseDrive](../examples/sparsedrive/README.md#english) and [ET-BERT](../examples/et-bert/README.md#english) scripts each build both languages locally without a model call. In `out-sparsedrive/` and `out-et-bert/`, look for `en/figure.*` and `zh/figure.*`. Each set includes an editable PPTX, SVG, PDF and PNG at 182 mm. The repository stores the English files as `figure.*` and the Chinese files as `figure-zh.*`.
+The [SparseDrive](../examples/sparsedrive/README.md#english) and [ET-BERT](../examples/et-bert/README.md#english) scripts each build both languages locally without a model call. In `out-sparsedrive/` and `out-et-bert/`, look for `en/figure.*` and `zh/figure.*`. Each set includes editable PPTX and draw.io files, plus SVG, PDF and PNG at 182 mm. The repository stores the English files as `figure.*` and the Chinese files as `figure-zh.*`.
 
 The demo diagrams write native PowerPoint objects and SVG from the same coordinates. Their PDFs are rendered from SVG, and the PNGs are rendered from those PDFs. Reopen the PowerPoint file in your presentation app before submission to check font substitutions and shape layout. The [synthetic teaching example](../examples/calibration/) keeps its normalized input table in `out-calibration/input/` and writes the chart and data mapping to `out-calibration/result/`.
 
 For new method diagrams, call `AF.paper()` before drawing. Add `--check-style` to the framework command to flag typography and routing issues. The command keeps the draft and `review.json` even when a style check fails. [See the drawing API](../skills/academic-figures/references/structure.md). The original examples retain their published styling.
+
+## Edit in draw.io
+
+Use the scripts in this checkout. With the [drawing tools](#manual-installation) installed, `compose.py`, `framework.py` and `studio.py draw` automatically write `figure.drawio` beside supported SVGs. Export runs locally without the draw.io app. To convert an existing project SVG, run the commands for your platform from the repository root.
+
+**PowerShell**
+
+```powershell
+$py = python skills/academic-figures/scripts/doctor.py --python
+& $py skills/academic-figures/scripts/drawio.py examples/sparsedrive/figure.svg turn.drawio
+```
+
+**macOS and Linux**
+
+```sh
+PY="$(python3 skills/academic-figures/scripts/doctor.py --python)"
+"$PY" skills/academic-figures/scripts/drawio.py examples/sparsedrive/figure.svg turn.drawio
+```
+
+Open `turn.drawio` in draw.io and double-click a label to edit it. Select inside a group to move an individual shape. Straight lines and polylines have editable endpoints. Arrows snap to shapes when both ends uniquely match side centers in the same group. Curves are custom vector shapes. Each library icon or screenshot remains one image.
+
+Choose a new output filename. For unsupported SVG features such as filters or arbitrary rotations, the standalone converter reports an error. A regular build keeps the print exports and records `drawio_error` in `mapping.json`. Save manual edits as a copy to preserve the recorded file hashes. Fonts, line ends, joins and arrowheads may look slightly different in draw.io. Use the PDF to check print dimensions.
 
 ## If a dependency is missing
 
@@ -81,10 +103,32 @@ For new method diagrams, call `AF.paper()` before drawing. Add `--check-style` t
 
 复现示例时请保留完整仓库，在仓库根目录按[对应平台命令](#rebuild-the-examples)运行。输出目录必须是新目录。
 
-[SparseDrive](../examples/sparsedrive/README.md#中文) 和 [ET-BERT](../examples/et-bert/README.md#中文) 的脚本都能在本地一次生成中英文两版，无需调用模型。分别在 `out-sparsedrive/`、`out-et-bert/` 下查看英文版 `en/figure.*` 和中文版 `zh/figure.*`，每版均含 182 mm 印宽的可编辑 PPTX、SVG、PDF 和 PNG。仓库中对应的文件名为 `figure.*` 和 `figure-zh.*`。
+[SparseDrive](../examples/sparsedrive/README.md#中文) 和 [ET-BERT](../examples/et-bert/README.md#中文) 的脚本都能在本地一次生成中英文两版，无需调用模型。分别在 `out-sparsedrive/`、`out-et-bert/` 下查看英文版 `en/figure.*` 和中文版 `zh/figure.*`，每版均含可编辑的 PPTX 和 draw.io 文件，以及 182 mm 印宽的 SVG、PDF 和 PNG。仓库中对应的文件名为 `figure.*` 和 `figure-zh.*`。
 
 [合成数据教学示例](../examples/calibration/)在 `out-calibration/input/` 留存按行归一化的表格，在 `out-calibration/result/` 输出图和数据映射。仅用于演示绘图程序。
 
 示意图由同一份几何描述分别生成原生 PPTX 和 SVG，PDF 从 SVG 导出，PNG 从 PDF 渲染。使用 PPTX 前仍需在目标办公软件中复看字体和排版。软件包不附 Office 或字体。
 
 新绘方法图时，在绘图前调用 `AF.paper()`，并在 `framework.py` 命令末尾加 `--check-style` 检查排版和走线。检查发现问题时会保留草稿和 `review.json`，便于逐项修改。[绘图接口说明](../skills/academic-figures/references/structure.md)中有示例。复现上面的原始示例时保留其原有样式。
+
+## 用 draw.io 编辑
+
+使用本仓库源码中的脚本。配置好绘图工具后，`compose.py`、`framework.py` 和 `studio.py draw` 会在支持的 SVG 旁自动生成 `figure.drawio`。导出全程在本地完成，无需安装 draw.io。已有项目 SVG 也可以单独转换。在仓库根目录运行对应平台的命令。
+
+**PowerShell**
+
+```powershell
+$py = python skills/academic-figures/scripts/doctor.py --python
+& $py skills/academic-figures/scripts/drawio.py examples/sparsedrive/figure-zh.svg turn-zh.drawio
+```
+
+**macOS 和 Linux**
+
+```sh
+PY="$(python3 skills/academic-figures/scripts/doctor.py --python)"
+"$PY" skills/academic-figures/scripts/drawio.py examples/sparsedrive/figure-zh.svg turn-zh.drawio
+```
+
+用 draw.io 打开 `turn-zh.drawio`，双击标签即可改字，选中组内对象即可单独移动。直线和折线的端点可拖动。箭头两端都能唯一匹配同组图形的边中点时会自动连接。曲线保留为自定义矢量形状，每个素材库图标或截图保留为一个图片对象。
+
+输出文件须使用新文件名。遇到滤镜、任意旋转等不支持的 SVG 特性时，单独转换命令会报错，常规构建保留印刷文件并在 `mapping.json` 中记录 `drawio_error`。手工修改请另存副本，以免影响原文件的摘要核验。draw.io 中的字体、线端、折角和箭头外观可能与 SVG 略有差异。印刷尺寸以 PDF 为准。

@@ -69,7 +69,7 @@ python scripts/studio.py draw work framework framework.js
 }
 ```
 
-运行 `python scripts/studio.py finish work`。approved.json 仅记录本次自检和版本选择。交付每个选中版本的可编辑 PPTX、矢量 PDF、SVG、PNG、draw.js，以及对应 input 目录、plan.json、decisions.json 和核验摘要。复现单个归档文件时调用 `python scripts/framework.py work/concept-01/draw.js work/input new-output 182`，沿用原宽和图标编号。无需再次制作样张。技术检查不评判科学正确性与审美。
+运行 `python scripts/studio.py finish work`。approved.json 仅记录本次自检和版本选择。交付每个选中版本的可编辑 PPTX、成功导出的 `figure.drawio`、矢量 PDF、SVG、PNG、draw.js，以及对应 input 目录、plan.json、decisions.json 和核验摘要。复现单个归档文件时调用 `python scripts/framework.py work/concept-01/draw.js work/input new-output 182`，沿用原宽和图标编号。无需再次制作样张。技术检查不评判科学正确性与审美。
 
 ## 可选的分图工作区与图片回传
 

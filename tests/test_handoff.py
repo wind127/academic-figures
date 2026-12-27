@@ -1,5 +1,6 @@
 """Synthetic independent studio workers, without an agent, network or paper."""
 from pathlib import Path
+import json
 import sys
 import tempfile
 import unittest
@@ -89,6 +90,19 @@ AF.label(100,90,sharedExample.label,"module");
             reading = dict(edition=result["edition"], proof=str(421000+i),
                            trace="Follow cup", visual="Check label", countercheck="Remove cup",
                            ports="No direct dependencies")
+            if kind == "concept":
+                # Simulate an older worker. Only recorded deliverables should be merged.
+                edition = job/result["edition"]
+                mapping, review, inspection = edition/"mapping.json", edition/"review.json", edition/"inspection.json"
+                meta, report, info = studio.read(mapping), studio.read(review), studio.read(inspection)
+                del meta["outputs"]["figure.drawio"]
+                del report["drawio"]
+                mapping.write_text(json.dumps(meta), encoding="utf8")
+                review.write_text(json.dumps(report), encoding="utf8")
+                del info["files"]["figure.drawio"]
+                info["files"]["mapping.json"] = studio.digest(mapping)
+                info["files"]["review.json"] = studio.digest(review)
+                inspection.write_text(json.dumps(info), encoding="utf8")
             studio.save(job/"decisions.json", {kind: reading})
             studio.finish(job)
 
@@ -100,7 +114,7 @@ AF.label(100,90,sharedExample.label,"module");
         job = self.jobs/"framework"
         selected = job/result["edition"]
         for path in [job/"plan.json", job/"input"/"paper-style.json", job/"framework-guide.png",
-                     selected/"draw.js", selected/"figure.pptx", selected/"proof.png",
+                     selected/"draw.js", selected/"figure.pptx", selected/"figure.drawio", selected/"proof.png",
                      self.work/"plan.json", job/"decisions.json", job/"approved.json"]:
             with self.subTest(file=path):
                 data = path.read_bytes()
@@ -130,6 +144,12 @@ AF.label(100,90,sharedExample.label,"module");
         for kind, item in approved["figures"].items():
             edition = self.out/item["edition"]
             self.assertEqual(item, studio.read(self.jobs/kind/"approved.json")["figures"][kind])
+            drawing = edition/"figure.drawio"
+            if kind == "concept":
+                self.assertFalse(drawing.exists())
+                self.assertNotIn(drawing.name, item["files"])
+            else:
+                self.assertEqual(studio.digest(drawing), item["files"][drawing.name])
             info = studio.read(edition/"inspection.json")
             self.assertEqual(info["plan"], studio.stamp(self.work))
             self.assertEqual(info["handoff"]["plan"], studio.stamp(self.jobs/kind))
