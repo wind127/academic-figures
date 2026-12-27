@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191" height="130.7" viewBox="-0.5 0 191 130.7">
+  <!-- 1250 | 创口贴 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF1C8" />
+      <stop offset="100%" stop-color="#D7975C" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="95" cy="122" rx="91" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="95" cy="122" rx="71.89" ry="2.72" fill="#183654" opacity="0.12" />
+  <g transform="rotate(-22 94 61)">
+    <rect x="8" y="30" width="173" height="62" rx="29" fill="url(#skin)" stroke="#864D26" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M10 62.86V54.620000000000005q0 -22.62 22.62 -22.62h122.75999999999999" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+    <rect x="67" y="35" width="57" height="52" rx="5" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M69 62.56V40.9q0 -3.9000000000000004 3.9000000000000004 -3.9000000000000004h44.2" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+    <ellipse cx="27" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="27" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="27" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="38" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="38" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="38" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="49" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="49" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="49" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="136" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="136" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="136" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="147" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="147" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="147" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="158" cy="47" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="158" cy="61" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="158" cy="75" rx="2.6" ry="2.6" fill="#A2683B" />
+    <ellipse cx="78" cy="45" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="78" cy="53" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="78" cy="61" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="78" cy="69" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="78" cy="77" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="87" cy="45" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="87" cy="53" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="87" cy="61" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="87" cy="69" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="87" cy="77" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="96" cy="45" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="96" cy="53" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="96" cy="61" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="96" cy="69" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="96" cy="77" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="105" cy="45" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="105" cy="53" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="105" cy="61" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="105" cy="69" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="105" cy="77" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="114" cy="45" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="114" cy="53" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="114" cy="61" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="114" cy="69" rx="1.3" ry="1.3" fill="#AAC1D7" />
+    <ellipse cx="114" cy="77" rx="1.3" ry="1.3" fill="#AAC1D7" />
+  </g>
+</svg>

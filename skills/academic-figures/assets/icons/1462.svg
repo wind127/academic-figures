@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="133" viewBox="0 0 144 133">
+  <!-- 1462 | 旋转木马 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="lemon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff49c" />
+      <stop offset="50.0%" stop-color="#ffce44" />
+      <stop offset="100.0%" stop-color="#f09420" />
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ff935f" />
+      <stop offset="50.0%" stop-color="#ef5227" />
+      <stop offset="100.0%" stop-color="#ad2e21" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#ef792f" />
+      <stop offset="25.0%" stop-color="#ffd681" />
+      <stop offset="50.0%" stop-color="#ffa447" />
+      <stop offset="75.0%" stop-color="#ef6a25" />
+      <stop offset="100.0%" stop-color="#bf411a" />
+    </linearGradient>
+    <linearGradient id="beige" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff7d9" />
+      <stop offset="50.0%" stop-color="#ffd99c" />
+      <stop offset="100.0%" stop-color="#d69555" />
+    </linearGradient>
+    <linearGradient id="crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffb482" />
+      <stop offset="50.0%" stop-color="#ec4644" />
+      <stop offset="100.0%" stop-color="#a5233f" />
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#d97825" />
+      <stop offset="33.33%" stop-color="#ffed89" />
+      <stop offset="66.67%" stop-color="#f9b941" />
+      <stop offset="100.0%" stop-color="#c67c20" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="72.0" cy="123" rx="63.4" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="72.0" cy="123" rx="55.8" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="72.0" cy="123" rx="46.3" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M11.5 105 v10 a60.5 8 0 0 0 121 0 v-10 Z" fill="url(#orange)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="72" cy="105" rx="60.5" ry="8" fill="url(#beige)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="63" y="31" width="18" height="73" rx="3" fill="url(#amber)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 35 L35 103" fill="none" stroke="#7c4528" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 35 L35 103" fill="none" stroke="#f8c55c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 76 Q12 65 17 60 L15 53 L25 58 Q31 61 32 69 H44 Q52 61 58 75 L51 72 L53 88 L47 88 L43 80 H32 L24 89 L20 87 L25 70Z" fill="url(#plate)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="20" cy="63" r="1.5" fill="#173e67" />
+  <rect x="32" y="68" width="12" height="7" rx="2" fill="url(#red)" stroke="#8f302b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M107 35 L107 103" fill="none" stroke="#7c4528" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M107 35 L107 103" fill="none" stroke="#f8c55c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M84 76 Q84 65 89 60 L87 53 L97 58 Q103 61 104 69 H116 Q124 61 130 75 L123 72 L125 88 L119 88 L115 80 H104 L96 89 L92 87 L97 70Z" fill="url(#plate)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="92" cy="63" r="1.5" fill="#173e67" />
+  <rect x="104" y="68" width="12" height="7" rx="2" fill="url(#red)" stroke="#8f302b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 40 L72 11 L136 40Z" fill="url(#crimson)" stroke="#8f302b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 11 L23 40 L45 40Z" fill="url(#beige)" stroke="#7c4528" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 11 L59 40 L81 40Z" fill="url(#beige)" stroke="#7c4528" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 11 L95 40 L117 40Z" fill="url(#beige)" stroke="#7c4528" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="8" y="40" width="128" height="9" rx="2" fill="url(#amber)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="16" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="32" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="48" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="80" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="96" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="112" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="128" cy="45" r="2.3" fill="url(#red)" stroke="#7c4528" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72.0 4.0 L74.257 8.893 L79.608 9.528 L75.652 13.187 L76.702 18.472 L72.0 15.84 L67.298 18.472 L68.348 13.187 L64.392 9.528 L69.743 8.893Z" fill="url(#lemon)" stroke="#ac6020" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

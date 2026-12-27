@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="227.9" height="117.8" viewBox="-1.1 0 227.9 117.8">
+  <!-- 1252 | 耳挂式医用口罩 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A9CCDC" />
+      <stop offset="50%" stop-color="#D6EFF6" />
+      <stop offset="100%" stop-color="#EEF8FF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="111.5" cy="108" rx="107.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="111.5" cy="108" rx="84.92" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M47 29Q-15 2 19 63Q31 91 50 81M174 27Q240 3 208 60Q186 93 173 81" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M36 19Q111 2 187 19V95Q112 111 36 95Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M43 31q67 -8 137 0v11q-70 -7 -137 0Z" fill="url(#lcd)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M43 49q67 -8 137 0v11q-70 -7 -137 0Z" fill="url(#lcd)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M43 67q67 -8 137 0v11q-70 -7 -137 0Z" fill="url(#lcd)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M71 18Q110 12 149 18" fill="none" stroke="#D5E4F2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

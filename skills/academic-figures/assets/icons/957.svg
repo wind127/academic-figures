@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="371" height="295" viewBox="-2 -40 371 295" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 957 | 长翼滑翔机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h957_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h957_alFace" x1="0" y1="0" x2="0.32" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#e5eff9" />
+      <stop offset="0.67" stop-color="#abc0d5" />
+      <stop offset="1" stop-color="#e1effa" />
+    </linearGradient>
+    <linearGradient id="h957_denim" x1="0.22" y1="0" x2="0.78" y2="1">
+      <stop offset="0" stop-color="#8cd6fb" />
+      <stop offset="0.33" stop-color="#3588d4" />
+      <stop offset="0.67" stop-color="#205297" />
+      <stop offset="1" stop-color="#143066" />
+    </linearGradient>
+    <linearGradient id="h957_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+    <linearGradient id="h957_wind" x1="0.2" y1="-0.08" x2="0.72" y2="0.83">
+      <stop offset="0" stop-color="#cae5f2" />
+      <stop offset="0.33" stop-color="#77b3d1" />
+      <stop offset="0.67" stop-color="#326180" />
+      <stop offset="1" stop-color="#1d4164" />
+    </linearGradient>
+    <linearGradient id="h957_orange" x1="0" y1="0" x2="0.22" y2="1">
+      <stop offset="0" stop-color="#ffbe72" />
+      <stop offset="0.33" stop-color="#f78c28" />
+      <stop offset="0.67" stop-color="#da5416" />
+      <stop offset="1" stop-color="#a5371a" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="198" cy="224" rx="119" ry="13" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="198" cy="224" rx="114.24" ry="12.48" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="198" cy="224" rx="109.48" ry="11.96" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="198" cy="224" rx="104.72" ry="11.44" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="198" cy="224" rx="99.96" ry="10.92" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="198" cy="224" rx="95.2" ry="10.4" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="198" cy="224" rx="90.44" ry="9.88" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="198" cy="224" rx="85.68" ry="9.36" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="198" cy="224" rx="80.92" ry="8.84" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="198" cy="224" rx="76.16" ry="8.32" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="198" cy="224" rx="71.4" ry="7.8" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="198" cy="224" rx="66.64" ry="7.28" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="198" cy="224" rx="61.88" ry="6.76" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(25 117) rotate(-12) scale(1)">
+    <path d="M144 0L172 7L222 -79Q205 -88 200 -80Z" fill="url(#h957_alFace)" stroke="#203858" stroke-width="1.5" />
+    <path d="M4 -5L0 -46L19 -44L38 -11Z" fill="url(#h957_pearl)" stroke="#203858" stroke-width="1.5" />
+    <path d="M1 -46L21 -45L28 -32L3 -34Z" fill="url(#h957_orange)" stroke="#203858" stroke-width="1.3" />
+    <path d="M8 -13Q154 -7 190 -16L242 -22Q278 -19 314 0Q299 23 195 13L10 0Z" fill="url(#h957_pearl)" stroke="#203858" stroke-width="1.6" />
+    <path d="M207 -16Q260 -41 288 -9L221 -7Z" fill="url(#h957_wind)" stroke="#203858" stroke-width="1.45" />
+    <path d="M160 6L189 9L61 131L48 127Z" fill="url(#h957_alTop)" stroke="#203858" stroke-width="1.5" />
+    <path d="M58 116L73 103L84 109L61 131L48 127Z" fill="url(#h957_orange)" stroke="#203858" stroke-width="1.2" />
+    <path d="M197 -70L202 -83L222 -79L216 -67Z" fill="url(#h957_orange)" stroke="#203858" stroke-width="1.25" />
+    <path d="M4 -17L40 -20L75 10L54 14Z" fill="url(#h957_denim)" stroke="#203858" stroke-width="1.25" />
+    <path d="M195 8L297 4" fill="none" stroke="#fc7b3a" stroke-width="2.8" />
+  </g>
+</svg>

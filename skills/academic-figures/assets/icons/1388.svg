@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="109" height="136" viewBox="0 0 109 136">
+  <!-- 1388 | 松塔 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="clay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffd99a" />
+      <stop offset="50.0%" stop-color="#f7b366" />
+      <stop offset="100.0%" stop-color="#db763c" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#a6693f" />
+      <stop offset="33.33%" stop-color="#fbc77e" />
+      <stop offset="66.67%" stop-color="#e3a45f" />
+      <stop offset="100.0%" stop-color="#975536" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="54.5" cy="126" rx="48.0" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="54.5" cy="126" rx="42.2" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="54.5" cy="126" rx="35.0" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M48 10 L53 26" fill="none" stroke="#7c4528" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M48 10 L53 26" fill="none" stroke="#b4713d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 16 Q110 23 92 69 Q92 106 55 125 Q10 105 14 59 Q6 27 52 16Z" fill="url(#wood)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M34.5 97 Q45.5 89 56.5 97 Q58.5 108 45.5 116 Q34.5 110 34.5 97Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.5 99 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M51.5 97 Q62.5 89 73.5 97 Q75.5 108 62.5 116 Q51.5 110 51.5 97Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57.5 99 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M26.0 82 Q37.0 74 48.0 82 Q50.0 93 37.0 101 Q26.0 95 26.0 82Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 84 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M43.0 82 Q54.0 74 65.0 82 Q67.0 93 54.0 101 Q43.0 95 43.0 82Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.0 84 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M60.0 82 Q71.0 74 82.0 82 Q84.0 93 71.0 101 Q60.0 95 60.0 82Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66.0 84 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M17.5 67 Q28.5 59 39.5 67 Q41.5 78 28.5 86 Q17.5 80 17.5 67Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23.5 69 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M34.5 67 Q45.5 59 56.5 67 Q58.5 78 45.5 86 Q34.5 80 34.5 67Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.5 69 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M51.5 67 Q62.5 59 73.5 67 Q75.5 78 62.5 86 Q51.5 80 51.5 67Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57.5 69 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M68.5 67 Q79.5 59 90.5 67 Q92.5 78 79.5 86 Q68.5 80 68.5 67Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74.5 69 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M9.0 52 Q20.0 44 31.0 52 Q33.0 63 20.0 71 Q9.0 65 9.0 52Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.0 54 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M26.0 52 Q37.0 44 48.0 52 Q50.0 63 37.0 71 Q26.0 65 26.0 52Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 54 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M43.0 52 Q54.0 44 65.0 52 Q67.0 63 54.0 71 Q43.0 65 43.0 52Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.0 54 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M60.0 52 Q71.0 44 82.0 52 Q84.0 63 71.0 71 Q60.0 65 60.0 52Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66.0 54 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M77.0 52 Q88.0 44 99.0 52 Q101.0 63 88.0 71 Q77.0 65 77.0 52Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M83.0 54 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M17.5 37 Q28.5 29 39.5 37 Q41.5 48 28.5 56 Q17.5 50 17.5 37Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23.5 39 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M34.5 37 Q45.5 29 56.5 37 Q58.5 48 45.5 56 Q34.5 50 34.5 37Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.5 39 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M51.5 37 Q62.5 29 73.5 37 Q75.5 48 62.5 56 Q51.5 50 51.5 37Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57.5 39 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M68.5 37 Q79.5 29 90.5 37 Q92.5 48 79.5 56 Q68.5 50 68.5 37Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74.5 39 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M26.0 22 Q37.0 14 48.0 22 Q50.0 33 37.0 41 Q26.0 35 26.0 22Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 24 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M43.0 22 Q54.0 14 65.0 22 Q67.0 33 54.0 41 Q43.0 35 43.0 22Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49.0 24 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <path d="M60.0 22 Q71.0 14 82.0 22 Q84.0 33 71.0 41 Q60.0 35 60.0 22Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66.0 24 l7 -1" fill="none" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="126" viewBox="0 0 120 126">
+  <!-- 1399 | 红苹果 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+    <linearGradient id="fruit" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffb558" />
+      <stop offset="33.33%" stop-color="#ff4844" />
+      <stop offset="66.67%" stop-color="#c7272b" />
+      <stop offset="100.0%" stop-color="#a12d35" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="60.0" cy="116" rx="52.8" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="60.0" cy="116" rx="46.5" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="60.0" cy="116" rx="38.5" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M57 38 Q56 18 68 10" fill="none" stroke="#7c4528" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57 38 Q56 18 68 10" fill="none" stroke="#b5753d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M60.0 29.0 C46.17 42.66 26.21 26.01 19.0 13.0 C30.65 7.35 52.69 6.56 60.0 29.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M60.0 29.0 Q42.78 24.7 19.0 13.0 C30.65 7.35 52.69 6.56 60.0 29.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M60.0 29.0 Q43.1 25.09 22.69 14.44" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M58 39 C8 10 -7 73 26 110 Q36 121 59 113 Q91 130 108 85 C128 36 89 18 58 39Z" fill="url(#fruit)" stroke="#93271d" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M47 37 Q57 49 74 34" fill="none" stroke="#852823" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 66 Q20 46 38 45" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.79" />
+</svg>

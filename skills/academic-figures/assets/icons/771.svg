@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="143" viewBox="0 0 150 143" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 771 | 多层特征图 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+  </defs>
+  <g id="plane0" transform="translate(8 36) skewY(13)">
+    <rect x="0" y="0" width="75" height="82" rx="5" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M2.6 8V5Q2.6 2.4 5 2.4H69" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M18.75 3v76M3 20.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M37.5 3v76M3 41.0h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M56.25 3v76M3 61.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+  </g>
+  <g id="plane1" transform="translate(37 22) skewY(13)">
+    <rect x="0" y="0" width="75" height="82" rx="5" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M2.6 8V5Q2.6 2.4 5 2.4H69" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M18.75 3v76M3 20.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M37.5 3v76M3 41.0h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M56.25 3v76M3 61.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+  </g>
+  <g id="plane2" transform="translate(66 8) skewY(13)">
+    <rect x="0" y="0" width="75" height="82" rx="5" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M2.6 8V5Q2.6 2.4 5 2.4H69" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M18.75 3v76M3 20.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M37.5 3v76M3 41.0h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+    <path d="M56.25 3v76M3 61.5h69" fill="none" stroke="#FFFFFF" stroke-width="1.55" opacity="0.8" />
+  </g>
+</svg>

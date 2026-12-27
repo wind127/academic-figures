@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="149" viewBox="0 0 106 149">
+  <!-- 768 | 高架水塔 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#367cc7" />
+      <stop offset="50.0%" stop-color="#144d99" />
+      <stop offset="100.0%" stop-color="#1d376f" />
+    </linearGradient>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#4d7598" />
+      <stop offset="50.0%" stop-color="#244670" />
+      <stop offset="100.0%" stop-color="#102744" />
+    </linearGradient>
+    <linearGradient id="cobalt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#1356a9" />
+      <stop offset="25.0%" stop-color="#3eacff" />
+      <stop offset="50.0%" stop-color="#388de8" />
+      <stop offset="75.0%" stop-color="#1a50b5" />
+      <stop offset="100.0%" stop-color="#122f72" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="53" cy="138" rx="48" ry="8" fill="#122e56" opacity="0.055" />
+  <ellipse cx="53" cy="138" rx="42.2" ry="7.0" fill="#122e56" opacity="0.08" />
+  <ellipse cx="53" cy="138" rx="35.0" ry="5.8" fill="#122e56" opacity="0.11" />
+  <path d="M19 134 L31 72" fill="none" stroke="#173e67" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M19 134 L31 72" fill="none" stroke="#b1cde2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="11" y="131" width="16" height="7" rx="1" fill="url(#navy)" stroke="#173e67" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M87 134 L75 72" fill="none" stroke="#173e67" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M87 134 L75 72" fill="none" stroke="#b1cde2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="79" y="131" width="16" height="7" rx="1" fill="url(#navy)" stroke="#173e67" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 122 L79 89" fill="none" stroke="#36628b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M83 122 L27 89" fill="none" stroke="#36628b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 100 H81" fill="none" stroke="#36628b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 134 V71" fill="none" stroke="#173e67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 134 V71" fill="none" stroke="#438dd7" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 134 V71" fill="none" stroke="#ffffff" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" />
+  <path d="M12 55 Q15 79 53 82 Q91 79 94 55Z" fill="url(#deep)" stroke="#173e67" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.0 22 v33 a41.0 10 0 0 0 82 0 v-33 Z" fill="url(#cobalt)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="53" cy="22" rx="41.0" ry="10" fill="url(#plate)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.0 29 a41.0 10 0 0 0 82 0" fill="none" stroke="#94f9ff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M10 22 Q20 6 53 5 Q86 6 96 22 Q54 42 10 22Z" fill="url(#plate)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 20 Q36 8 61 9" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 35 c-2.19 5.84 -8.76 10.219999999999999 -8.76 16.79 a8.76 8.76 0 0 0 17.52 0 c0 -6.57 -6.57 -10.95 -8.76 -16.79Z" fill="url(#plate)" stroke="#185d9e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M47.89 50.33 l2.92 -5.109999999999999" fill="none" stroke="#ffffff" stroke-width="1.46" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+</svg>

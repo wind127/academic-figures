@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="113" viewBox="0 0 145 113">
+  <!-- 1361 | 板块俯冲 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="earth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffc175" />
+      <stop offset="50.0%" stop-color="#c47d47" />
+      <stop offset="100.0%" stop-color="#884b2c" />
+    </linearGradient>
+    <linearGradient id="burn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffdc7a" />
+      <stop offset="50.0%" stop-color="#ff9244" />
+      <stop offset="100.0%" stop-color="#d94721" />
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#baf7ff" />
+      <stop offset="50.0%" stop-color="#6cdfee" />
+      <stop offset="100.0%" stop-color="#30c5e7" />
+    </linearGradient>
+    <linearGradient id="slate" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#adc3d7" />
+      <stop offset="50.0%" stop-color="#607787" />
+      <stop offset="100.0%" stop-color="#254464" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="72.5" cy="103" rx="63.8" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="72.5" cy="103" rx="56.1" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="72.5" cy="103" rx="46.6" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M7 42 H138 V101 H7Z" fill="url(#burn)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 43 Q51 34 115 88 L103 97 Q57 48 7 57Z" fill="url(#slate)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 42 L81 26 L95 31 L110 10 L137 42 V57 H85Z" fill="url(#earth)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 29 H77 L53 42 H7Z" fill="url(#water)" stroke="#1d6186" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M109 11 L119 25 L111 22 L109 29 L103 22Z" fill="url(#burn)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 76 H40 L33 70 M40 76 L33 82 M132 68 H112 L120 62 M112 68 L120 74" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

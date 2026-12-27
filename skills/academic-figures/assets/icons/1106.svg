@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="237" viewBox="-8 27 230 237" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1106 | 板式换热器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1106_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1106_blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90feff" />
+      <stop offset="0.5" stop-color="#4acaff" />
+      <stop offset="1" stop-color="#1384e9" />
+    </linearGradient>
+    <linearGradient id="h1106_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h1106_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h1106_alSide" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#94adc9" />
+      <stop offset="0.33" stop-color="#b3c8df" />
+      <stop offset="0.67" stop-color="#7895b3" />
+      <stop offset="1" stop-color="#48617e" />
+    </linearGradient>
+    <linearGradient id="h1106_alFace" x1="0" y1="0" x2="0.32" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#e5eff9" />
+      <stop offset="0.67" stop-color="#abc0d5" />
+      <stop offset="1" stop-color="#e1effa" />
+    </linearGradient>
+    <linearGradient id="h1106_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1106_denim" x1="0.22" y1="0" x2="0.78" y2="1">
+      <stop offset="0" stop-color="#8cd6fb" />
+      <stop offset="0.33" stop-color="#3588d4" />
+      <stop offset="0.67" stop-color="#205297" />
+      <stop offset="1" stop-color="#143066" />
+    </linearGradient>
+    <linearGradient id="h1106_stripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a65e25" />
+      <stop offset="0.25" stop-color="#f8b868" />
+      <stop offset="0.5" stop-color="#fffdcb" />
+      <stop offset="0.75" stop-color="#f0ae55" />
+      <stop offset="1" stop-color="#ae6428" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(88 111) rotate(0) scale(1)">
+    <path d="M-12,138.18Q0,144.3 12,140.46L117,106.86Q129,103.02 117,96.9L49,62.22Q37,56.1 25,59.94L-80,93.54Q-92,97.38 -80,103.5Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,136.85Q0,142.97 12,139.13L113.8,106.56Q125.8,102.72 113.8,96.6L49,63.55Q37,57.43 25,61.27L-76.8,93.84Q-88.8,97.68 -76.8,103.8Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,135.52Q0,141.64 12,137.8L110.6,106.25Q122.6,102.41 110.6,96.29L49,64.88Q37,58.76 25,62.6L-73.6,94.15Q-85.6,97.99 -73.6,104.11Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,134.2Q0,140.32 12,136.48L107.4,105.95Q119.4,102.11 107.4,95.99L49,66.2Q37,60.08 25,63.92L-70.4,94.45Q-82.4,98.29 -70.4,104.41Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,132.87Q0,138.99 12,135.15L104.2,105.64Q116.2,101.8 104.2,95.68L49,67.53Q37,61.41 25,65.25L-67.2,94.76Q-79.2,98.6 -67.2,104.72Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,131.54Q0,137.66 12,133.82L101,105.34Q113,101.5 101,95.38L49,68.86Q37,62.74 25,66.58L-64,95.06Q-76,98.9 -64,105.02Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,130.21Q0,136.33 12,132.49L97.8,105.04Q109.8,101.2 97.8,95.08L49,70.19Q37,64.07 25,67.91L-60.8,95.36Q-72.8,99.2 -60.8,105.32Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,128.88Q0,135 12,131.16L94.6,104.73Q106.6,100.89 94.6,94.77L49,71.52Q37,65.4 25,69.24L-57.6,95.67Q-69.6,99.51 -57.6,105.63Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,127.56Q0,133.68 12,129.84L91.4,104.43Q103.4,100.59 91.4,94.47L49,72.84Q37,66.72 25,70.56L-54.4,95.97Q-66.4,99.81 -54.4,105.93Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,126.23Q0,132.35 12,128.51L88.2,104.12Q100.2,100.28 88.2,94.16L49,74.17Q37,68.05 25,71.89L-51.2,96.28Q-63.2,100.12 -51.2,106.24Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(24 72.6) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(31 76.2) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(38 79.8) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(45 83.4) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(52 87) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(59 90.6) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(66 94.2) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(73 97.8) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(80 101.4) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(87 105) rotate(0) scale(1)">
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="url(#h1106_alSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="url(#h1106_alTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="132" rx="2" fill="url(#h1106_alFace)" />
+      <rect x="0.7" y="0.7" width="98.6" height="130.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 98,-31.36L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,129.45Q-7,128.43 -7,126.43L-7,-1.57Q-7,-3.57 -5,-4.21L91,-34.93Q93,-35.57 95,-34.55L98,-33.02Q100,-32 100,-30L100,98Q100,100 98,100.64L2,131.36Q0,132 -2,130.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(89 108) rotate(0) scale(1)">
+    <path d="M-5,130.45Q-8,128.92 -8,125.92L-8,-1.08Q-8,-4.08 -5,-5.04L91,-35.76Q94,-36.72 97,-35.19L99,-34.17Q102,-32.64 102,-29.64L102,97.36Q102,100.36 99,101.32L3,132.04Q0,133 -3,131.47Z" fill="url(#h1106_navyFace)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-5,-2.55Q-8,-4.08 -5,-5.04L91,-35.76Q94,-36.72 97,-35.19L99,-34.17Q102,-32.64 99,-31.68L3,-0.96Q0,0 -3,-1.53Z" fill="url(#h1106_blue)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="102" height="133" rx="3" fill="url(#h1106_denim)" />
+      <rect x="0.7" y="0.7" width="100.6" height="131.6" rx="2" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-5,-2.55Q-8,-4.08 -5,-5.04L91,-35.76Q94,-36.72 97,-35.19L99,-34.17Q102,-32.64 99,-31.68L3,-0.96Q0,0 -3,-1.53Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-5,130.45Q-8,128.92 -8,125.92L-8,-1.08Q-8,-4.08 -5,-5.04L91,-35.76Q94,-36.72 97,-35.19L99,-34.17Q102,-32.64 102,-29.64L102,97.36Q102,100.36 99,101.32L3,132.04Q0,133 -3,131.47Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="matrix(1 -0.32 0 1 89 108)">
+    <g transform="translate(21 22) rotate(0) scale(1)">
+      <path d="M0 -13H17V13H0Q-6.733999999999999 0 0 -13Z" fill="url(#h1106_stripe)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="17" cy="0" rx="4.81" ry="13" fill="url(#h1106_gold)" stroke="#203858" stroke-width="1.25" />
+      <ellipse cx="18" cy="0" rx="2.93" ry="9.62" fill="url(#h1106_well)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(21 109) rotate(0) scale(1)">
+      <path d="M0 -13H17V13H0Q-6.733999999999999 0 0 -13Z" fill="url(#h1106_stripe)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="17" cy="0" rx="4.81" ry="13" fill="url(#h1106_gold)" stroke="#203858" stroke-width="1.25" />
+      <ellipse cx="18" cy="0" rx="2.93" ry="9.62" fill="url(#h1106_well)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(80 22) rotate(0) scale(1)">
+      <path d="M0 -13H17V13H0Q-6.733999999999999 0 0 -13Z" fill="url(#h1106_stripe)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="17" cy="0" rx="4.81" ry="13" fill="url(#h1106_gold)" stroke="#203858" stroke-width="1.25" />
+      <ellipse cx="18" cy="0" rx="2.93" ry="9.62" fill="url(#h1106_well)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(80 109) rotate(0) scale(1)">
+      <path d="M0 -13H17V13H0Q-6.733999999999999 0 0 -13Z" fill="url(#h1106_stripe)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="17" cy="0" rx="4.81" ry="13" fill="url(#h1106_gold)" stroke="#203858" stroke-width="1.25" />
+      <ellipse cx="18" cy="0" rx="2.93" ry="9.62" fill="url(#h1106_well)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <path d="M19 40L85 40" fill="none" stroke="#b5daf7" stroke-width="2" />
+    <path d="M19 52L85 52" fill="none" stroke="#b5daf7" stroke-width="2" />
+    <path d="M19 64L85 64" fill="none" stroke="#b5daf7" stroke-width="2" />
+    <path d="M19 76L85 76" fill="none" stroke="#b5daf7" stroke-width="2" />
+    <path d="M19 88L85 88" fill="none" stroke="#b5daf7" stroke-width="2" />
+  </g>
+</svg>

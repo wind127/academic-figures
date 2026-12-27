@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="327" height="172" viewBox="-82 -117 327 172" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 640 | 多端口以太网交换机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h640_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h640_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h640_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h640_blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90feff" />
+      <stop offset="0.5" stop-color="#4acaff" />
+      <stop offset="1" stop-color="#1384e9" />
+    </linearGradient>
+    <linearGradient id="h640_mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#caffdb" />
+      <stop offset="0.5" stop-color="#47f6ba" />
+      <stop offset="1" stop-color="#11c9a0" />
+    </linearGradient>
+    <linearGradient id="h640_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h640_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h640_alFace" x1="0" y1="0" x2="0.32" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#e5eff9" />
+      <stop offset="0.67" stop-color="#abc0d5" />
+      <stop offset="1" stop-color="#e1effa" />
+    </linearGradient>
+    <linearGradient id="h640_navySide" x1="0" y1="0" x2="0.34" y2="1">
+      <stop offset="0" stop-color="#506d92" />
+      <stop offset="0.5" stop-color="#2c4267" />
+      <stop offset="1" stop-color="#172542" />
+    </linearGradient>
+    <linearGradient id="h640_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+  </defs>
+  <path d="M-14,45.33Q0,52.47 14,47.99L239,-24.01Q253,-28.49 239,-35.63L177,-67.25Q163,-74.39 149,-69.91L-76,2.09Q-90,6.57 -76,13.71Z" fill="#182845" opacity="0.03" />
+  <path d="M-14,42.84Q0,49.98 14,45.5L233,-24.58Q247,-29.06 233,-36.2L177,-64.76Q163,-71.9 149,-67.42L-70,2.66Q-84,7.14 -70,14.28Z" fill="#182845" opacity="0.04" />
+  <path d="M-14,40.35Q0,47.49 14,43.01L227,-25.15Q241,-29.63 227,-36.77L177,-62.27Q163,-69.41 149,-64.93L-64,3.23Q-78,7.71 -64,14.85Z" fill="#182845" opacity="0.05" />
+  <path d="M-14,38.69Q0,45.83 14,41.35L223,-25.53Q237,-30.01 223,-37.15L177,-60.61Q163,-67.75 149,-63.27L-60,3.61Q-74,8.09 -60,15.23Z" fill="#182845" opacity="0.08" />
+  <path d="M-14,35.37Q0,42.51 14,38.03L215,-26.29Q229,-30.77 215,-37.91L177,-57.29Q163,-64.43 149,-59.95L-52,4.37Q-66,8.85 -52,15.99Z" fill="#182845" opacity="0.12" />
+  <path d="M-14,32.88Q0,40.02 14,35.54L209,-26.86Q223,-31.34 209,-38.48L177,-54.8Q163,-61.94 149,-57.46L-46,4.94Q-60,9.42 -46,16.56Z" fill="#182845" opacity="0.11" />
+  <path d="M-68,8.32Q-72,6.28 -72,2.28L-72,-32.72Q-72,-36.72 -68,-38L159,-110.64Q163,-111.92 167,-109.88L231,-77.24Q235,-75.2 235,-71.2L235,-36.2Q235,-32.2 231,-30.92L4,41.72Q0,43 -4,40.96Z" fill="url(#h640_navySide)" stroke="#223653" stroke-width="1.5" />
+  <path d="M-68,-34.68Q-72,-36.72 -68,-38L159,-110.64Q163,-111.92 167,-109.88L231,-77.24Q235,-75.2 231,-73.92L4,-1.28Q0,0 -4,-2.04Z" fill="url(#h640_alTop)" />
+  <g transform="matrix(1 -0.32 0 1 0 0)">
+    <rect x="0" y="0" width="235" height="43" rx="4" fill="url(#h640_navyFace)" />
+    <rect x="0.7" y="0.7" width="233.6" height="41.6" rx="3" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+  </g>
+  <path d="M-68,-34.68Q-72,-36.72 -68,-38L159,-110.64Q163,-111.92 167,-109.88L231,-77.24Q235,-75.2 231,-73.92L4,-1.28Q0,0 -4,-2.04Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+  <path d="M-68,8.32Q-72,6.28 -72,2.28L-72,-32.72Q-72,-36.72 -68,-38L159,-110.64Q163,-111.92 167,-109.88L231,-77.24Q235,-75.2 235,-71.2L235,-36.2Q235,-32.2 231,-30.92L4,41.72Q0,43 -4,40.96Z" fill="none" stroke="#223653" stroke-width="1.5" />
+  <g transform="matrix(1 -0.32 -1 -0.51 0 0)">
+    <rect x="170" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="170" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="176.4" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="176.4" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="182.8" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="182.8" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="189.2" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="189.2" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="195.6" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="195.6" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="202" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="202" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="208.4" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="208.4" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+    <rect x="214.8" y="33.95" width="3.8" height="27" rx="1.9" fill="#ffffff" opacity="0.52" />
+    <rect x="214.8" y="33" width="3.8" height="27" rx="1.9" fill="#385274" />
+  </g>
+  <g transform="matrix(-1 -0.51 0 1 0 0)">
+    <rect x="14" y="11.95" width="43" height="3.8" rx="1.9" fill="#8a9fba" opacity="0.52" />
+    <rect x="14" y="11" width="43" height="3.8" rx="1.9" fill="#0b182c" />
+    <rect x="14" y="18.95" width="43" height="3.8" rx="1.9" fill="#8a9fba" opacity="0.52" />
+    <rect x="14" y="18" width="43" height="3.8" rx="1.9" fill="#0b182c" />
+    <rect x="14" y="25.95" width="43" height="3.8" rx="1.9" fill="#8a9fba" opacity="0.52" />
+    <rect x="14" y="25" width="43" height="3.8" rx="1.9" fill="#0b182c" />
+  </g>
+  <g transform="matrix(1 -0.32 0 1 0 0)">
+    <rect x="5" y="5" width="225" height="33" rx="3" fill="url(#h640_alFace)" stroke="#a5b6c7" stroke-width="0.7" />
+    <rect x="10" y="8" width="185" height="27" rx="2" fill="url(#h640_dark)" stroke="#607d9c" stroke-width="0.9" />
+    <g transform="translate(13.0 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="13.8" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_gold)" />
+    <rect x="24" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <g transform="translate(34.8 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="35.6" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_mint)" />
+    <rect x="45.8" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <g transform="translate(56.6 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="57.4" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_mint)" />
+    <rect x="67.6" y="10.5" width="6.9" height="2.8" rx="1" fill="#12233e" />
+    <g transform="translate(78.4 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="79.2" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_gold)" />
+    <rect x="89.4" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <g transform="translate(105.2 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="106" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_mint)" />
+    <rect x="116.2" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <g transform="translate(127.0 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="127.8" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_mint)" />
+    <rect x="138" y="10.5" width="6.9" height="2.8" rx="1" fill="#12233e" />
+    <g transform="translate(148.8 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="149.6" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_gold)" />
+    <rect x="159.8" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <g transform="translate(170.6 16) scale(1)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h640_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="171.4" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_mint)" />
+    <rect x="181.6" y="10.5" width="6.9" height="2.8" rx="1" fill="url(#h640_blue)" />
+    <rect x="201" y="9" width="23" height="25" rx="2" fill="url(#h640_well)" stroke="#667e99" stroke-width="1.2" />
+    <rect x="203" y="11" width="19" height="9" rx="1" fill="#0a1223" stroke="#b5cee7" stroke-width="1.3" />
+    <path d="M206 17L219 17" fill="none" stroke="#6786a2" stroke-width="1.7" />
+    <rect x="203" y="23" width="19" height="9" rx="1" fill="#0a1223" stroke="#b5cee7" stroke-width="1.3" />
+    <path d="M206 29L219 29" fill="none" stroke="#6786a2" stroke-width="1.7" />
+  </g>
+</svg>

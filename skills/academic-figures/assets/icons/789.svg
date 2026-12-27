@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="137" viewBox="0 0 114 137" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 789 | 刻度烧杯 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#639ABF" stop-opacity=".7" />
+      <stop offset=".21" stop-color="#FFFFFF" stop-opacity=".86" />
+      <stop offset=".45" stop-color="#B5E6FF" stop-opacity=".3" />
+      <stop offset=".9" stop-color="#51A3D1" stop-opacity=".5" />
+      <stop offset="1" stop-color="#3473A5" stop-opacity=".7" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="61" cy="128" rx="50" ry="7" fill="#19365A" opacity="0.05" />
+  <ellipse cx="61" cy="128" rx="42.5" ry="5.95" fill="#19365A" opacity="0.07" />
+  <ellipse cx="61" cy="128" rx="34.0" ry="4.76" fill="#19365A" opacity="0.09" />
+  <path d="M16 20L4 9L32 7H104V116C104 134 16 134 16 116Z" fill="url(#glass)" stroke="#457293" stroke-width="2" />
+  <path d="M21 54H99V114C99 127 21 127 21 114Z" fill="url(#blue)" />
+  <ellipse cx="60" cy="54" rx="39" ry="6" fill="url(#sky)" stroke="#286BA2" stroke-width="1.3" />
+  <path d="M5 9L25 6Q66 -1 105 7Q111 9 104 13Q65 22 21 14Z" fill="url(#ivory)" stroke="#457293" stroke-width="1.6" />
+  <ellipse cx="62" cy="10" rx="39" ry="4" fill="url(#sky)" />
+  <path d="M70 30h13" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 40h7" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 50h13" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 60h7" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 70h13" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 80h7" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 90h13" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M70 100h7" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M29 27v85" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.85" />
+  <path d="M33 61V97" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.43" />
+</svg>

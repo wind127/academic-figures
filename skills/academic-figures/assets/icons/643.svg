@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="128" viewBox="0 0 114 128">
+  <!-- 643 | 蓝色分层数据库 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#199ee6" />
+      <stop offset="50.0%" stop-color="#5ddbf9" />
+      <stop offset="100.0%" stop-color="#8cf5ff" />
+    </linearGradient>
+    <linearGradient id="surface" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#49bef8" />
+      <stop offset="50.0%" stop-color="#79eefc" />
+      <stop offset="100.0%" stop-color="#37b7ed" />
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1854ae" />
+      <stop offset="13%" stop-color="#2486ea" />
+      <stop offset="37%" stop-color="#5fc8fa" />
+      <stop offset="76%" stop-color="#3174ed" />
+      <stop offset="100%" stop-color="#3136ab" />
+    </linearGradient>
+    <linearGradient id="middle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18488d" />
+      <stop offset="14%" stop-color="#2483e6" />
+      <stop offset="37%" stop-color="#58affc" />
+      <stop offset="75%" stop-color="#2768dd" />
+      <stop offset="100%" stop-color="#3830a5" />
+    </linearGradient>
+    <linearGradient id="bottom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#223975" />
+      <stop offset="13%" stop-color="#2259c2" />
+      <stop offset="36%" stop-color="#348bfa" />
+      <stop offset="72%" stop-color="#2d54db" />
+      <stop offset="100%" stop-color="#402aa8" />
+    </linearGradient>
+    <linearGradient id="gap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#184c95" />
+      <stop offset="50.0%" stop-color="#326abb" />
+      <stop offset="100.0%" stop-color="#143b82" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="57" cy="115" rx="53" ry="10" fill="#122e56" opacity="0.055" />
+  <ellipse cx="57" cy="115" rx="46.6" ry="8.8" fill="#122e56" opacity="0.08" />
+  <ellipse cx="57" cy="115" rx="38.7" ry="7.3" fill="#122e56" opacity="0.11" />
+  <path d="M5 84 C5 62 109 62 109 84 V104 C109 128 5 128 5 104Z" fill="url(#bottom)" stroke="#1d4088" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 85 C16 106 100 106 107 85 V88 C100 110 17 110 7 88Z" fill="#153488" opacity="0.37" />
+  <path d="M8 106 C18 126 94 126 106 106" fill="none" stroke="#79ccff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  <ellipse cx="57" cy="84" rx="51" ry="14" fill="url(#gap)" stroke="#235ba4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="88" cy="106.0" r="2.1" fill="#3afcdf" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="94" cy="103.84" r="2.1" fill="#bff4ff" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M5 54 C5 32 109 32 109 54 V74 C109 98 5 98 5 74Z" fill="url(#middle)" stroke="#1d4088" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 55 C16 76 100 76 107 55 V58 C100 80 17 80 7 58Z" fill="#153488" opacity="0.37" />
+  <path d="M8 76 C18 96 94 96 106 76" fill="none" stroke="#79ccff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  <ellipse cx="57" cy="54" rx="51" ry="14" fill="url(#gap)" stroke="#235ba4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="88" cy="76.0" r="2.1" fill="#3afcdf" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="94" cy="73.84" r="2.1" fill="#bff4ff" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M5 24 C5 2 109 2 109 24 V44 C109 68 5 68 5 44Z" fill="url(#edge)" stroke="#1d4088" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 25 C16 46 100 46 107 25 V28 C100 50 17 50 7 28Z" fill="#153488" opacity="0.37" />
+  <path d="M8 46 C18 66 94 66 106 46" fill="none" stroke="#79ccff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" />
+  <ellipse cx="57" cy="23" rx="52" ry="18" fill="url(#top)" stroke="#2168b4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="57" cy="22" rx="47" ry="14" fill="url(#surface)" stroke="#c7faff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15 21 C22 6 79 5 96 18 C70 13 34 28 15 21Z" fill="#ffffff" opacity="0.24" />
+  <path d="M9 28 C19 43 93 44 105 28" fill="none" stroke="#dcfbff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="88" cy="46.0" r="2.1" fill="#3afcdf" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="94" cy="43.84" r="2.1" fill="#bff4ff" stroke="#1b507d" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

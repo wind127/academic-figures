@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="335" height="197" viewBox="-19 21 335 197" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1128 | 篮式救援担架 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1128_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1128_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1128_orange" x1="0" y1="0" x2="0.22" y2="1">
+      <stop offset="0" stop-color="#ffbe72" />
+      <stop offset="0.33" stop-color="#f78c28" />
+      <stop offset="0.67" stop-color="#da5416" />
+      <stop offset="1" stop-color="#a5371a" />
+    </linearGradient>
+    <linearGradient id="h1128_amber" x1="0.1" y1="0" x2="0.43" y2="1">
+      <stop offset="0" stop-color="#fff7bb" />
+      <stop offset="0.33" stop-color="#ffd05f" />
+      <stop offset="0.67" stop-color="#f79817" />
+      <stop offset="1" stop-color="#e66812" />
+    </linearGradient>
+    <linearGradient id="h1128_ochre" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#ffc860" />
+      <stop offset="0.5" stop-color="#e57b1a" />
+      <stop offset="1" stop-color="#a33d15" />
+    </linearGradient>
+    <linearGradient id="h1128_red" x1="0.1" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0" stop-color="#ffb096" />
+      <stop offset="0.33" stop-color="#fb4c42" />
+      <stop offset="0.67" stop-color="#c61a2b" />
+      <stop offset="1" stop-color="#881428" />
+    </linearGradient>
+    <linearGradient id="h1128_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="148" cy="181" rx="157" ry="25.12" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="148" cy="181" rx="150.72" ry="24.12" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="148" cy="181" rx="144.44" ry="23.11" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="148" cy="181" rx="138.16" ry="22.11" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="148" cy="181" rx="131.88" ry="21.1" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="148" cy="181" rx="125.6" ry="20.1" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="148" cy="181" rx="119.32" ry="19.09" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="148" cy="181" rx="113.04" ry="18.09" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="148" cy="181" rx="106.76" ry="17.08" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="148" cy="181" rx="100.48" ry="16.08" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="148" cy="181" rx="94.2" ry="15.07" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="148" cy="181" rx="87.92" ry="14.07" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="148" cy="181" rx="81.64" ry="13.06" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(24 120) rotate(-19) scale(1)">
+    <rect x="1" y="4" width="251" height="88" rx="32" fill="url(#h1128_ochre)" stroke="#203858" stroke-width="1.35" />
+    <rect x="4" y="-7" width="248" height="89" rx="33" fill="url(#h1128_orange)" stroke="#203858" stroke-width="1.35" />
+    <rect x="18" y="2" width="219" height="68" rx="28" fill="url(#h1128_navyFace)" stroke="#203858" stroke-width="1.35" />
+    <rect x="34" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="53" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="72" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="91" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="110" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="129" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="148" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="167" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="186" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="205" y="11" width="12" height="50" rx="2" fill="url(#h1128_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="61" y="-6" width="12" height="90" rx="1" fill="url(#h1128_black)" stroke="#203858" stroke-width="1.35" />
+    <rect x="58" y="26" width="19" height="18" rx="3" fill="url(#h1128_chrome)" stroke="#203858" stroke-width="1.35" />
+    <rect x="129" y="-6" width="12" height="90" rx="1" fill="url(#h1128_black)" stroke="#203858" stroke-width="1.35" />
+    <rect x="126" y="26" width="19" height="18" rx="3" fill="url(#h1128_chrome)" stroke="#203858" stroke-width="1.35" />
+    <rect x="184" y="-6" width="12" height="90" rx="1" fill="url(#h1128_black)" stroke="#203858" stroke-width="1.35" />
+    <rect x="181" y="26" width="19" height="18" rx="3" fill="url(#h1128_chrome)" stroke="#203858" stroke-width="1.35" />
+    <rect x="12" y="8" width="42" height="51" rx="12" fill="url(#h1128_red)" stroke="#203858" stroke-width="1.35" />
+  </g>
+</svg>

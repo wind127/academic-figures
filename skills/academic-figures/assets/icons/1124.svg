@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="314" height="252" viewBox="-21 -61 314 252" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1124 | 消防水枪 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1124_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1124_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1124_red" x1="0.1" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0" stop-color="#ffb096" />
+      <stop offset="0.33" stop-color="#fb4c42" />
+      <stop offset="0.67" stop-color="#c61a2b" />
+      <stop offset="1" stop-color="#881428" />
+    </linearGradient>
+    <linearGradient id="h1124_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h1124_round" x1="0.2" y1="0.04" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#fffefc" />
+      <stop offset="0.33" stop-color="#a8cced" />
+      <stop offset="0.67" stop-color="#5f80a8" />
+      <stop offset="1" stop-color="#1c3251" />
+    </linearGradient>
+    <linearGradient id="h1124_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+    <linearGradient id="h1124_rim" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#2e3c57" />
+      <stop offset="0.33" stop-color="#51627d" />
+      <stop offset="0.67" stop-color="#182941" />
+      <stop offset="1" stop-color="#090f1a" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="132" cy="157" rx="143" ry="22.88" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="157" rx="137.28" ry="21.96" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="157" rx="131.56" ry="21.05" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="157" rx="125.84" ry="20.13" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="157" rx="120.12" ry="19.22" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="157" rx="114.4" ry="18.3" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="157" rx="108.68" ry="17.39" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="157" rx="102.96" ry="16.47" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="157" rx="97.24" ry="15.56" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="157" rx="91.52" ry="14.64" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="157" rx="85.8" ry="13.73" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="157" rx="80.08" ry="12.81" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="157" rx="74.36" ry="11.9" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(13 67) rotate(-9) scale(1)">
+    <g transform="translate(8 0) rotate(0) scale(1)">
+      <path d="M0 -27H230V27H0Q-13.985999999999999 0 0 -27Z" fill="url(#h1124_lead)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="230" cy="0" rx="9.99" ry="27" fill="url(#h1124_chrome)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(3 0) rotate(0) scale(1)">
+      <path d="M0 -37H48V37H0Q-19.165999999999997 0 0 -37Z" fill="url(#h1124_black)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="48" cy="0" rx="13.69" ry="37" fill="url(#h1124_chrome)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(135 0) rotate(0) scale(1)">
+      <path d="M0 -32H56V32H0Q-16.576 0 0 -32Z" fill="url(#h1124_red)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="56" cy="0" rx="11.84" ry="32" fill="url(#h1124_chrome)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <g transform="translate(190 0) rotate(0) scale(1)">
+      <path d="M0 -47H48V47H0Q-24.346 0 0 -47Z" fill="url(#h1124_rim)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="48" cy="0" rx="17.39" ry="47" fill="url(#h1124_chrome)" stroke="#203858" stroke-width="1.25" />
+      <ellipse cx="49" cy="0" rx="10.61" ry="34.78" fill="url(#h1124_well)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <path d="M65 17L104 18L78 102L40 99Z" fill="url(#h1124_black)" stroke="#203858" stroke-width="1.4" />
+    <g transform="translate(79 -13) rotate(189.27) scale(1)">
+      <rect x="-6" y="-6" width="12" height="61.65" rx="6" fill="url(#h1124_red)" stroke="#203858" stroke-width="1.35" />
+    </g>
+    <g transform="translate(87 -62) rotate(260.22) scale(1)">
+      <rect x="-6" y="-6" width="12" height="70.86" rx="6" fill="url(#h1124_black)" stroke="#203858" stroke-width="1.35" />
+    </g>
+    <circle cx="79" cy="0" r="13" fill="url(#h1124_chrome)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="79" cy="0" r="8.06" fill="url(#h1124_well)" stroke="#203858" stroke-width="0.9" />
+    <path d="M71.94 0a7.0600000000000005 7.0600000000000005 0 0 0 14.120000000000001 0" fill="none" stroke="#94aac4" stroke-width="1.3" />
+    <circle cx="79" cy="0" r="4.16" fill="url(#h1124_round)" />
+    <path d="M200 -39L200 39" fill="none" stroke="#6589af" stroke-width="2" />
+    <path d="M207 -39L207 39" fill="none" stroke="#6589af" stroke-width="2" />
+    <path d="M214 -39L214 39" fill="none" stroke="#6589af" stroke-width="2" />
+    <path d="M221 -39L221 39" fill="none" stroke="#6589af" stroke-width="2" />
+    <path d="M228 -39L228 39" fill="none" stroke="#6589af" stroke-width="2" />
+  </g>
+</svg>

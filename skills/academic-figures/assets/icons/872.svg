@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="165" viewBox="0 0 165 165">
+  <!-- 872 | 月球与撞击坑 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="82" cy="82" rx="77" ry="77" fill="url(#satin)" stroke="#476480" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M13 51Q34 9 79 7Q152 7 157 85Q142 24 83 26Q33 27 13 51Z" fill="#FFFFFF" opacity="0.39" />
+  <path d="M132 26Q177 85 119 126Q82 156 26 133Q73 177 127 142Q185 99 132 26Z" fill="#476480" opacity="0.18" />
+  <ellipse cx="45" cy="47" rx="16.8" ry="12.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="45" cy="45" rx="16" ry="12" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M29 45q5.28 -16.32 26.4 -8.76q-16.64 0 -26.4 14.52Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="32" cy="69" rx="6.8" ry="5.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="32" cy="67" rx="6" ry="5" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M26 67q1.98 -6.800000000000001 9.899999999999999 -3.65q-6.24 0 -9.899999999999999 6.05Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="66" cy="62" rx="7.8" ry="6.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="66" cy="60" rx="7" ry="6" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M59 60q2.31 -8.16 11.549999999999999 -4.38q-7.28 0 -11.549999999999999 7.26Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="95" cy="33" rx="11.8" ry="7.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="95" cy="31" rx="11" ry="7" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 31q3.6300000000000003 -9.520000000000001 18.15 -5.109999999999999q-11.440000000000001 0 -18.15 8.469999999999999Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="118" cy="58" rx="8.8" ry="9.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="118" cy="56" rx="8" ry="9" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M110 56q2.64 -12.24 13.2 -6.57q-8.32 0 -13.2 10.89Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="104" cy="104" rx="23.8" ry="21.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="104" cy="102" rx="23" ry="21" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M81 102q7.590000000000001 -28.560000000000002 37.949999999999996 -15.33q-23.92 0 -37.949999999999996 25.41Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="62" cy="119" rx="13.8" ry="10.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="62" cy="117" rx="13" ry="10" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M49 117q4.29 -13.600000000000001 21.45 -7.3q-13.52 0 -21.45 12.1Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="65" cy="140" rx="5.8" ry="5.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="65" cy="138" rx="5" ry="5" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M60 138q1.6500000000000001 -6.800000000000001 8.25 -3.65q-5.2 0 -8.25 6.05Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="48" cy="92" rx="6.8" ry="8.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="48" cy="90" rx="6" ry="8" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M42 90q1.98 -10.88 9.899999999999999 -5.84q-6.24 0 -9.899999999999999 9.68Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="131" cy="80" rx="5.8" ry="5.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="131" cy="78" rx="5" ry="5" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 78q1.6500000000000001 -6.800000000000001 8.25 -3.65q-5.2 0 -8.25 6.05Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="88" cy="73" rx="4.8" ry="5.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="88" cy="71" rx="4" ry="5" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M84 71q1.32 -6.800000000000001 6.6 -3.65q-4.16 0 -6.6 6.05Z" fill="#476480" opacity="0.48" />
+  <ellipse cx="130" cy="115" rx="4.8" ry="4.8" fill="#FFFFFF" opacity="0.75" />
+  <ellipse cx="130" cy="113" rx="4" ry="4" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 113q1.32 -5.44 6.6 -2.92q-4.16 0 -6.6 4.84Z" fill="#476480" opacity="0.48" />
+</svg>

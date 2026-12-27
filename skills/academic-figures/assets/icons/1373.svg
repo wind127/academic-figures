@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="116" viewBox="0 0 140 116">
+  <!-- 1373 | 极光 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#4d7598" />
+      <stop offset="50.0%" stop-color="#244670" />
+      <stop offset="100.0%" stop-color="#102744" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+    <linearGradient id="tank" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#117c80" />
+      <stop offset="25.0%" stop-color="#49e0c3" />
+      <stop offset="50.0%" stop-color="#24b8ae" />
+      <stop offset="75.0%" stop-color="#0a95a4" />
+      <stop offset="100.0%" stop-color="#026184" />
+    </linearGradient>
+  </defs>
+  <rect x="7" y="7" width="126" height="101" rx="22" fill="url(#navy)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="18" cy="31" r="1.8" fill="#ffffff" />
+  <circle cx="72" cy="22" r="1.8" fill="#ffffff" />
+  <circle cx="109" cy="73" r="1.8" fill="#ffffff" />
+  <circle cx="114" cy="16" r="1.8" fill="#ffffff" />
+  <circle cx="54" cy="59" r="1.8" fill="#ffffff" />
+  <circle cx="92" cy="15" r="1.8" fill="#ffffff" />
+  <circle cx="36" cy="17" r="1.8" fill="#ffffff" />
+  <path d="M11 47 q12 -6 25 0 t29 -7 l-8 35 q-12 4 -23 0 t-27 2Z" fill="url(#tank)" />
+  <path d="M11 47 q12 -6 25 0 t29 -7" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M15 51 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M21 51 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M27 51 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M33 51 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M39 51 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M45 51 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M51 51 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M38 34 q12 -6 25 0 t29 -7 l-8 35 q-12 4 -23 0 t-27 2Z" fill="url(#tank)" />
+  <path d="M38 34 q12 -6 25 0 t29 -7" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M42 38 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M48 38 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M54 38 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M60 38 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M66 38 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M72 38 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M78 38 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M72 38 q12 -6 25 0 t29 -7 l-8 35 q-12 4 -23 0 t-27 2Z" fill="url(#tank)" />
+  <path d="M72 38 q12 -6 25 0 t29 -7" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M76 42 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M82 42 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M88 42 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M94 42 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M100 42 l-4 18" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M106 42 l-4 22" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M112 42 l-4 14" fill="none" stroke="#aaf6df" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.66" />
+  <path d="M11 93 L42 62 L64 88 L85 71 L126 98 Q121 108 108 108 H26Z" fill="url(#mist)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

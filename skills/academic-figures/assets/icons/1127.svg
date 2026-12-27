@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="267" height="199" viewBox="-6 20 267 199" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1127 | 救援绳与安全钩 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1127_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1127_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="127" cy="188" rx="123" ry="19.68" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="127" cy="188" rx="118.08" ry="18.89" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="127" cy="188" rx="113.16" ry="18.11" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="127" cy="188" rx="108.24" ry="17.32" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="127" cy="188" rx="103.32" ry="16.53" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="127" cy="188" rx="98.4" ry="15.74" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="127" cy="188" rx="93.48" ry="14.96" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="127" cy="188" rx="88.56" ry="14.17" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="127" cy="188" rx="83.64" ry="13.38" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="127" cy="188" rx="78.72" ry="12.6" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="127" cy="188" rx="73.8" ry="11.81" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="127" cy="188" rx="68.88" ry="11.02" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="127" cy="188" rx="63.96" ry="10.23" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(0 0) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <g transform="translate(4 4) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <g transform="translate(8 8) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <g transform="translate(12 12) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <g transform="translate(16 16) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <g transform="translate(20 20) rotate(0) scale(1)">
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="90" cy="77" rx="85" ry="47" fill="none" stroke="#e57630" stroke-width="9" />
+  </g>
+  <rect x="55" y="115" width="20" height="40" rx="3" fill="url(#h1127_navyFace)" stroke="#203858" stroke-width="1.35" />
+  <rect x="135" y="115" width="20" height="40" rx="3" fill="url(#h1127_navyFace)" stroke="#203858" stroke-width="1.35" />
+  <path d="M174 124Q230 117 235 157T178 178" fill="none" stroke="#203858" stroke-width="11" />
+  <path d="M174 124Q230 117 235 157T178 178" fill="none" stroke="#e57630" stroke-width="7" />
+  <g transform="translate(174 171) rotate(17) scale(1)">
+    <ellipse cx="0" cy="0" rx="41" ry="20" fill="none" stroke="#203858" stroke-width="12" />
+    <ellipse cx="0" cy="0" rx="41" ry="20" fill="none" stroke="#bbd5ee" stroke-width="8" />
+    <rect x="-11" y="-27" width="23" height="14" rx="2" fill="url(#h1127_brass)" stroke="#203858" stroke-width="1.35" />
+  </g>
+</svg>

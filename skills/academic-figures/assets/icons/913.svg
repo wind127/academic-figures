@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="134" viewBox="0 0 113 134">
+  <!-- 913 | 电梯厅门 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f7fdff" />
+      <stop offset="33.33%" stop-color="#c5dced" />
+      <stop offset="66.67%" stop-color="#92b3d2" />
+      <stop offset="100.0%" stop-color="#7396bb" />
+    </linearGradient>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#367cc7" />
+      <stop offset="50.0%" stop-color="#144d99" />
+      <stop offset="100.0%" stop-color="#1d376f" />
+    </linearGradient>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#4d7598" />
+      <stop offset="50.0%" stop-color="#244670" />
+      <stop offset="100.0%" stop-color="#102744" />
+    </linearGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#658ebb" />
+      <stop offset="16%" stop-color="#b0d1ee" />
+      <stop offset="32%" stop-color="#f8ffff" />
+      <stop offset="56%" stop-color="#d0e3f8" />
+      <stop offset="85%" stop-color="#8aaacb" />
+      <stop offset="100%" stop-color="#597c9e" />
+    </linearGradient>
+    <linearGradient id="graph" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#254262" />
+      <stop offset="33.33%" stop-color="#678294" />
+      <stop offset="66.67%" stop-color="#3b567e" />
+      <stop offset="100.0%" stop-color="#122c4b" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="57" cy="124" rx="51" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="57" cy="124" rx="44.9" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="57" cy="124" rx="37.2" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M10 13 L19 6 L106 6 L97 13Z" fill="url(#plate)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M97 13 L106 6 L106 113 L97 120Z" fill="url(#deep)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="10" y="13" width="87" height="107" rx="0.7" fill="url(#steel)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12 14.6 H95" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="18" y="35" width="59" height="85" rx="1" fill="url(#graph)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="22" y="38" width="26" height="81" rx="0.8" fill="url(#chrome)" stroke="#173e67" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 42 h24 v13 l-24 32Z" fill="#ffffff" opacity="0.3" />
+  <rect x="48" y="38" width="26" height="81" rx="0.8" fill="url(#chrome)" stroke="#173e67" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49 42 h24 v13 l-24 32Z" fill="#ffffff" opacity="0.3" />
+  <rect x="28" y="18" width="40" height="13" rx="3" fill="url(#navy)" stroke="#173e67" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33 28 L39 21 L45 28Z" fill="#62f7bd" />
+  <path d="M51 21 L57 28 L63 21Z" fill="#ffb656" />
+  <rect x="81" y="61" width="11" height="24" rx="2" fill="url(#graph)" stroke="#173e67" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="86.5" cy="68" r="3.2" fill="#173e67" />
+  <circle cx="86.5" cy="68" r="2.2" fill="#5ff6c8" />
+  <ellipse cx="85.972" cy="67.23" rx="0.9900000000000001" ry="0.6160000000000001" fill="#ffffff" opacity="0.8" />
+  <circle cx="86.5" cy="78" r="3.2" fill="#173e67" />
+  <circle cx="86.5" cy="78" r="2.2" fill="#5ff6c8" />
+  <ellipse cx="85.972" cy="77.23" rx="0.9900000000000001" ry="0.6160000000000001" fill="#ffffff" opacity="0.8" />
+  <rect x="11" y="119" width="87" height="5" rx="1" fill="url(#plate)" stroke="#173e67" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

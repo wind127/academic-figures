@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1626 | 球形胶束 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M124.00 69.00L112.92 66.70L103.87 71.51L93.98 68.27" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="131.0" cy="69.0" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="128.4" cy="64.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M119.64 88.09L110.66 81.21L100.42 81.62L92.91 74.41" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="125.95" cy="91.13" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="123.4" cy="86.9" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M107.43 103.40L102.32 93.30L92.92 89.23L89.29 79.47" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="111.8" cy="108.87" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="109.2" cy="104.7" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M89.79 111.90L89.57 100.58L82.87 92.83L83.83 82.47" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="91.35" cy="118.72" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="88.8" cy="114.5" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M70.21 111.90L74.92 101.61L72.24 91.71L77.60 82.79" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="68.65" cy="118.72" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="66.1" cy="114.5" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M52.57 103.40L61.27 96.17L63.16 86.10L71.86 80.39" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="48.2" cy="108.87" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="45.6" cy="104.7" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M40.36 88.09L51.34 85.36L57.41 77.10L67.72 75.73" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="34.05" cy="91.13" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="31.4" cy="86.9" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M36.00 69.00L47.08 71.30L56.13 66.49L66.02 69.73" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="29.0" cy="69.0" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="26.4" cy="64.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M40.36 49.91L49.34 56.79L59.58 56.38L67.09 63.59" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="34.05" cy="46.87" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="31.4" cy="42.7" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M52.57 34.60L57.68 44.70L67.08 48.77L70.71 58.53" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="48.2" cy="29.13" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="45.6" cy="24.9" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M70.21 26.10L70.43 37.42L77.13 45.17L76.17 55.53" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="68.65" cy="19.28" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="66.1" cy="15.1" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M89.79 26.10L85.08 36.39L87.76 46.29L82.40 55.21" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="91.35" cy="19.28" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="88.8" cy="15.1" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M107.43 34.60L98.73 41.83L96.84 51.90L88.14 57.61" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="111.8" cy="29.13" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="109.2" cy="24.9" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <path d="M119.64 49.91L108.66 52.64L102.59 60.90L92.28 62.27" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="125.95" cy="46.87" rx="10" ry="10" fill="url(#teal)" stroke="#11697B" stroke-width="1.3" />
+  <ellipse cx="123.4" cy="42.7" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+</svg>

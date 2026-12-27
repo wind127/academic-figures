@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220.7" height="110.8" viewBox="-1.6 -0.6 220.7 110.8">
+  <!-- 1221 | 涡轮牙科手机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506D88" />
+      <stop offset="25%" stop-color="#B3CCDC" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#8195AA" />
+      <stop offset="100%" stop-color="#304F70" />
+    </linearGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="109" cy="101" rx="105" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="109" cy="101" rx="82.95" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M11 42H122L168 16L196 21V39L171 41L124 73H11Z" fill="url(#rim)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="18" y="41" width="101" height="33" rx="3" fill="url(#rim)" stroke="#476480" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="32" y="42" width="2" height="31" fill="#476480" />
+  <rect x="38" y="42" width="2" height="31" fill="#476480" />
+  <rect x="44" y="42" width="2" height="31" fill="#476480" />
+  <rect x="90" y="42" width="2" height="31" fill="#476480" />
+  <rect x="96" y="42" width="2" height="31" fill="#476480" />
+  <rect x="102" y="42" width="2" height="31" fill="#476480" />
+  <rect x="6" y="39" width="17" height="37" rx="4" fill="url(#azure)" stroke="#16477A" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="173" y="7" width="37" height="47" rx="9" fill="url(#metal)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="191" cy="12" rx="18" ry="6" fill="url(#shell)" stroke="#476480" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="181" y="52" width="19" height="14" rx="2" fill="url(#bar)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="188" y="63" width="7" height="26" rx="2" fill="url(#rim)" stroke="#476480" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="191" cy="89" rx="6" ry="6" fill="url(#satin)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

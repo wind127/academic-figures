@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220.7" height="130.3" viewBox="-1.6 -1.1 220.7 130.3">
+  <!-- 1173 | 四口 USB 集线器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="109" cy="120" rx="105" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="109" cy="120" rx="82.95" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M157 62Q165 24 128 24H74" fill="none" stroke="#0E1D31" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 62Q165 24 128 24H74" fill="none" stroke="#476480" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 62Q165 24 128 24H74" fill="none" stroke="#AAC1D7" stroke-width="2.03" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <rect x="11" y="11" width="39" height="26" rx="3" fill="url(#metal)" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="38" y="5" width="53" height="38" rx="6" fill="url(#casing)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="19" width="6" height="8" rx="1" fill="url(#bar)" />
+  <rect x="27" y="19" width="6" height="8" rx="1" fill="url(#bar)" />
+  <path d="M6 75l15 -19h191l-15 19Z" fill="url(#satin)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M197 75l15 -19v37l-15 19Z" fill="url(#bar)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="6" y="75" width="191" height="37" rx="2" fill="url(#azure)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 94.61V78.56q0 -1.56 1.56 -1.56h182.88" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="16" y="82" width="32" height="21" rx="2" fill="url(#metal)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="19" y="85" width="26" height="15" fill="#0E1D31" />
+  <rect x="20" y="87" width="24" height="5" fill="url(#azure)" />
+  <rect x="62" y="82" width="32" height="21" rx="2" fill="url(#metal)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="65" y="85" width="26" height="15" fill="#0E1D31" />
+  <rect x="66" y="87" width="24" height="5" fill="url(#azure)" />
+  <rect x="108" y="82" width="32" height="21" rx="2" fill="url(#metal)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="111" y="85" width="26" height="15" fill="#0E1D31" />
+  <rect x="112" y="87" width="24" height="5" fill="url(#azure)" />
+  <rect x="154" y="82" width="32" height="21" rx="2" fill="url(#metal)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="157" y="85" width="26" height="15" fill="#0E1D31" />
+  <rect x="158" y="87" width="24" height="5" fill="url(#azure)" />
+</svg>

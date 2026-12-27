@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1607 | 软件包 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#DB751A" />
+      <stop offset="0.25" stop-color="#FFF0AB" />
+      <stop offset="0.5" stop-color="#FFB637" />
+      <stop offset="0.75" stop-color="#C96713" />
+      <stop offset="1.0" stop-color="#FFC65A" />
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCE97" />
+      <stop offset="0.3333" stop-color="#EF8545" />
+      <stop offset="0.6667" stop-color="#A64132" />
+      <stop offset="1.0" stop-color="#62254E" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFDB99" />
+      <stop offset="0.5" stop-color="#C97D3B" />
+      <stop offset="1.0" stop-color="#83431F" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M38 49L51 38L132 38L119 49Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M119 49L132 38L132 110L119 121Z" fill="url(#bronze)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="38" y="49" width="81" height="72" rx="1.6" fill="url(#wood)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M40.6 53.6V50.6Q40.6 51.4 39.6 51.4H116.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M38 49L18 24L101 24L119 49Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M119 49L142 65L154 51L132 38Z" fill="url(#gold)" stroke="#243E5D" stroke-width="1.5" />
+  <g transform="translate(79 85) scale(1)">
+    <path d="M-16 -13L-31 0L-16 13M16 -13L31 0L16 13" fill="none" stroke="url(#blue)" stroke-width="6" />
+    <path d="M7 -21L-6 21" fill="none" stroke="url(#orange)" stroke-width="5" />
+  </g>
+</svg>

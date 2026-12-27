@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225.4" height="115.4" viewBox="-1.7 -0.6 225.4 115.4">
+  <!-- 1163 | 壁挂空调 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="111" cy="105" rx="107" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="111" cy="105" rx="84.53" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="5" y="6" width="212" height="70" rx="14" fill="url(#satin)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M7 43.1V18.92q0 -10.92 10.92 -10.92h185.16" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="17" y="49" width="188" height="22" rx="5" fill="url(#bar)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="22" y="53" width="178" height="3" rx="1.17" fill="#AAC1D7" />
+  <rect x="22" y="59" width="178" height="3" rx="1.17" fill="#AAC1D7" />
+  <rect x="22" y="65" width="178" height="3" rx="1.17" fill="#AAC1D7" />
+  <rect x="14" y="14" width="195" height="24" rx="5" fill="url(#shell)" />
+  <ellipse cx="187" cy="28" rx="3" ry="3" fill="#57F1DA" stroke="#0E1D31" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186.34" cy="27.04" rx="1.05" ry="1.05" fill="#FFFFFF" opacity="0.9" />
+  <path d="M48 79q3 9 13 13t22 2" fill="none" stroke="#037A89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M93 79q3 9 13 13t22 2" fill="none" stroke="#037A89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M138 79q3 9 13 13t22 2" fill="none" stroke="#037A89" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

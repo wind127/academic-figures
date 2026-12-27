@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192.5" height="150.2" viewBox="-0.5 -0.1 192.5 150.2">
+  <!-- 1271 | 成摞硬币 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="95.5" cy="141" rx="91.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="95.5" cy="141" rx="72.28" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M51 97h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="97" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="107.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="108.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="109.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="110" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="109.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="108.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="107.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 87h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="87" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="97.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="98.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="99.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="100" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="99.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="98.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="97.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 77h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="77" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="87.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="88.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="89.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="90" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="89.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="88.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="87.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 67h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="67" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="77.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="78.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="79.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="80" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="79.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="78.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="77.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 57h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="57" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="67.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="68.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="69.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="70" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="69.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="68.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="67.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 47h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="47" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="57.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="58.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="59.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="60" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="59.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="58.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="57.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 37h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="37" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="47.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="48.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="49.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="50" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="49.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="48.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="47.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 27h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="27" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="37.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="38.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="39.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="40" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="39.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="38.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="37.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M51 17h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="85" cy="17" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="61" y="27.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="69" y="28.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="77" y="29.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="85" y="30" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="93" y="29.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="101" y="28.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="109" y="27.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <ellipse cx="85" cy="17" rx="25" ry="7" fill="url(#gold)" stroke="#B77215" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="81" cy="15" rx="14" ry="2" fill="#FFF2C0" />
+  <path d="M7 117h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="117" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="127.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="25" y="128.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="33" y="129.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="41" y="130" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="49" y="129.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="57" y="128.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="65" y="127.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M7 107h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="107" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="117.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="25" y="118.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="33" y="119.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="41" y="120" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="49" y="119.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="57" y="118.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="65" y="117.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M7 97h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="97" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="107.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="25" y="108.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="33" y="109.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="41" y="110" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="49" y="109.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="57" y="108.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="65" y="107.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M7 87h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="87" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="97.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="25" y="98.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="33" y="99.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="41" y="100" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="49" y="99.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="57" y="98.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="65" y="97.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M7 77h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="77" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="87.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="25" y="88.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="33" y="89.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="41" y="90" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="49" y="89.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="57" y="88.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="65" y="87.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <ellipse cx="41" cy="77" rx="25" ry="7" fill="url(#gold)" stroke="#B77215" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="37" cy="75" rx="14" ry="2" fill="#FFF2C0" />
+  <path d="M107 123h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="141" cy="123" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="117" y="133.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="125" y="134.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="133" y="135.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="141" y="136" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="149" y="135.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="157" y="134.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="165" y="133.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M107 113h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="141" cy="113" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="117" y="123.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="125" y="124.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="133" y="125.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="141" y="126" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="149" y="125.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="157" y="124.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="165" y="123.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M107 103h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="141" cy="103" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="117" y="113.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="125" y="114.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="133" y="115.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="141" y="116" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="149" y="115.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="157" y="114.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="165" y="113.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <path d="M107 93h68v10c0 14.520000000000001 -68 14.520000000000001 -68 0Z" fill="url(#gold)" stroke="#476480" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="141" cy="93" rx="34" ry="11" fill="#FFDE75" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="117" y="103.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="125" y="104.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="133" y="105.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="141" y="106" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="149" y="105.71" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="157" y="104.86" width="2" height="5" rx="1" fill="#BB7221" />
+  <rect x="165" y="103.43" width="2" height="5" rx="1" fill="#BB7221" />
+  <ellipse cx="141" cy="93" rx="25" ry="7" fill="url(#gold)" stroke="#B77215" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="137" cy="91" rx="14" ry="2" fill="#FFF2C0" />
+</svg>

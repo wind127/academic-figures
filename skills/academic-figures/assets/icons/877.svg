@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="221" height="190" viewBox="0 0 221 190">
+  <!-- 877 | 导航卫星星座 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506D88" />
+      <stop offset="25%" stop-color="#B3CCDC" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#8195AA" />
+      <stop offset="100%" stop-color="#304F70" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="land877" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CAEA8B" />
+      <stop offset="45%" stop-color="#5FCB9B" />
+      <stop offset="100%" stop-color="#1B966F" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(0 110 95)">
+    <ellipse cx="110" cy="95" rx="96" ry="41" fill="none" stroke="#6393B9" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(57 110 95)">
+    <ellipse cx="110" cy="95" rx="96" ry="41" fill="none" stroke="#6393B9" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(-57 110 95)">
+    <ellipse cx="110" cy="95" rx="96" ry="41" fill="none" stroke="#6393B9" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="translate(67 51) scale(0.54)">
+    <ellipse cx="80" cy="80" rx="77" ry="77" fill="url(#azure)" stroke="#16477A" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M11 56Q20 27 49 15L63 22L51 31L59 39L43 48L33 63L43 71L29 68L21 58Z" fill="url(#land877)" stroke="#207F80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M40 74L58 75L76 88L66 101L60 117L49 132L46 116L49 100L37 88Z" fill="url(#land877)" stroke="#207F80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M99 24L118 15Q137 25 149 52L147 71L132 66L128 78L119 72L116 58L105 51L103 42L94 43L88 34Z" fill="url(#land877)" stroke="#207F80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M101 51L118 58L129 78L140 78L131 90L125 109L115 121L109 112L106 88L90 83L84 71L91 57Z" fill="url(#land877)" stroke="#207F80" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M65 11L82 7L91 13L77 31L70 26Z" fill="url(#shell)" />
+    <path d="M14 42Q48 -12 115 13Q67 9 46 32Q22 55 14 100Q4 72 14 42Z" fill="#FFFFFF" opacity="0.2" />
+    <path d="M24 133Q130 179 151 51Q166 99 132 136Q80 179 24 133Z" fill="#1A4071" opacity="0.26" />
+    <path d="M24 39Q46 7 86 8" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" opacity="0.76" />
+    <path d="M22 52Q41 41 54 54M104 92Q119 99 130 90M53 120Q72 110 81 119" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.72" />
+  </g>
+  <g transform="rotate(0 110 95)">
+    <path d="M14 95C14 150 206 150 206 95" fill="none" stroke="#5286B9" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(57 110 95)">
+    <path d="M14 95C14 150 206 150 206 95" fill="none" stroke="#5286B9" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(-57 110 95)">
+    <path d="M14 95C14 150 206 150 206 95" fill="none" stroke="#5286B9" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="translate(15 95) rotate(84)">
+    <rect x="-22" y="-1.9" width="44" height="3.8" fill="url(#rim)" />
+    <rect x="-25" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-17.5 -7V7M-25 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="10" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M17.5 -7V7M10 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="url(#gold)" stroke="#AA541A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="translate(206 95) rotate(90)">
+    <rect x="-22" y="-1.9" width="44" height="3.8" fill="url(#rim)" />
+    <rect x="-25" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-17.5 -7V7M-25 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="10" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M17.5 -7V7M10 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="url(#gold)" stroke="#AA541A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="translate(125 24) rotate(-24)">
+    <rect x="-22" y="-1.9" width="44" height="3.8" fill="url(#rim)" />
+    <rect x="-25" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-17.5 -7V7M-25 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="10" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M17.5 -7V7M10 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="url(#gold)" stroke="#AA541A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="translate(102 166) rotate(-22)">
+    <rect x="-22" y="-1.9" width="44" height="3.8" fill="url(#rim)" />
+    <rect x="-25" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-17.5 -7V7M-25 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="10" y="-7" width="15" height="14" rx="1" fill="url(#azure)" stroke="#16477A" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M17.5 -7V7M10 0h15" fill="none" stroke="#D5E4F2" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="-7" y="-9" width="14" height="18" rx="2" fill="url(#gold)" stroke="#AA541A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

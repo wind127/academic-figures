@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="141" viewBox="0 0 145 141" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 820 | 体心立方晶胞 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+  </defs>
+  <path d="M16 51L92 51" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M53 15L129 15" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M16 51L53 15" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M92 51L92 124" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M129 15L129 88" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M92 51L129 15" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M92 124L16 124" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M129 88L53 88" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M92 124L129 88" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M16 124L16 51" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M53 88L53 15" fill="none" stroke="#537599" stroke-width="3" />
+  <path d="M16 124L53 88" fill="none" stroke="#537599" stroke-width="3" />
+  <ellipse cx="53" cy="15" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="50.4" cy="10.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="129" cy="15" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="126.4" cy="10.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="129" cy="88" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="126.4" cy="83.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="53" cy="88" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="50.4" cy="83.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="16" cy="51" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="13.4" cy="46.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="92" cy="51" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="89.4" cy="46.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="92" cy="124" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="89.4" cy="119.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="16" cy="124" rx="10" ry="10" fill="url(#blue)" stroke="#1D5A9D" stroke-width="1.3" />
+  <ellipse cx="13.4" cy="119.8" rx="4.0" ry="2.2" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="72" cy="70" rx="17" ry="17" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="67.6" cy="62.9" rx="6.8" ry="3.7" fill="#FFFFFF" opacity="0.74" />
+</svg>

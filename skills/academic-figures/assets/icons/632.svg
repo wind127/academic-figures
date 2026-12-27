@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="232" viewBox="0 0 360 232">
+  <!-- 632 | 台式分析工作站 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506579" />
+      <stop offset="20%" stop-color="#34475C" />
+      <stop offset="61%" stop-color="#17283B" />
+      <stop offset="100%" stop-color="#0A1422" />
+    </linearGradient>
+    <linearGradient id="blade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#748799" />
+      <stop offset="9%" stop-color="#475D73" />
+      <stop offset="35%" stop-color="#34495C" />
+      <stop offset="86%" stop-color="#142437" />
+      <stop offset="100%" stop-color="#0A192A" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#415368" />
+      <stop offset="25%" stop-color="#304257" />
+      <stop offset="100%" stop-color="#0D1D30" />
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#53677D" />
+      <stop offset="37%" stop-color="#34495E" />
+      <stop offset="100%" stop-color="#16283B" />
+    </linearGradient>
+    <linearGradient id="chin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#586E83" />
+      <stop offset="52%" stop-color="#354B62" />
+      <stop offset="100%" stop-color="#152538" />
+    </linearGradient>
+    <linearGradient id="keyboard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#93A3B4" />
+      <stop offset="84%" stop-color="#C0D1E2" />
+      <stop offset="100%" stop-color="#778A9B" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="142" cy="225" rx="138" ry="5.5" fill="#153C62" opacity="0.09" />
+  <ellipse cx="142" cy="225" rx="109.02" ry="3.74" fill="#183654" opacity="0.12" />
+  <ellipse cx="304" cy="201" rx="53" ry="5" fill="#153C62" opacity="0.09" />
+  <ellipse cx="304" cy="201" rx="41.87" ry="3.4" fill="#183654" opacity="0.12" />
+  <rect x="283" y="193" width="14" height="8" rx="1.8" fill="#0E1D31" />
+  <rect x="335" y="193" width="14" height="8" rx="1.8" fill="#0E1D31" />
+  <path d="M246 18L279 3H353L321 18Z" fill="#788B9B" stroke="#15273B" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M246 18L279 3V197L246 181Z" fill="url(#panel)" stroke="#15273B" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M248 19L277 6" fill="none" stroke="#8899AA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="279" y="3" width="76" height="194" rx="3" fill="url(#front)" stroke="#15273B" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="279.8" y="3.7" width="74.4" height="102.3" rx="2.4" fill="url(#blade)" />
+  <path d="M281 103V8Q281 5 284 5H351" fill="none" stroke="#8196AC" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M280 106H354" fill="none" stroke="#0E1D31" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M281 108H353" fill="none" stroke="#61778B" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="288" y="21" width="58" height="3.5" rx="1.6" fill="#0E1D31" />
+  <path d="M290 25H344" fill="none" stroke="#697F95" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="343" cy="31" rx="1.65" ry="1.65" fill="#93CBF7" />
+  <rect x="290" y="85" width="14" height="6" rx="1.2" fill="#0E1D31" stroke="#667E96" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="309" y="85" width="14" height="6" rx="1.2" fill="#0E1D31" stroke="#667E96" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="339" cy="88" rx="3" ry="3" fill="#0E1D31" stroke="#73889D" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="317" cy="130" rx="10.1" ry="10.1" fill="#0E1D31" stroke="#5B748C" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="317" cy="130" rx="7.6" ry="7.6" fill="#42C8FF" />
+  <ellipse cx="317" cy="130" rx="5.5" ry="5.5" fill="url(#front)" />
+  <path d="M317 122V128" fill="none" stroke="#D9FBFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="292" y="161" width="50" height="3" rx="1.5" fill="#0E1D31" />
+  <rect x="292" y="167" width="50" height="3" rx="1.5" fill="#0E1D31" />
+  <rect x="292" y="173" width="50" height="3" rx="1.5" fill="#0E1D31" />
+  <rect x="292" y="179" width="50" height="3" rx="1.5" fill="#0E1D31" />
+  <path d="M280 113V192Q280 196 284 196H348" fill="none" stroke="#617990" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M104 129H160L168 170H96Z" fill="url(#blade)" stroke="#15273B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107 140H120L114 164H101Z" fill="#758AA0" opacity="0.52" />
+  <path d="M94 164H170L208 172Q211 173 209 178H55Q53 173 56 172Z" fill="url(#chin)" stroke="#15273B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M58 176H206" fill="none" stroke="#0E1D31" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M64 172L95 165H170L200 172" fill="none" stroke="#8292A2" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="8" y="6" width="248" height="142" rx="7.5" fill="url(#frame)" stroke="#0E1D31" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M10 122V14Q10 8 16 8H244" fill="none" stroke="#7C8FA2" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="15" y="13" width="234" height="121" fill="#0E1D31" />
+  <rect x="16.5" y="14.5" width="231" height="118" id="screen" fill="#E5F3FF" />
+  <path d="M9.3 136H254.7V140Q254.7 146.7 248 146.7H16Q9.3 146.7 9.3 140Z" fill="url(#chin)" />
+  <path d="M10 136H254" fill="none" stroke="#536C82" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="120" y="140" width="24" height="2.7" rx="1" fill="#99B3CD" />
+  <ellipse cx="240" cy="141" rx="1.8" ry="1.8" fill="#62E7FF" />
+  <path d="M3 217H272Q273 225 264 225H11Q3 225 3 217Z" fill="url(#blade)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M32 185H242L271 215Q274 219 269 219H6Q1 219 4 215Z" fill="url(#keyboard)" stroke="#15273B" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 217H266" fill="none" stroke="#E2EEF8" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M36.05 188.62 L48.44 188.62 L45.32 192.75 L32.5 192.75Z" fill="#5C7183" />
+  <path d="M50.63 188.62 L63.02 188.62 L60.41 192.75 L47.59 192.75Z" fill="#5C7183" />
+  <path d="M65.21 188.62 L77.6 188.62 L75.5 192.75 L62.68 192.75Z" fill="#5C7183" />
+  <path d="M79.78 188.62 L92.18 188.62 L90.6 192.75 L77.77 192.75Z" fill="#5C7183" />
+  <path d="M94.36 188.62 L106.75 188.62 L105.69 192.75 L92.86 192.75Z" fill="#5C7183" />
+  <path d="M108.94 188.62 L121.33 188.62 L120.78 192.75 L107.95 192.75Z" fill="#5C7183" />
+  <path d="M123.52 188.62 L135.91 188.62 L135.87 192.75 L123.04 192.75Z" fill="#5C7183" />
+  <path d="M138.09 188.62 L150.48 188.62 L150.96 192.75 L138.13 192.75Z" fill="#5C7183" />
+  <path d="M152.67 188.62 L165.06 188.62 L166.05 192.75 L153.22 192.75Z" fill="#5C7183" />
+  <path d="M167.25 188.62 L179.64 188.62 L181.14 192.75 L168.31 192.75Z" fill="#5C7183" />
+  <path d="M181.82 188.62 L194.22 188.62 L196.23 192.75 L183.4 192.75Z" fill="#5C7183" />
+  <path d="M196.4 188.62 L208.79 188.62 L211.32 192.75 L198.5 192.75Z" fill="#5C7183" />
+  <path d="M210.98 188.62 L223.37 188.62 L226.41 192.75 L213.59 192.75Z" fill="#5C7183" />
+  <path d="M225.56 188.62 L237.95 188.62 L241.5 192.75 L228.68 192.75Z" fill="#5C7183" />
+  <path d="M31.4 194.02 L50.16 194.02 L47.23 198.15 L27.85 198.15Z" fill="#3A4E61" />
+  <path d="M52.45 194.02 L65.41 194.02 L63 198.15 L49.6 198.15Z" fill="#3A4E61" />
+  <path d="M67.69 194.02 L80.66 194.02 L78.76 198.15 L65.36 198.15Z" fill="#3A4E61" />
+  <path d="M82.94 194.02 L95.9 194.02 L94.52 198.15 L81.12 198.15Z" fill="#3A4E61" />
+  <path d="M98.19 194.02 L111.15 194.02 L110.28 198.15 L96.88 198.15Z" fill="#3A4E61" />
+  <path d="M113.44 194.02 L126.4 194.02 L126.05 198.15 L112.65 198.15Z" fill="#3A4E61" />
+  <path d="M128.69 194.02 L141.65 194.02 L141.81 198.15 L128.41 198.15Z" fill="#3A4E61" />
+  <path d="M143.94 194.02 L156.9 194.02 L157.57 198.15 L144.17 198.15Z" fill="#3A4E61" />
+  <path d="M159.19 194.02 L172.15 194.02 L173.33 198.15 L159.93 198.15Z" fill="#3A4E61" />
+  <path d="M174.44 194.02 L187.4 194.02 L189.09 198.15 L175.7 198.15Z" fill="#3A4E61" />
+  <path d="M189.68 194.02 L202.65 194.02 L204.86 198.15 L191.46 198.15Z" fill="#3A4E61" />
+  <path d="M204.93 194.02 L217.89 194.02 L220.62 198.15 L207.22 198.15Z" fill="#3A4E61" />
+  <path d="M220.18 194.02 L242.6 194.02 L246.15 198.15 L222.98 198.15Z" fill="#3A4E61" />
+  <path d="M26.75 199.42 L51.43 199.42 L48.67 203.55 L23.2 203.55Z" fill="#3A4E61" />
+  <path d="M53.82 199.42 L67.35 199.42 L65.1 203.55 L51.13 203.55Z" fill="#3A4E61" />
+  <path d="M69.74 199.42 L83.27 199.42 L81.54 203.55 L67.57 203.55Z" fill="#3A4E61" />
+  <path d="M85.66 199.42 L99.19 199.42 L97.97 203.55 L84 203.55Z" fill="#3A4E61" />
+  <path d="M101.58 199.42 L115.11 199.42 L114.4 203.55 L100.43 203.55Z" fill="#3A4E61" />
+  <path d="M117.5 199.42 L131.03 199.42 L130.84 203.55 L116.87 203.55Z" fill="#3A4E61" />
+  <path d="M133.42 199.42 L146.95 199.42 L147.27 203.55 L133.3 203.55Z" fill="#3A4E61" />
+  <path d="M149.34 199.42 L162.87 199.42 L163.7 203.55 L149.74 203.55Z" fill="#3A4E61" />
+  <path d="M165.26 199.42 L178.79 199.42 L180.14 203.55 L166.17 203.55Z" fill="#3A4E61" />
+  <path d="M181.18 199.42 L194.71 199.42 L196.57 203.55 L182.6 203.55Z" fill="#3A4E61" />
+  <path d="M197.1 199.42 L210.63 199.42 L213.01 203.55 L199.04 203.55Z" fill="#3A4E61" />
+  <path d="M213.02 199.42 L247.25 199.42 L250.8 203.55 L215.47 203.55Z" fill="#3A4E61" />
+  <path d="M22.1 204.82 L56.95 204.82 L54.47 208.95 L18.55 208.95Z" fill="#3A4E61" />
+  <path d="M59.43 204.82 L73.54 204.82 L71.57 208.95 L57.03 208.95Z" fill="#3A4E61" />
+  <path d="M76.03 204.82 L90.13 204.82 L88.68 208.95 L74.14 208.95Z" fill="#3A4E61" />
+  <path d="M92.62 204.82 L106.72 204.82 L105.78 208.95 L91.24 208.95Z" fill="#3A4E61" />
+  <path d="M109.21 204.82 L123.31 204.82 L122.89 208.95 L108.35 208.95Z" fill="#3A4E61" />
+  <path d="M125.8 204.82 L139.9 204.82 L139.99 208.95 L125.45 208.95Z" fill="#3A4E61" />
+  <path d="M142.39 204.82 L156.5 204.82 L157.1 208.95 L142.56 208.95Z" fill="#3A4E61" />
+  <path d="M158.98 204.82 L173.09 204.82 L174.2 208.95 L159.66 208.95Z" fill="#3A4E61" />
+  <path d="M175.58 204.82 L189.68 204.82 L191.31 208.95 L176.77 208.95Z" fill="#3A4E61" />
+  <path d="M192.17 204.82 L206.27 204.82 L208.41 208.95 L193.87 208.95Z" fill="#3A4E61" />
+  <path d="M208.76 204.82 L251.9 204.82 L255.45 208.95 L210.98 208.95Z" fill="#3A4E61" />
+  <path d="M17.45 210.22 L37.31 210.22 L34.34 214.35 L13.9 214.35Z" fill="#3A4E61" />
+  <path d="M39.9 210.22 L54.57 210.22 L52.12 214.35 L37.01 214.35Z" fill="#3A4E61" />
+  <path d="M57.16 210.22 L77.01 210.22 L75.23 214.35 L54.78 214.35Z" fill="#3A4E61" />
+  <path d="M79.6 210.22 L180.59 210.22 L181.89 214.35 L77.89 214.35Z" fill="#3A4E61" />
+  <path d="M183.18 210.22 L204.76 210.22 L206.77 214.35 L184.55 214.35Z" fill="#3A4E61" />
+  <path d="M207.35 210.22 L222.02 210.22 L224.55 214.35 L209.44 214.35Z" fill="#3A4E61" />
+  <path d="M224.61 210.22 L239.28 210.22 L242.33 214.35 L227.22 214.35Z" fill="#3A4E61" />
+  <path d="M241.87 210.22 L256.55 210.22 L260.1 214.35 L244.99 214.35Z" fill="#3A4E61" />
+</svg>

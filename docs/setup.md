@@ -5,14 +5,14 @@
 ## Install with Codex
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures and verify PDF export with python scripts/setup_tools.py in the skill folder.
+Install or update https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures and run python scripts/setup_tools.py and python -X utf8 scripts/library.py validate in the skill folder to verify PDF export and all 1,198 SVGs.
 ```
 
-This pins the skill to v0.7.1. If a previous version is installed, back up any local changes outside the skills directory before updating. Keep one active copy of the skill. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. Codex needs permission to write to the skill and runtime directories and launch a headless browser for the PDF test. Look for `Ready` after the test. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
+This pins the skill to v0.8.0. If a previous version is installed, back up any local changes outside the skills directory before updating. Keep one active copy of the skill. The optional drawing environment uses Python 3.10+ with venv, Node.js 18+ and npm. Use Node.js 22 if you have a choice. The first setup needs an internet connection. Codex needs permission to write to the skill and runtime directories and launch a headless browser for the PDF test. Look for `Ready` after the test. [See the installer](../skills/academic-figures/scripts/setup_tools.py) and [Python dependencies](../skills/academic-figures/scripts/requirements.txt).
 
 ## Manual installation
 
-Download the [standalone skill ZIP](https://github.com/wind127/academic-figures/releases/download/v0.7.1/academic-figures-v0.7.1.zip) and extract its `academic-figures` folder into `~/.agents/skills/`. For the examples shown here, download the [full repository ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip) and keep it separate from the installed skill. On Windows, `~` means your user home. If a copy is already present, compare versions before replacing it. Copy the **folder containing SKILL.md**.
+Download the [standalone skill ZIP](https://github.com/wind127/academic-figures/releases/download/v0.8.0/academic-figures-v0.8.0.zip) and extract its `academic-figures` folder into `~/.agents/skills/`. For the examples shown here, download the [full repository ZIP](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip) and keep it separate from the installed skill. On Windows, `~` means your user home. To upgrade, move your previous skill folder outside the active skills directory, then install the entire **folder containing SKILL.md**. Merging the two folders leaves withdrawn icons on disk. Run `python -X utf8 scripts/library.py validate` inside the new folder and check for `1198` items. Keep the previous folder if you need to reproduce figures that reference withdrawn IDs.
 
 For the full toolchain, open a shell in that installed folder and run the following command. Use `python3` or `py -3` in place of `python` when required.
 
@@ -60,7 +60,7 @@ For new method diagrams, call `AF.paper()` before drawing. Add `--check-style` t
 
 ## Edit in draw.io
 
-Use the scripts in this checkout. With the [drawing tools](#manual-installation) installed, `compose.py`, `framework.py` and `studio.py draw` automatically write `figure.drawio` beside supported SVGs. Export runs locally without the draw.io app. To convert an existing project SVG, run the commands for your platform from the repository root.
+The exporter is included in v0.8.0. With the [drawing tools](#manual-installation) installed, `compose.py`, `framework.py` and `studio.py draw` automatically write `figure.drawio` beside supported SVGs. Export runs locally without the draw.io app. To convert an existing project SVG, run the commands for your platform from the repository root.
 
 **PowerShell**
 
@@ -92,10 +92,10 @@ Choose a new output filename. For unsupported SVG features such as filters or ar
 把下面一行发给 Codex 即可安装 Skill 和绘图工具。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py 验证 PDF 导出。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures 并在技能目录依次运行 python scripts/setup_tools.py 和 python -X utf8 scripts/library.py validate，验证 PDF 导出和全部 1,198 件 SVG 素材。
 ```
 
-手动安装时，下载[独立 Skill 包](https://github.com/wind127/academic-figures/releases/download/v0.7.1/academic-figures-v0.7.1.zip)，将其中的 `academic-figures` 文件夹解压到 `~/.agents/skills/`。如需复现主页示例，另行下载[主分支完整源码包](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip)，与已安装的 Skill 分开存放。从旧版升级时，先把本地修改备份到技能目录外，再更新原安装位置，只保留一个启用的版本。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。Codex 需要有权写入技能和运行环境目录，并启动无头浏览器验证 PDF 导出。测试成功后会显示 `Ready`。
+手动安装时，下载[独立 Skill 包](https://github.com/wind127/academic-figures/releases/download/v0.8.0/academic-figures-v0.8.0.zip)，将其中的 `academic-figures` 文件夹解压到 `~/.agents/skills/`。如需复现主页示例，另行下载[主分支完整源码包](https://github.com/wind127/academic-figures/archive/refs/heads/main.zip)，与已安装的 Skill 分开存放。升级时，先将旧版完整移到技能目录外，再放入新版文件夹。直接覆盖会留下已撤回的图标。在新版目录运行 `python -X utf8 scripts/library.py validate`，核对素材数为 1198。若旧稿引用了已撤回的编号，可用备份复现。仅设计和审图时可跳过绘图依赖。完整安装需要含 venv 的 Python 3.10+ 和含 npm 的 Node.js 18+。在复制好的 Skill 目录运行 `python scripts/setup_tools.py`，首次运行需联网。Codex 需要有权写入技能和运行环境目录，并启动无头浏览器验证 PDF 导出。测试成功后会显示 `Ready`。
 
 打开新对话后用 `$academic-figures` 调用。若未显示，重启 Codex 并核对目录层级。安装脚本会创建独立环境，自动检查依赖与无头浏览器导出能力。运行 `python scripts/doctor.py` 可复查。自定义环境目录用 `AF_RUNTIME`，已有浏览器可通过 `AF_CHROME` 指定。安装和绘图时保持设置一致。
 
@@ -113,7 +113,7 @@ Choose a new output filename. For unsupported SVG features such as filters or ar
 
 ## 用 draw.io 编辑
 
-使用本仓库源码中的脚本。配置好绘图工具后，`compose.py`、`framework.py` 和 `studio.py draw` 会在支持的 SVG 旁自动生成 `figure.drawio`。导出全程在本地完成，无需安装 draw.io。已有项目 SVG 也可以单独转换。在仓库根目录运行对应平台的命令。
+v0.8.0 安装包已包含导出脚本。配置好绘图工具后，`compose.py`、`framework.py` 和 `studio.py draw` 会在支持的 SVG 旁自动生成 `figure.drawio`。导出全程在本地完成，无需安装 draw.io。已有项目 SVG 也可以单独转换。在仓库根目录运行对应平台的命令。
 
 **PowerShell**
 

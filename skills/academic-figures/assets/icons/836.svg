@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="259" height="173.1" viewBox="-6 6 259 173.1" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 836 | 轮式农用拖拉机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h836_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h836_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h836_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h836_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h836_alSide" x1="0" y1="0" x2="0.7" y2="1">
+      <stop offset="0" stop-color="#94adc9" />
+      <stop offset="0.33" stop-color="#b3c8df" />
+      <stop offset="0.67" stop-color="#7895b3" />
+      <stop offset="1" stop-color="#48617e" />
+    </linearGradient>
+    <linearGradient id="h836_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h836_green" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#9df1c7" />
+      <stop offset="0.33" stop-color="#30b79a" />
+      <stop offset="0.67" stop-color="#087368" />
+      <stop offset="1" stop-color="#075269" />
+    </linearGradient>
+    <linearGradient id="h836_lime" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#caf7d1" />
+      <stop offset="0.25" stop-color="#43cbae" />
+      <stop offset="0.5" stop-color="#00998a" />
+      <stop offset="0.75" stop-color="#007273" />
+      <stop offset="1" stop-color="#005773" />
+    </linearGradient>
+    <linearGradient id="h836_tread" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#465a73" />
+      <stop offset="0.33" stop-color="#142134" />
+      <stop offset="0.67" stop-color="#0c1422" />
+      <stop offset="1" stop-color="#141f32" />
+    </linearGradient>
+    <linearGradient id="h836_wind" x1="0.2" y1="-0.08" x2="0.72" y2="0.83">
+      <stop offset="0" stop-color="#cae5f2" />
+      <stop offset="0.33" stop-color="#77b3d1" />
+      <stop offset="0.67" stop-color="#326180" />
+      <stop offset="1" stop-color="#1d4164" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="123" cy="160" rx="126" ry="15" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="123" cy="160" rx="120.96" ry="14.4" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="123" cy="160" rx="115.92" ry="13.8" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="123" cy="160" rx="110.88" ry="13.2" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="123" cy="160" rx="105.84" ry="12.6" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="123" cy="160" rx="100.8" ry="12" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="123" cy="160" rx="95.76" ry="11.4" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="123" cy="160" rx="90.72" ry="10.8" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="123" cy="160" rx="85.68" ry="10.2" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="123" cy="160" rx="80.64" ry="9.6" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="123" cy="160" rx="75.6" ry="9" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="123" cy="160" rx="70.56" ry="8.4" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="123" cy="160" rx="65.52" ry="7.8" fill="#223c5e" opacity="0.02" />
+  <path d="M69 100L81 20H142L156 80L220 84L222 121H109Z" fill="url(#h836_lime)" stroke="#203858" stroke-width="1.7" />
+  <path d="M82 31H106V75H76Z" fill="url(#h836_wind)" stroke="#122842" stroke-width="1.6" />
+  <path d="M111 31H137L147 76H111Z" fill="url(#h836_wind)" stroke="#122842" stroke-width="1.6" />
+  <rect x="66" y="14" width="87" height="13" rx="4" fill="url(#h836_green)" stroke="#203858" stroke-width="1.6" />
+  <rect x="164" y="41" width="12" height="43" rx="2" fill="url(#h836_dark)" stroke="#203858" stroke-width="1" />
+  <path d="M170 41L170 28" fill="none" stroke="#203858" stroke-width="5" />
+  <rect x="149" y="111" width="81" height="13" rx="3" fill="url(#h836_navyFace)" stroke="#203858" stroke-width="1.5" />
+  <rect x="181" y="91.95" width="20" height="2.6" rx="1.3" fill="#e2efff" opacity="0.52" />
+  <rect x="181" y="91" width="20" height="2.6" rx="1.3" fill="#192e4c" />
+  <rect x="181" y="97.45" width="20" height="2.6" rx="1.3" fill="#e2efff" opacity="0.52" />
+  <rect x="181" y="96.5" width="20" height="2.6" rx="1.3" fill="#192e4c" />
+  <rect x="181" y="102.95" width="20" height="2.6" rx="1.3" fill="#e2efff" opacity="0.52" />
+  <rect x="181" y="102" width="20" height="2.6" rx="1.3" fill="#192e4c" />
+  <rect x="206" y="91" width="16" height="7" rx="2" fill="url(#h836_alTop)" stroke="#203858" stroke-width="1" />
+  <path d="M209 92.8L216 92.8" fill="none" stroke="#fff5e2" stroke-width="1.4" opacity="0.78" />
+  <path d="M16 93Q58 36 112 89" fill="none" stroke="#203858" stroke-width="13" />
+  <path d="M16 93Q58 36 112 89" fill="none" stroke="#2d9f88" stroke-width="8" />
+  <g transform="translate(65 111) rotate(0) scale(1.79)">
+    <circle cx="0" cy="0" r="24" fill="url(#h836_tread)" stroke="#08121e" stroke-width="1.7" />
+    <circle cx="-0.4" cy="-0.7" r="20.5" fill="none" stroke="#40516b" stroke-width="1.3" opacity="0.85" />
+    <circle cx="0" cy="0" r="15.6" fill="url(#h836_chrome)" stroke="#111b30" stroke-width="1.4" />
+    <circle cx="0" cy="0" r="12" fill="url(#h836_alSide)" stroke="#203858" stroke-width="1.25" />
+    <g transform="translate(0 0) rotate(0) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(60) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(120) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(180) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(240) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(300) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <circle cx="0" cy="0" r="4.9" fill="url(#h836_navyFace)" stroke="#203858" stroke-width="0.9" />
+  </g>
+  <g transform="translate(65 111) rotate(0) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(24) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(48) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(72) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(96) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(120) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(144) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(168) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(192) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(216) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(240) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(264) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(288) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(312) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(65 111) rotate(336) scale(1)">
+    <rect x="-5" y="-46" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <circle cx="65" cy="111" r="22.36" fill="url(#h836_gold)" stroke="#203858" stroke-width="1.35" />
+  <circle cx="65" cy="111" r="9.89" fill="url(#h836_navyFace)" stroke="#203858" stroke-width="1.4" />
+  <g transform="translate(198 126) rotate(0) scale(1.17)">
+    <circle cx="0" cy="0" r="24" fill="url(#h836_tread)" stroke="#08121e" stroke-width="1.7" />
+    <circle cx="-0.4" cy="-0.7" r="20.5" fill="none" stroke="#40516b" stroke-width="1.3" opacity="0.85" />
+    <circle cx="0" cy="0" r="15.6" fill="url(#h836_chrome)" stroke="#111b30" stroke-width="1.4" />
+    <circle cx="0" cy="0" r="12" fill="url(#h836_alSide)" stroke="#203858" stroke-width="1.25" />
+    <g transform="translate(0 0) rotate(0) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(60) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(120) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(180) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(240) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <g transform="translate(0 0) rotate(300) scale(1)">
+      <circle cx="0" cy="-8.6" r="1.65" fill="#203858" />
+    </g>
+    <circle cx="0" cy="0" r="4.9" fill="url(#h836_navyFace)" stroke="#203858" stroke-width="0.9" />
+  </g>
+  <g transform="translate(198 126) rotate(0) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(24) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(48) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(72) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(96) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(120) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(144) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(168) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(192) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(216) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(240) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(264) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(288) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(312) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <g transform="translate(198 126) rotate(336) scale(1)">
+    <rect x="-5" y="-31" width="10" height="7" rx="2" fill="#203858" />
+  </g>
+  <circle cx="198" cy="126" r="14.56" fill="url(#h836_gold)" stroke="#203858" stroke-width="1.35" />
+  <circle cx="198" cy="126" r="6.44" fill="url(#h836_navyFace)" stroke="#203858" stroke-width="1.4" />
+</svg>

@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="241" height="179" viewBox="-1 0 241 179" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 686 | 可编程逻辑开发板 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h686_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h686_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h686_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h686_blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#90feff" />
+      <stop offset="0.5" stop-color="#4acaff" />
+      <stop offset="1" stop-color="#1384e9" />
+    </linearGradient>
+    <linearGradient id="h686_mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#caffdb" />
+      <stop offset="0.5" stop-color="#47f6ba" />
+      <stop offset="1" stop-color="#11c9a0" />
+    </linearGradient>
+    <linearGradient id="h686_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h686_navySide" x1="0" y1="0" x2="0.34" y2="1">
+      <stop offset="0" stop-color="#506d92" />
+      <stop offset="0.5" stop-color="#2c4267" />
+      <stop offset="1" stop-color="#172542" />
+    </linearGradient>
+    <linearGradient id="h686_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h686_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h686_denim" x1="0.22" y1="0" x2="0.78" y2="1">
+      <stop offset="0" stop-color="#8cd6fb" />
+      <stop offset="0.33" stop-color="#3588d4" />
+      <stop offset="0.67" stop-color="#205297" />
+      <stop offset="1" stop-color="#143066" />
+    </linearGradient>
+    <linearGradient id="h686_rim" x1="0" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#2e3c57" />
+      <stop offset="0.33" stop-color="#51627d" />
+      <stop offset="0.67" stop-color="#182941" />
+      <stop offset="1" stop-color="#090f1a" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="119" cy="148" rx="117" ry="27" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="119" cy="148" rx="112.32" ry="25.92" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="119" cy="148" rx="107.64" ry="24.84" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="119" cy="148" rx="102.96" ry="23.76" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="119" cy="148" rx="98.28" ry="22.68" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="119" cy="148" rx="93.6" ry="21.6" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="119" cy="148" rx="88.92" ry="20.52" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="119" cy="148" rx="84.24" ry="19.44" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="119" cy="148" rx="79.56" ry="18.36" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="119" cy="148" rx="74.88" ry="17.28" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="119" cy="148" rx="70.2" ry="16.2" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="119" cy="148" rx="65.52" ry="15.12" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="119" cy="148" rx="60.84" ry="14.04" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(2 36) rotate(-9) scale(1)">
+    <rect x="0" y="6" width="206" height="122" rx="5" fill="url(#h686_navyFace)" stroke="#203858" stroke-width="1.6" />
+    <rect x="0" y="0" width="206" height="122" rx="5" fill="url(#h686_denim)" stroke="#203858" stroke-width="1.6" />
+    <circle cx="8" cy="8" r="4" fill="url(#h686_gold)" stroke="#203858" stroke-width="1" />
+    <circle cx="8" cy="8" r="2.4" fill="#203858" />
+    <circle cx="8" cy="114" r="4" fill="url(#h686_gold)" stroke="#203858" stroke-width="1" />
+    <circle cx="8" cy="114" r="2.4" fill="#203858" />
+    <circle cx="198" cy="8" r="4" fill="url(#h686_gold)" stroke="#203858" stroke-width="1" />
+    <circle cx="198" cy="8" r="2.4" fill="#203858" />
+    <circle cx="198" cy="114" r="4" fill="url(#h686_gold)" stroke="#203858" stroke-width="1" />
+    <circle cx="198" cy="114" r="2.4" fill="#203858" />
+    <rect x="48" y="5" width="110" height="17" rx="2" fill="url(#h686_dark)" stroke="#203858" stroke-width="1" />
+    <rect x="51" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="57.1" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="63.2" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="69.3" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="75.4" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="81.5" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="87.6" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="93.7" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="99.8" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="105.9" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="112" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="118.1" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="124.2" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="130.3" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="136.4" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="142.5" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="148.6" y="8" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="51" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="57.1" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="63.2" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="69.3" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="75.4" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="81.5" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="87.6" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="93.7" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="99.8" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="105.9" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="112" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="118.1" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="124.2" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="130.3" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="136.4" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="142.5" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="148.6" y="14" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="48" y="100" width="110" height="17" rx="2" fill="url(#h686_dark)" stroke="#203858" stroke-width="1" />
+    <rect x="51" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="57.1" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="63.2" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="69.3" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="75.4" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="81.5" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="87.6" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="93.7" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="99.8" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="105.9" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="112" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="118.1" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="124.2" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="130.3" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="136.4" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="142.5" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="148.6" y="103" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="51" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="57.1" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="63.2" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="69.3" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="75.4" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="81.5" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="87.6" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="93.7" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="99.8" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="105.9" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="112" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="118.1" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="124.2" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="130.3" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="136.4" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="142.5" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <rect x="148.6" y="109" width="3.5" height="4.5" rx="0.6" fill="url(#h686_gold)" stroke="#203858" stroke-width="0.55" />
+    <path d="M46 38L85 38" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 38L162 38" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M46 46L85 46" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 46L162 46" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M46 54L85 54" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 54L162 54" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M46 62L85 62" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 62L162 62" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M46 70L85 70" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 70L162 70" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M46 78L85 78" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <path d="M127 78L162 78" fill="none" stroke="#83e4f8" stroke-width="1" opacity="0.72" />
+    <g transform="translate(103 61) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <rect x="-25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-20.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-16.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-12.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-8" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-3.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="0.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="4.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="9" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="13.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="17.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="21.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+      </g>
+      <g transform="translate(0 0) rotate(90) scale(1)">
+        <rect x="-25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-20.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-16.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-12.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-8" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-3.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="0.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="4.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="9" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="13.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="17.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="21.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+      </g>
+      <g transform="translate(0 0) rotate(180) scale(1)">
+        <rect x="-25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-20.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-16.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-12.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-8" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-3.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="0.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="4.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="9" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="13.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="17.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="21.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+      </g>
+      <g transform="translate(0 0) rotate(270) scale(1)">
+        <rect x="-25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-20.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-16.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-12.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-8" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="-3.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="0.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="4.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="9" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="13.25" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="17.5" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+        <rect x="21.75" y="-35" width="2.72" height="11" rx="0.55" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.54" />
+      </g>
+      <rect x="-28" y="-25" width="56" height="56" rx="3" fill="#0a172a" stroke="#203858" stroke-width="1.2" />
+      <rect x="-28" y="-28" width="56" height="56" rx="3" fill="url(#h686_rim)" stroke="#203858" stroke-width="1.5" />
+      <circle cx="-22" cy="-22" r="2.2" fill="#93b0cf" />
+    </g>
+    <rect x="85" y="43" width="36" height="36" rx="3" fill="url(#h686_navySide)" stroke="#203858" stroke-width="1.4" />
+    <rect x="89" y="47" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="89" y="54.6" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="89" y="62.2" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="89" y="69.8" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="96.6" y="47" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="96.6" y="54.6" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="96.6" y="62.2" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="96.6" y="69.8" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="104.2" y="47" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="104.2" y="54.6" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="104.2" y="62.2" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="104.2" y="69.8" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="111.8" y="47" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="111.8" y="54.6" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="111.8" y="62.2" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="111.8" y="69.8" width="5.5" height="5.5" rx="1" fill="#639ab6" stroke="#b9e4fb" stroke-width="0.4" />
+    <rect x="17" y="17" width="9" height="88" rx="1.5" fill="url(#h686_dark)" stroke="#203858" stroke-width="1" />
+    <circle cx="21.5" cy="23" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="31" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="39" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="47" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="55" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="63" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="71" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="79" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="87" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="95" r="2" fill="#4e6f8a" />
+    <circle cx="21.5" cy="103" r="2" fill="#4e6f8a" />
+    <rect x="31" y="17" width="9" height="88" rx="1.5" fill="url(#h686_dark)" stroke="#203858" stroke-width="1" />
+    <circle cx="35.5" cy="23" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="31" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="39" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="47" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="55" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="63" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="71" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="79" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="87" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="95" r="2" fill="#4e6f8a" />
+    <circle cx="35.5" cy="103" r="2" fill="#4e6f8a" />
+    <rect x="45" y="34" width="16" height="54" rx="1.5" fill="url(#h686_black)" stroke="#203858" stroke-width="1" />
+    <circle cx="53" cy="39" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="39" r="1.9" fill="url(#h686_mint)" />
+    <circle cx="52.54" cy="38.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="46" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="46" r="1.9" fill="url(#h686_mint)" />
+    <circle cx="52.54" cy="45.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="53" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="53" r="1.9" fill="url(#h686_mint)" />
+    <circle cx="52.54" cy="52.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="60" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="60" r="1.9" fill="url(#h686_mint)" />
+    <circle cx="52.54" cy="59.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="67" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="67" r="1.9" fill="url(#h686_gold)" />
+    <circle cx="52.54" cy="66.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="74" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="74" r="1.9" fill="url(#h686_gold)" />
+    <circle cx="52.54" cy="73.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <circle cx="53" cy="81" r="3.1" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="53" cy="81" r="1.9" fill="url(#h686_gold)" />
+    <circle cx="52.54" cy="80.32" r="0.59" fill="#ffffff" opacity="0.9" />
+    <rect x="151" y="17" width="14" height="14" rx="2" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.9" />
+    <circle cx="158" cy="24" r="4" fill="#203858" />
+    <rect x="151" y="42" width="14" height="14" rx="2" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.9" />
+    <circle cx="158" cy="49" r="4" fill="#203858" />
+    <rect x="151" y="67" width="14" height="14" rx="2" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.9" />
+    <circle cx="158" cy="74" r="4" fill="#203858" />
+    <rect x="151" y="92" width="14" height="14" rx="2" fill="url(#h686_chrome)" stroke="#203858" stroke-width="0.9" />
+    <circle cx="158" cy="99" r="4" fill="#203858" />
+    <g transform="translate(177 84) scale(1.5)">
+      <rect x="0" y="0" width="19" height="16" rx="1.5" fill="url(#h686_trim)" stroke="#13253f" stroke-width="0.95" />
+      <path d="M2 13V4H6V2H13V4H17V13Z" fill="#0a172a" stroke="#263747" stroke-width="0.7" />
+      <path d="M2 13V10H17V13Z" fill="#273e55" />
+      <path d="M4.5 10.4L4.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M6.5 10.4L6.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M8.5 10.4L8.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M10.5 10.4L10.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M12.5 10.4L12.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+      <path d="M14.5 10.4L14.5 12.4" fill="none" stroke="#ffc362" stroke-width="1" />
+    </g>
+    <rect x="177" y="21" width="31" height="19" rx="3" fill="url(#h686_trim)" stroke="#203858" stroke-width="1.4" />
+    <rect x="192" y="24" width="17" height="13" rx="1" fill="url(#h686_dark)" stroke="#203858" stroke-width="1.2" />
+    <rect x="194" y="27" width="12" height="4" rx="1" fill="url(#h686_blue)" />
+    <rect x="177" y="49" width="31" height="19" rx="3" fill="url(#h686_trim)" stroke="#203858" stroke-width="1.4" />
+    <rect x="192" y="52" width="17" height="13" rx="1" fill="url(#h686_dark)" stroke="#203858" stroke-width="1.2" />
+    <rect x="194" y="55" width="12" height="4" rx="1" fill="url(#h686_blue)" />
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1552 | 钢笔笔尖 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E9F4FF" />
+      <stop offset="0.5" stop-color="#B7CBDA" />
+      <stop offset="1.0" stop-color="#7697B1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#DB751A" />
+      <stop offset="0.25" stop-color="#FFF0AB" />
+      <stop offset="0.5" stop-color="#FFB637" />
+      <stop offset="0.75" stop-color="#C96713" />
+      <stop offset="1.0" stop-color="#FFC65A" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <g transform="rotate(32 80 72)">
+    <rect x="65" y="17" width="30" height="80" rx="6" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M67.6 26V23Q67.6 19.4 71 19.4H88" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <rect x="67" y="10" width="26" height="16" rx="4" fill="url(#tin)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M69.6 17V14Q69.6 12.4 71 12.4H88" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M65 92H95L88 111L80 137L72 111Z" fill="url(#gold)" stroke="#243E5D" stroke-width="1.8" />
+    <path d="M80 136V110" fill="none" stroke="#243E5D" stroke-width="2" />
+    <ellipse cx="80" cy="108" rx="3" ry="3" fill="#243E5D" stroke="#243E5D" stroke-width="1.15" />
+    <path d="M72 32V82" fill="none" stroke="#FFFFFF" stroke-width="2" />
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="139" viewBox="0 0 144 139">
+  <!-- 1363 | 砧状积雨云 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+  </defs>
+  <path d="M16 34 Q1 20 16 14 L45 14 Q69 2 86 13 L121 11 Q148 9 130 30 L92 51 L97 82 H41 L42 49Z" fill="url(#mist)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M19 22 H52 Q66 12 80 20" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M46.56 67.32 C31.60 67.32 32.28 44.20 47.92 45.56 C52.68 29.92 77.16 31.28 80.56 44.20 C90.08 40.80 94.84 47.60 94.16 51.00 C107.76 53.04 105.72 67.32 93.48 67.32Z" fill="url(#plate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M41.12 57.80 Q40.44 49.64 49.96 49.64 Q52.00 39.44 61.52 38.76" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M28.74 116.78 C1.90 116.78 3.12 75.30 31.18 77.74 C39.72 49.68 83.64 52.12 89.74 75.30 C106.82 69.20 115.36 81.40 114.14 87.50 C138.54 91.16 134.88 116.78 112.92 116.78Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18.98 99.70 Q17.76 85.06 34.84 85.06 Q38.50 66.76 55.58 65.54" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M37 118 l-4 12" fill="none" stroke="#379ddb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56 118 l-4 12" fill="none" stroke="#379ddb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M75 118 l-4 12" fill="none" stroke="#379ddb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M95 118 l-4 12" fill="none" stroke="#379ddb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

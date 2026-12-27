@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="241.2" height="175.5" viewBox="-3.4 -2.9 241.2 175.5">
+  <!-- 884 | 数位板与压感笔 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506579" />
+      <stop offset="20%" stop-color="#34475C" />
+      <stop offset="61%" stop-color="#17283B" />
+      <stop offset="100%" stop-color="#0A1422" />
+    </linearGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A9CCDC" />
+      <stop offset="50%" stop-color="#D6EFF6" />
+      <stop offset="100%" stop-color="#EEF8FF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="118" cy="163" rx="114" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="118" cy="163" rx="90.06" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="5" y="18" width="216" height="139" rx="12" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M7 91.67V29.36q0 -9.36 9.36 -9.36h192.28" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="4" y="12" width="216" height="139" rx="11" fill="url(#frame)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M6 85.67V22.58q0 -8.58 8.58 -8.58h193.84" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="37" y="23" width="168" height="115" rx="5" fill="url(#lcd)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M59 33H48v11" fill="none" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M183 33H194v11" fill="none" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M59 128H48v-11" fill="none" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M183 128H194v-11" fill="none" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="21" cy="54" rx="11.5" ry="11.5" fill="url(#frame)" stroke="#476480" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="21" cy="53" rx="10" ry="10" fill="url(#satin)" stroke="#476480" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M21.5 47.3l1 -4.0" fill="none" stroke="#476480" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="12" y="77" width="18" height="11" rx="2" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="12" y="95" width="18" height="11" rx="2" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="12" y="113" width="18" height="11" rx="2" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68 92C89 43 184 49 142 75C112 93 98 45 83 99Q76 121 139 107Q69 130 77 103Q96 44 118 70Q132 83 147 67Q158 49 109 68Q74 81 68 92Z" fill="url(#azure)" />
+  <path d="M133 111L147 86L218 5Q227 2 231 12L162 98Z" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M133 111L144 88L160 99Z" fill="url(#satin)" stroke="#476480" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M133 111L140 107" fill="none" stroke="#0E1D31" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M152 89L220 10" fill="none" stroke="#AAC1D7" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M169 64L183 47" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

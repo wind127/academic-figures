@@ -1,6 +1,6 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.7.1](https://github.com/wind127/academic-figures/releases/tag/v0.7.1)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SVG 素材库](#离线-svg-素材库) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
 **审稿人只要求改一条箭头，整张图还得重画吗？**
 
@@ -18,21 +18,40 @@
 
 ## 一键安装
 
-如需导出可编辑的 `.drawio` 文件，请使用[当前源码中的绘图工具](docs/setup.md#用-drawio-编辑)。下方 v0.7.1 安装包尚未包含此功能。
+v0.8.0 还可将支持的 SVG [导出为可编辑的 draw.io 文件](docs/setup.md#用-drawio-编辑)。每件素材在画布上保留为一个可移动的图片对象。
 
 复制给 Codex。首次安装需联网，准备 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures 并在技能目录运行 python scripts/setup_tools.py 验证 PDF 导出。
+安装或更新 https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures 并在技能目录依次运行 python scripts/setup_tools.py 和 python -X utf8 scripts/library.py validate，验证 PDF 导出和全部 1,198 件 SVG 素材。
 ```
 
-导出测试通过后会显示 `Ready`。自行安装可看 [ZIP 安装与排错](docs/setup.md#中文安装说明)。
+导出测试通过后会显示 `Ready`，素材库校验结果应包含 `"items": 1198`。自行安装可看 [ZIP 安装与排错](docs/setup.md#中文安装说明)。
 
 在新对话中附上论文，试试这一句。
 
 ```text
 请用 $academic-figures 根据所附论文直接绘制一张中文核心机制示意图和一张中文整体框架图。
 ```
+
+## 离线 SVG 素材库
+
+[<img src="skills/academic-figures/assets/icons/663.svg" width="88" alt="工业机械臂">](skills/academic-figures/assets/icons/663.svg)
+[<img src="skills/academic-figures/assets/icons/799.svg" width="88" alt="光学显微镜">](skills/academic-figures/assets/icons/799.svg)
+[<img src="skills/academic-figures/assets/icons/866.svg" width="88" alt="六轮月球车">](skills/academic-figures/assets/icons/866.svg)
+[<img src="skills/academic-figures/assets/icons/1639.svg" width="88" alt="域名解析服务器">](skills/academic-figures/assets/icons/1639.svg)
+[<img src="skills/academic-figures/assets/icons/1649.svg" width="88" alt="星形网络拓扑">](skills/academic-figures/assets/icons/1649.svg)
+
+v0.8.0 收录 **1,198 件 SVG 素材**，包括 1,005 件原创插图和 193 件第三方图标，覆盖 12 个主题、74 个类别。在本地打开[离线选图页](skills/academic-figures/assets/index.html)，可以用中英文检索、按许可筛选，还能把候选图调到相同宽度，比较灰度效果。
+
+在已安装的技能目录中运行以下命令，就能找到域名解析服务器（编号 `1639`），并查看它的[署名和许可](skills/academic-figures/ARTWORK.md)。
+
+```sh
+python -X utf8 scripts/library.py search "域名解析服务器" --limit 1
+python -X utf8 scripts/library.py credits 1639
+```
+
+**从 v0.7.1 升级时**，旧版 446 件图标中有 253 件已停用。请先把旧版文件夹移到技能目录外备份，再安装完整的新版文件夹。复现旧图前，请检查绘图脚本是否引用了停用编号。
 
 ## 根据读者的问题选择图种
 
@@ -42,7 +61,7 @@
 | 输入经过哪些模块？ | [框架图](skills/academic-figures/references/framework.md)沿对象追踪分支和汇合，画清每项产物的实际去向。 |
 | 实测差异有多大？ | [实验结果图](skills/academic-figures/references/charts.md)只用代码读取真实记录或已核实的原表，逐点核查。禁止用 AI 生成实验图或补造数据。 |
 
-v0.7.1 的[绘图流程](skills/academic-figures/references/studio.md)会引导 Codex 按图种查看样张，为每次成功渲染的草稿保留彩色和灰度校样。两张图可以沿用[同一套颜色、标记和示意算例](skills/academic-figures/references/paper-style.md)，分别安排版面。投稿前请对照论文核查选定的两张图。
+[绘图流程](skills/academic-figures/references/studio.md)会引导 Codex 按图种查看样张，为每次成功渲染的草稿保留彩色和灰度校样。两张图可以沿用[同一套颜色、标记和示意算例](skills/academic-figures/references/paper-style.md)，分别安排版面。投稿前请对照论文核查选定的两张图。
 
 新图默认用黑色文字、公式和数学符号，按实际印宽统一同级字号。上下标可以在 PowerPoint 中直接编辑，导出时还能检查箭头是否绕行。绘制示意图和框架图时，程序会自动筛查疑似装饰性的横竖分隔线，请逐条复核，保留坐标轴、网格等有实际含义的线条。[排版与连线规则](skills/academic-figures/references/profiles.md)
 
@@ -64,7 +83,7 @@ v0.7.1 的[绘图流程](skills/academic-figures/references/studio.md)会引导 
 | 实验结果图需要复现 | `$academic-figures 用 Python 根据所附 CSV 绘图，保留缺失值，附上脚本和数据对应关系。` |
 | 图缩到单栏后看不清 | `$academic-figures 按 85 mm 印宽检查 PDF 的彩色和灰度效果，指出小字和容易误读的连线。只审不改。` |
 
-支持中英文请求、[可编辑框架图](skills/academic-figures/references/framework.md)、[数据图](skills/academic-figures/references/charts.md)、排印检查和 [446 个离线 SVG 图标](skills/academic-figures/assets/index.html)。新绘可以先看方案，也可以要求直接出图。点云等包含大量矢量对象的图，转换为 PPTX 可能耗时较长。
+可以用中文或英文请 Codex 先给方案，也可以要求直接出图。点云等包含大量矢量对象的图，转换为 PPTX 可能耗时较长。
 
 ## 复现示例
 
@@ -72,8 +91,8 @@ v0.7.1 的[绘图流程](skills/academic-figures/references/studio.md)会引导 
 
 ## 许可
 
-原创代码、文档和示例采用 [MIT 许可](LICENSE)。第三方图标沿用各自许可，使用前请查阅[来源和署名说明](skills/academic-figures/ARTWORK.md)。
+原创代码、插图、文档和示例采用 [MIT 许可](LICENSE)。第三方图标沿用各自许可，使用前请查阅[来源和署名说明](skills/academic-figures/ARTWORK.md)。
 
 ---
 
-![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.7.1](https://img.shields.io/badge/版本-v0.7.1-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.1) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)
+![隐私策略：本地优先](https://img.shields.io/badge/隐私-本地优先-007f72?style=flat-square) ![适用于 Codex Skill](https://img.shields.io/badge/适用平台-Codex%20Skill-3265bc?style=flat-square) [![版本 v0.8.0](https://img.shields.io/badge/版本-v0.8.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.8.0) [![MIT 许可](https://img.shields.io/badge/许可-MIT-536579?style=flat-square)](LICENSE)

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1501 | 六轴雷达图 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+  </defs>
+  <path d="M80.0 12.0L131.1 41.5L131.1 100.5L80.0 130.0L28.9 100.5L28.9 41.5Z" fill="url(#ivory)" stroke="#457293" stroke-width="1.4" />
+  <path d="M80.0 26.0L118.97 48.5L118.97 93.5L80.0 116.0L41.03 93.5L41.03 48.5Z" fill="none" stroke="#457293" stroke-width="1.4" />
+  <path d="M80.0 41.0L105.98 56.0L105.98 86.0L80.0 101.0L54.02 86.0L54.02 56.0Z" fill="none" stroke="#457293" stroke-width="1.4" />
+  <path d="M80.0 56.0L92.99 63.5L92.99 78.5L80.0 86.0L67.01 78.5L67.01 63.5Z" fill="none" stroke="#457293" stroke-width="1.4" />
+  <path d="M80.00 71.00L80.00 12.00" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.00 71.00L131.10 41.50" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.00 71.00L131.10 100.50" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.00 71.00L80.00 130.00" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.00 71.00L28.90 100.50" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.00 71.00L28.90 41.50" fill="none" stroke="#457293" stroke-width="1.35" />
+  <path d="M80.0 26.0L107.71 55.0L126.77 98.0L80.0 109.0L60.95 82.0L37.56 46.5Z" fill="url(#teal)" stroke="#166D98" stroke-width="2" opacity="0.78" />
+  <ellipse cx="80.0" cy="26.0" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="107.71" cy="55.0" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="126.77" cy="98.0" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80.0" cy="109.0" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="60.95" cy="82.0" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="37.56" cy="46.5" rx="4" ry="4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+</svg>

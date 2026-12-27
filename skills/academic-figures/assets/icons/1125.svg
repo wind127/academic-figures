@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="256" viewBox="4 2 232 256" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1125 | 环形救生圈 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1125_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="121" cy="230" rx="104" ry="16.64" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="121" cy="230" rx="99.84" ry="15.97" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="121" cy="230" rx="95.68" ry="15.31" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="121" cy="230" rx="91.52" ry="14.64" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="121" cy="230" rx="87.36" ry="13.98" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="121" cy="230" rx="83.2" ry="13.31" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="121" cy="230" rx="79.04" ry="12.65" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="121" cy="230" rx="74.88" ry="11.98" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="121" cy="230" rx="70.72" ry="11.32" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="121" cy="230" rx="66.56" ry="10.65" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="121" cy="230" rx="62.4" ry="9.98" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="121" cy="230" rx="58.24" ry="9.32" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="121" cy="230" rx="54.08" ry="8.65" fill="#223c5e" opacity="0.02" />
+  <circle cx="117" cy="115" r="103" fill="none" stroke="#814520" stroke-width="6" />
+  <circle cx="117" cy="115" r="102" fill="none" stroke="#ffd990" stroke-width="3" />
+  <circle cx="117" cy="115" r="72" fill="none" stroke="#8c2d26" stroke-width="56" />
+  <circle cx="117" cy="115" r="72" fill="none" stroke="#ed6636" stroke-width="51" />
+  <circle cx="117" cy="115" r="61" fill="none" stroke="#d9471f" stroke-width="14" />
+  <circle cx="117" cy="115" r="82" fill="none" stroke="#ff9954" stroke-width="10" />
+  <g transform="translate(117 115) rotate(45) scale(1)">
+    <path d="M-18 -97Q0 -106 18 -97L10 -45Q0 -39 -10 -45Z" fill="url(#h1125_pearl)" stroke="#203858" stroke-width="1.4" />
+    <path d="M-12 -98L11 -98" fill="none" stroke="#b78b56" stroke-width="4" />
+  </g>
+  <g transform="translate(117 115) rotate(135) scale(1)">
+    <path d="M-18 -97Q0 -106 18 -97L10 -45Q0 -39 -10 -45Z" fill="url(#h1125_pearl)" stroke="#203858" stroke-width="1.4" />
+    <path d="M-12 -98L11 -98" fill="none" stroke="#b78b56" stroke-width="4" />
+  </g>
+  <g transform="translate(117 115) rotate(225) scale(1)">
+    <path d="M-18 -97Q0 -106 18 -97L10 -45Q0 -39 -10 -45Z" fill="url(#h1125_pearl)" stroke="#203858" stroke-width="1.4" />
+    <path d="M-12 -98L11 -98" fill="none" stroke="#b78b56" stroke-width="4" />
+  </g>
+  <g transform="translate(117 115) rotate(315) scale(1)">
+    <path d="M-18 -97Q0 -106 18 -97L10 -45Q0 -39 -10 -45Z" fill="url(#h1125_pearl)" stroke="#203858" stroke-width="1.4" />
+    <path d="M-12 -98L11 -98" fill="none" stroke="#b78b56" stroke-width="4" />
+  </g>
+</svg>

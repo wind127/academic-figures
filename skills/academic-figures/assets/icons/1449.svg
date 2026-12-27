@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="127" height="126" viewBox="0 0 127 126">
+  <!-- 1449 | 考古手铲与毛刷 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#658ebb" />
+      <stop offset="16%" stop-color="#b0d1ee" />
+      <stop offset="32%" stop-color="#f8ffff" />
+      <stop offset="56%" stop-color="#d0e3f8" />
+      <stop offset="85%" stop-color="#8aaacb" />
+      <stop offset="100%" stop-color="#597c9e" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+    <linearGradient id="warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff8dc" />
+      <stop offset="50.0%" stop-color="#ffc676" />
+      <stop offset="100.0%" stop-color="#dd8a4c" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="63.5" cy="116" rx="55.9" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="63.5" cy="116" rx="49.2" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="63.5" cy="116" rx="40.8" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M50 72 L107 15" fill="none" stroke="#7c4528" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 72 L107 15" fill="none" stroke="#c37b39" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 65 L46 48 L78 78 L60 98Z" fill="url(#chrome)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6 98 L27 65 L60 98 L30 119 L36 108 L22 114 L27 105Z" fill="url(#warm)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 97 L29 76 M28 99 L39 84 M35 103 L47 92" fill="none" stroke="#b4692e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62 72 L80 57 L115 115 L56 94Z" fill="url(#rock)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62 72 L115 115 L56 94Z" fill="url(#plate)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 22 L78 78" fill="none" stroke="#173e67" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 22 L78 78" fill="none" stroke="#cadff1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 16 L50 48" fill="none" stroke="#7c4528" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18 16 L50 48" fill="none" stroke="#dd7b39" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16 13 L47 44 M66 54 L100 18" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.71" />
+</svg>

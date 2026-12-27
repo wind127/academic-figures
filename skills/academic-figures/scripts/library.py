@@ -15,6 +15,26 @@ from pathlib import Path
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1] / 'assets'
+# Navigation uses the original category numbers, independent of icon IDs and style.
+TOPICS = {
+    '网络与安全': (1, 2, 4, 8, 17, 23, 25, 55, 80),
+    '终端与通用图形': (3, 9, 14, 15, 22, 38, 53, 54),
+    '数据与计算': (18, 19, 20, 21, 24, 32, 71, 72, 73, 78, 81),
+    '科研仪器与理化': (27, 29, 33, 34, 79),
+    '医疗与康复': (28, 56, 57, 58),
+    '工业与制造': (26, 44, 45, 46, 47, 48),
+    '能源与建筑': (30, 39, 40, 49, 50, 51, 62),
+    '交通与航天': (35, 36, 37, 42, 52),
+    '地球与环境': (31, 63, 64, 65, 74),
+    '农业与生态': (41, 66, 67, 68),
+    '教育、商务与服务': (43, 59, 60, 70),
+    '媒体与文体': (12, 61, 69, 75, 76, 77),
+}
+_BY_CATEGORY = {f'{code:02}': title for title, codes in TOPICS.items() for code in codes}
+
+def topic_for(category):
+    return _BY_CATEGORY.get(category.partition('_')[0], '其他')
+
 TERMS = {'MIT', 'Apache-2.0', 'CC0 1.0', 'CC BY 4.0', 'Public Domain'}
 SVG = 'http://www.w3.org/2000/svg'
 ET.register_namespace('', SVG)
@@ -53,17 +73,19 @@ def show(i, root=ROOT):
 def word(text):
     return ' '.join(re.sub(r'[\s\,·_\-\/，]+',' ',unicodedata.normalize('NFKC',str(text)).casefold()).replace('wi fi','wifi').strip().split())
 
-def search(query, limit=5, *, tier=None, category=None, style=None,
+def search(query, limit=5, *, tier=None, category=None, topic=None, style=None,
            license=None, width_mm=None, scope='per-asset', root=ROOT, rows=None, variants=False):
     """Return concise results with paths relative to assets/. An empty list is a valid answer."""
     q=word(query)
     if scope!='per-asset' or not q or NO.search(q) or limit<1:
         return []
-    q=re.sub(r'\s*(?:图标|图示|图形|icon|symbol)$','',q).strip()
+    raw=q
+    q=re.sub(r'(?:\s*(?:图标|图示|图形)|(?:^|\s)(?:icon|symbol))$','',q).strip()
     if not q:return []
     ranked=[]
     for r in (rows if rows is not None else table(root)):
         if r['rights']!=scope or r['license'] not in TERMS:continue
+        if topic and topic_for(r['category'])!=topic:continue
         if (tier and tier!=r['tier']) or (category and not r['category'].startswith(category)):continue
         if (style and style not in (r['style'],r['look'])) or (license and r['license']!=license):continue
         name=word(r['name'])
@@ -71,8 +93,9 @@ def search(query, limit=5, *, tier=None, category=None, style=None,
         if q.isdecimal():
             if key(q)!=r['id']:continue
             score=1000
-        elif q==name:score=600
-        elif q in words:score=550
+        elif raw==name or q==name:score=600
+        elif raw in words or q in words:score=550
+        elif raw in (topic_for(r['category']),r['category'].partition('_')[2]):score=150
         else:
             pos=[name,*words]
             def has(t):
@@ -87,7 +110,7 @@ def search(query, limit=5, *, tier=None, category=None, style=None,
         if width_mm is not None and float(width_mm)<r['inspect_mm']:score-=55
         if r['look']=='线稿':score+=4
         if r['risk']:score-=2
-        ranked.append((-score,len(name),r['id'],r))
+        ranked.append((-score,len(name),int(r['id']),r))
     result=[]
     seen=set()
     for _,_,i,r in sorted(ranked):
@@ -217,7 +240,7 @@ def validate(root=ROOT,rows=None,*,page=True):
     for r in rows:check(set(r['near']).issubset(ids),'inactive cross-reference '+r['id'])
     if page:
         check((root/'index.html').read_text(encoding='utf8')==render(rows),'stale offline index')
-        check((root/'attribution.txt').read_text(encoding='utf8')==credits(sorted(ids),root).replace('\r\n','\n'),'stale credits')
+        check((root/'attribution.txt').read_text(encoding='utf8')==credits(sorted(ids,key=int),root).replace('\r\n','\n'),'stale credits')
     return dict(items=len(ids),licenses=len(terms),scope='per-asset')
 
 def render(rows):
@@ -254,7 +277,14 @@ kbd{font-size:14px;border:1px solid var(--line);background:#f4f6f5;padding:1px 6
 .pin{position:absolute;right:9px;top:9px;line-height:1;width:27px;height:27px;padding:0;font-size:19px;border:1px solid var(--line)}
 h1,h2,h3,p{margin:0}h1{font-size:20px}h2{font-size:22px;margin:8px 0}h3{font-size:15px;line-height:1.5}
 #results{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;gap:10px}
-.pager{justify-content:center;gap:18px;margin-top:23px}
+.pager{justify-content:center;gap:12px 24px;margin-top:23px}
+.pager .row{gap:16px;flex-wrap:nowrap}
+#jumpForm{display:flex;align-items:stretch;gap:8px}
+#pageNumber{width:62px;padding:0 5px;border:1px solid #bbcfc9;border-radius:7px;background:white;text-align:center;font-variant-numeric:tabular-nums}
+#pageNumber::placeholder{color:var(--muted)}
+#jumpForm button:hover{background:#0b514a}
+@media(max-width:480px){.pager{gap:12px}.pager .row{gap:8px}#jumpForm{gap:6px}#pageNumber{width:52px;font-size:16px}#pageNumber::placeholder{font-size:13px}}
+@media(max-width:345px){.pager{gap:8px}.pager button{padding-inline:8px}}
 #empty{padding:60px 0;text-align:center;color:var(--muted)}[hidden]{display:none!important}
 body.gray img{filter:grayscale(1)}
 dialog{width:min(920px,94%);max-height:90vh;border:0;padding:24px;border-radius:16px;color:inherit;box-shadow:0 18px 60px #0002}
@@ -277,40 +307,61 @@ dd{margin:0;overflow-wrap:anywhere}dt{color:var(--muted)}dl{display:grid;grid-te
 <main>
 <div class="tools"><label class="search"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" type="search" aria-label="搜索素材" autocomplete="off" placeholder="搜索名称、英文别名或编号"><kbd>/</kbd></label>
 <button id="gray" aria-pressed="false">灰度预览</button><button id="compare" disabled>并排比较 · 0</button></div>
-<div class="filters"><select id="category" aria-label="类别"><option value="">全部类别</option></select>
+<div class="filters"><select id="topic" aria-label="主题"><option value="">全部主题</option></select>
+<select id="category" aria-label="类别"><option value="">全部类别</option></select>
 <select id="look" aria-label="外观"><option value="">全部外观</option></select>
 <select id="tier" aria-label="分层"><option value="">通用与领域</option><option value="general">通用</option><option value="domain">领域</option></select>
-<select id="license" aria-label="许可"><option value="">全部许可</option></select><button id="reset">重置筛选</button><span class="space"></span><span class="muted">按单图许可使用 · Offline library</span></div>
+<select id="license" aria-label="许可"><option value="">全部许可</option></select>
+<select id="inspect_mm" aria-label="标注印宽"><option value="">全部标注印宽</option></select>
+<button id="reset">重置筛选</button></div>
 <div id="results"><h1 id="total" aria-live="polite"></h1><span class="muted" id="slice"></span></div>
 <section id="list" aria-label="图标"></section>
 <p id="empty" hidden>没有合适的匹配。尝试更明确的对象名称，或根据实际关系独立构造。</p>
-<div class="pager"><button id="prev">上一页</button><span id="page" class="num"></span><button id="next">下一页</button></div>
+<nav class="pager" aria-label="素材分页">
+<div class="row"><button id="prev">上一页</button><span id="page" class="num" aria-live="polite"></span><button id="next">下一页</button></div>
+<form id="jumpForm"><input id="pageNumber" inputmode="numeric" enterkeyhint="go" autocomplete="off" placeholder="页码" aria-label="跳转页码" aria-describedby="page"><button type="submit" class="primary">跳转</button></form>
+</nav>
 <p class="foot muted">点击图标查看来源、印宽提醒和下载入口。用「＋」选择最多四项。概念符号仅说明角色，实测图须从数据绘制。对外使用前复核所选素材的权利范围和署名方式。</p>
 </main>
 <dialog id="modal"><div class="row"><h2 id="title"></h2><span class="space"></span><button id="close" aria-label="关闭">关闭 ×</button></div><div id="body"></div></dialog>
 <div id="tip" role="status" hidden></div>
 <script>
 'use strict';
-const rows=/*CATALOG*/[], by=new Map(rows.map(r=>[r.id,r])), $=id=>document.getElementById(id), pins=new Set(), size=30;
-let page=1,timer;
+const rows=/*CATALOG*/[], by=new Map(rows.map(r=>[r.id,r])), $=id=>document.getElementById(id), pins=new Set(), size=32;
+let page=1,pages=1,timer;
 function el(tag,text,cls){let x=document.createElement(tag);if(text!=null)x.textContent=text;if(cls)x.className=cls;return x}
 function button(text,fn,cls){let x=el('button',text,cls);x.onclick=fn;return x}
 function image(r){let im=el('img');im.alt=r.name;im.src=r.path;return im}
 function link(text,to,cls){let a=el('a',text,cls);a.href=to;return a}
 function norm(t){return t.normalize('NFKC').toLowerCase().trim().replace(/[\s,·_\-\/，]+/g,' ').replaceAll('wi fi','wifi')}
 function tip(text){$('tip').textContent=text;$('tip').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('tip').hidden=true,2200)}
-for(let k of ['category','look','license']){
- for(let value of Array.from(new Set(rows.map(r=>r[k]))).sort()){
-  let o=el('option',value.replace('_',' '));o.value=value;$(k).append(o)
+const topics=/*TOPICS*/{}, filters=['topic','category','look','tier','license','inspect_mm'];
+const field=(r,k)=>k==='topic'?topics[r.category]:String(r[k]);
+function choices(k,items){
+ const counts=new Map(),select=$(k);
+ for(const r of items){const v=field(r,k);counts.set(v,(counts.get(v)||0)+1)}
+ select.length=1;
+ const values=[...counts.keys()];
+ if(k==='category'||k==='inspect_mm')values.sort((a,b)=>parseInt(a)-parseInt(b));
+ else if(k!=='topic')values.sort((a,b)=>counts.get(b)-counts.get(a));
+ for(const v of values){
+  const title=k==='inspect_mm'?v+' mm':v.replace('_',' ');
+  select.add(new Option(title+'  ('+counts.get(v)+')',v))
  }
 }
-function match(r,q){
+for(const k of filters)if(k!=='tier')choices(k,rows);
+function subcategories(){
+ const topic=$('topic').value;
+ choices('category',topic?rows.filter(r=>field(r,'topic')===topic):rows)
+}
+function match(r,q,raw){
  if(!q)return 1;
  if(/^\d+$/.test(q))return r.id===q.padStart(3,'0')?900:0;
  if(/商标|品牌|图标原包|公开分发|真实数据|实测|实验结果|\b(?:logo|brand|trademark|experimental results|real data)\b/.test(q))return 0;
  let ts=[r.name,...r.tags].map(norm);
- if(ts[0]===q)return 600;
- if(ts.includes(q))return 550;
+ if(ts[0]===q||ts[0]===raw)return 600;
+ if(ts.includes(q)||ts.includes(raw))return 550;
+ if(raw===topics[r.category]||raw===r.category.split('_').slice(1).join('_'))return 150;
  let scores=q.split(' ').map(t=>ts.includes(t)?4:[r.style,r.look].map(norm).includes(t)?2:
   /[\u4e00-\u9fff]/.test(t)?(t.length>=2&&ts.some(w=>w.includes(t))?3:0):ts.some(w=>w.split(' ').includes(t))?2:0);
  return Math.min(...scores)?Math.min(...scores)*65+scores.reduce((a,b)=>a+b):0
@@ -321,12 +372,13 @@ function select(id){
  $('compare').disabled=!pins.size;$('compare').textContent='并排比较 · '+pins.size
 }
 function update(){
- let raw=norm($('q').value),q=raw.replace(/\s*(图标|图示|图形|icon|symbol)$/,'').trim();
- let data=rows.filter(r=>['category','look','tier','license'].every(k=>!$(k).value||$(k).value===r[k])).map(r=>[r,raw&&!q?0:match(r,q)]).filter(p=>p[1]>0);
+ let raw=norm($('q').value),q=raw.replace(/(?:\s*(?:图标|图示|图形)|(?:^|\s)(?:icon|symbol))$/,'').trim();
+ let data=rows.filter(r=>filters.every(k=>!$(k).value||$(k).value===field(r,k))).map(r=>[r,raw&&!q?0:match(r,q,raw)]).filter(p=>p[1]>0);
  if(q)data.sort((a,b)=>b[1]-a[1]||a[0].name.length-b[0].name.length)
- let n=data.length,pages=Math.max(1,Math.ceil(n/size));page=Math.max(1,Math.min(pages,page));let first=(page-1)*size;
+ let n=data.length;pages=Math.max(1,Math.ceil(n/size));page=Math.max(1,Math.min(pages,page));let first=(page-1)*size;
  $('total').textContent=n+' 枚图形';$('slice').textContent=n?'显示 '+(first+1)+'–'+Math.min(first+size,n):'';$('empty').hidden=!!n;$('page').textContent=page+' / '+pages;
  $('prev').disabled=page===1;$('next').disabled=page===pages;
+ $('jumpForm').hidden=pages===1;$('pageNumber').value='';$('tip').hidden=true;
  let list=$('list');list.replaceChildren();
  for(let [r] of data.slice(first,first+size)){
   let yes=pins.has(r.id),card=el('div',null,yes?'card chosen':'card');card.id='c'+r.id;
@@ -338,17 +390,20 @@ function modal(title){$('title').textContent=title;$('body').replaceChildren();i
 function openItem(r){
  modal(r.id+'　'+r.name);
  let cols=el('div',null,'cols'),left=el('div'),view=el('div',null,'view'),bar=el('div',null,'row'),path=el('code',r.path,'path');view.append(image(r));
- let get=link('下载 SVG',r.path,'btn primary');get.download=r.id+'.svg';let copy=button('复制路径',async()=>{
+ let local=location.protocol==='file:',get=link(local?'打开 SVG':'下载 SVG',r.path,'btn primary');
+ if(local){get.target='_blank';get.rel='noopener noreferrer';get.title='在新标签页打开，可用另存为保存 SVG'}else get.download=r.id+'.svg';
+ let copy=button('复制路径',async()=>{
  try{await navigator.clipboard.writeText(r.path);copy.textContent='已复制'}catch(e){let sel=getSelection();sel.removeAllRanges();sel.selectAllChildren(path);copy.textContent='已选中，请手动复制'}
  });
  let choose=button(pins.has(r.id)?'取消选择':'加入比较',()=>{select(r.id);choose.textContent=pins.has(r.id)?'取消选择':pins.size===4?'已满四项':'加入比较'});
  bar.append(get,copy,choose);left.append(view,path,bar);
  let right=el('div'),dl=el('dl');
  function add(k,v){let dd=el('dd');if(typeof v==='string')dd.textContent=v;else dd.append(v);dl.append(el('dt',k),dd)}
- add('类别',r.category.replace('_',' ')+' · '+r.style);add('检索词',r.tags.join(' / '));add('用途',r.role);
+ add('主题',topics[r.category]);add('类别',r.category.replace('_',' ')+' · '+r.style);add('检索词',r.tags.filter(t=>norm(t)!==norm(r.name)).join(' / '));add('用途',r.role);
+ if(r.screen)add('屏幕区域','按 SVG 原始坐标，左上角 ('+r.screen.slice(0,2).join(', ')+')，宽 × 高 '+r.screen.slice(2).join(' × '));
  add('署名',r.author);let source=link(r.source+' ↗',r.url);source.target='_blank';source.rel='noreferrer noopener';add('原始来源',source);
  let legal=el('div',r.license+' ');for(let t of Object.keys(r.terms))legal.append(link(t.split('/').pop(),t),document.createTextNode(' '));add('许可文件',legal);
- add('变更',r.change);add('旧版试插',r.history||'新件另查');right.append(dl,el('p','小于 '+r.inspect_mm+' mm 建议放大核对。'+(r.risk||'复核灰度、细节和实际导出。'),'note'));
+ add('变更',r.change);add('试插记录',r.history||'新件另查');right.append(dl,el('p','小于 '+r.inspect_mm+' mm 建议放大核对。'+(r.risk||'复核灰度、细节和实际导出。'),'note'));
  if(r.near.length){let near=el('p','近似外观　','details');r.near.forEach(id=>near.append(button(id,()=>openItem(by.get(id)))));right.append(near)}
  cols.append(left,right);$('body').append(cols)
 }
@@ -362,16 +417,28 @@ function compare(){
 }
 $('compare').onclick=compare;$('close').onclick=()=>$('modal').close();
 $('gray').onclick=()=>{$('gray').setAttribute('aria-pressed',String(document.body.classList.toggle('gray')))};
-for(let k of ['q','category','look','tier','license'])$(k).oninput=()=>{page=1;update()};
-$('reset').onclick=()=>{for(let k of ['q','category','look','tier','license'])$(k).value='';page=1;update()};
-for(let [k,d] of [['prev',-1],['next',1]])$(k).onclick=()=>{page+=d;update();window.scrollTo(0,0)};
-document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('modal').open&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
+for(let k of ['q',...filters])$(k).oninput=()=>{if(k==='topic')subcategories();page=1;update()};
+$('reset').onclick=()=>{for(let k of ['q',...filters])$(k).value='';subcategories();page=1;update()};
+function goToPage(target){page=target;update();window.scrollTo(0,0)}
+$('prev').onclick=()=>goToPage(page-1);
+$('next').onclick=()=>goToPage(page+1);
+$('pageNumber').oninput=()=>{$('tip').hidden=true};
+$('jumpForm').onsubmit=e=>{
+ e.preventDefault();
+ const input=$('pageNumber'),text=input.value.normalize('NFKC').trim(),target=Number(text);
+ if(!/^\d+$/.test(text)||target<1||target>pages){
+  tip('请输入 1 到 '+pages+' 之间的整数页码');input.focus();input.select();return
+ }
+ input.blur();goToPage(target)
+};
+document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('modal').open&&e.target.tagName!=='INPUT'){e.preventDefault();$('q').focus()}});
 update();
 if(by.has(location.hash.slice(1)))openItem(by.get(location.hash.slice(1)))
 </script>
 </body></html>'''
     payload=json.dumps(rows,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
-    return src.replace('/*CATALOG*/[]',payload)
+    topics={r['category']:topic_for(r['category']) for r in rows}
+    return src.replace('/*TOPICS*/{}',json.dumps(topics)).replace('/*CATALOG*/[]',payload)
 
 def write(p,s):
     p.write_bytes(s.encode('utf8'))
@@ -380,7 +447,7 @@ def rebuild(root,rows):
     validate(root,rows,page=False)
     write(root/'catalog.json',json.dumps(rows,ensure_ascii=False,separators=(',',':'))+'\n')
     write(root/'index.html',render(rows))
-    write(root/'attribution.txt',credits(sorted(r['id'] for r in rows),root).replace('\r\n','\n'))
+    write(root/'attribution.txt',credits(sorted((r['id'] for r in rows),key=int),root).replace('\r\n','\n'))
 
 def snapshot(root,out,add=None,withdraw=(),reason=''):
     """Issue a fresh review snapshot. Never mutate or replace the source version."""
@@ -418,7 +485,7 @@ def snapshot(root,out,add=None,withdraw=(),reason=''):
     rebuild(out,rows)
     receipt=validate(out)
     changes=dict(parent=digest((root/'catalog.json').read_bytes()),current=digest((out/'catalog.json').read_bytes()),
-                 added=[r['id'] for r in incoming],withdrawn=sorted(cut),reason=reason,retired=sorted(retired))
+                 added=[r['id'] for r in incoming],withdrawn=sorted(cut,key=int),reason=reason,retired=sorted(retired,key=int))
     write(out/'changes.json',json.dumps(changes,ensure_ascii=False,indent=2))
     return {**receipt,**changes}
 
@@ -427,7 +494,7 @@ def cli():
     p.add_argument('--root', type=Path,default=ROOT)
     cmds=p.add_subparsers(dest='action',required=True)
     s=cmds.add_parser('search');s.add_argument('query');s.add_argument('--limit',type=int,default=5)
-    for k in ('category','style','tier','license','scope'):s.add_argument('--'+k)
+    for k in ('category','topic','style','tier','license','scope'):s.add_argument('--'+k)
     s.add_argument('--width-mm',type=float)
     s.add_argument('--variants',action='store_true')
     s=cmds.add_parser('show');s.add_argument('i')

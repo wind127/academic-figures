@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="111" height="136" viewBox="0 0 111 136">
+  <!-- 1400 | 青梨 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="lime" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#effc7f" />
+      <stop offset="50.0%" stop-color="#94d653" />
+      <stop offset="100.0%" stop-color="#4ea544" />
+    </linearGradient>
+    <linearGradient id="fern" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#98dc50" />
+      <stop offset="50.0%" stop-color="#43ae55" />
+      <stop offset="100.0%" stop-color="#147e57" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="55.5" cy="126" rx="48.8" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="55.5" cy="126" rx="42.9" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="55.5" cy="126" rx="35.6" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M54 36 Q60 19 47 7" fill="none" stroke="#7c4528" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M54 36 Q60 19 47 7" fill="none" stroke="#b5753d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53.0 20.0 C57.2 2.99 82.93 4.46 96.0 10.0 C89.29 20.14 71.26 32.24 53.0 20.0Z" fill="url(#fern)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53.0 20.0 Q69.75 14.07 96.0 10.0 C89.29 20.14 71.26 32.24 53.0 20.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M53.0 20.0 Q69.27 13.96 92.13 10.9" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M37 45 Q53 6 70 46 L76 59 C124 95 101 125 55 125 C9 126 -10 90 28 61Z" fill="url(#lime)" stroke="#567428" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 92 Q22 81 39 66" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <circle cx="71" cy="65" r="1.5" fill="#98854a" />
+  <circle cx="84" cy="76" r="1.5" fill="#98854a" />
+  <circle cx="66" cy="86" r="1.5" fill="#98854a" />
+  <circle cx="83" cy="95" r="1.5" fill="#98854a" />
+  <circle cx="46" cy="107" r="1.5" fill="#98854a" />
+  <circle cx="25" cy="106" r="1.5" fill="#98854a" />
+  <circle cx="75" cy="110" r="1.5" fill="#98854a" />
+</svg>

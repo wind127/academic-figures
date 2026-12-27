@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="108" viewBox="0 0 92 108" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 653 | 金色挂锁 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFF1A7" />
+      <stop offset="0.25" stop-color="#FFD560" />
+      <stop offset="0.59" stop-color="#F6B932" />
+      <stop offset="0.9" stop-color="#E99F21" />
+      <stop offset="1.0" stop-color="#FFCE55" />
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#AD620F" />
+      <stop offset="0.22" stop-color="#E79C1F" />
+      <stop offset="0.5" stop-color="#F7B32C" />
+      <stop offset="0.94" stop-color="#BD6E0E" />
+      <stop offset="1.0" stop-color="#9D590D" />
+    </linearGradient>
+    <linearGradient id="goldLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFBDD" stop-opacity="0.86" />
+      <stop offset="0.38" stop-color="#FFE372" stop-opacity="0.3" />
+      <stop offset="1" stop-color="#FFFBDA" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#697C91" />
+      <stop offset="0.1" stop-color="#E0EEFA" />
+      <stop offset="0.18" stop-color="#FFFFFF" />
+      <stop offset="0.38" stop-color="#A1B1C7" />
+      <stop offset="0.66" stop-color="#EDF6FE" />
+      <stop offset="0.9" stop-color="#879BB1" />
+      <stop offset="1.0" stop-color="#697E96" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="46" cy="101" rx="42" ry="5" fill="#19365A" opacity="0.05" />
+  <ellipse cx="46" cy="101" rx="35.7" ry="4.25" fill="#19365A" opacity="0.07" />
+  <ellipse cx="46" cy="101" rx="28.56" ry="3.4" fill="#19365A" opacity="0.09" />
+  <g id="lock" transform="translate(0 0) scale(1)">
+    <path d="M17 56V35C17 16 29 5 46 5S75 17 75 35V56H63V35C63 23 56 17 46 17S29 24 29 35V56Z" fill="url(#steel)" stroke="#536A84" stroke-width="2" />
+    <path d="M20 42V34C20 20 30 8 46 8 61 8 72 19 72 33" fill="none" stroke="#FFFFFF" stroke-width="2.3" opacity="0.86" />
+    <rect x="7" y="42" width="78" height="59" rx="10" fill="url(#goldEdge)" stroke="#8D561A" stroke-width="1.8" />
+    <rect x="8" y="42" width="76" height="54" rx="9" fill="url(#gold)" />
+    <path d="M11 68V51Q11 45 18 45H75Q79 45 80 49C61 50 42 66 11 68Z" fill="url(#goldLight)" />
+    <path d="M11 67V52Q11 45 19 45H73" fill="none" stroke="#FFFBE0" stroke-width="2.5" opacity="0.85" />
+    <path d="M14 93Q17 95 21 95H71Q79 95 80 89" fill="none" stroke="#FFE58D" stroke-width="1.5" opacity="0.8" />
+    <path d="M42 71A8.5 8.5 0 1 1 50 71L52 84Q52 85 50 85H42Q40 85 40 84Z" fill="#344159" stroke="#FFF2AE" stroke-width="2" />
+    <ellipse cx="46" cy="63" rx="6.3" ry="5.9" fill="#1D2A40" />
+  </g>
+</svg>

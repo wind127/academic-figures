@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="145" height="120" viewBox="0 0 145 120">
+  <!-- 1349 | 河口三角洲 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="marine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#6cecf7" />
+      <stop offset="50.0%" stop-color="#27bbce" />
+      <stop offset="100.0%" stop-color="#087ab3" />
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#cdf380" />
+      <stop offset="50.0%" stop-color="#70c665" />
+      <stop offset="100.0%" stop-color="#2d9255" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="72.5" cy="110" rx="63.8" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="72.5" cy="110" rx="56.1" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="72.5" cy="110" rx="46.6" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M9 21 H133 L138 93 L78 112 L6 96Z" fill="url(#marine)" stroke="#1d6186" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 21 L32 9 H131 L136 58 Q102 62 68 94 L51 78 L7 63Z" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64 11 L69 40 Q72 57 69 86" fill="none" stroke="#eee8ae" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M69 34 Q47 42 27 71" fill="none" stroke="#eee8ae" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 49 Q98 35 122 62" fill="none" stroke="#eee8ae" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M71 53 L90 79" fill="none" stroke="#eee8ae" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 60 L47 81" fill="none" stroke="#eee8ae" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64 11 L69 40 Q72 57 69 86" fill="none" stroke="#35cceb" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M69 34 Q47 42 27 71" fill="none" stroke="#35cceb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 49 Q98 35 122 62" fill="none" stroke="#35cceb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M71 53 L90 79" fill="none" stroke="#35cceb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 60 L47 81" fill="none" stroke="#35cceb" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 64 Q26 65 51 80 L70 84 L91 76 L115 60 L134 57 V91 L78 111 L7 95Z" fill="url(#marine)" />
+  <path d="M20 93 q5.0 -2 10.0 0 t10.0 0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M91 95 q5.0 -2 10.0 0 t10.0 0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M102 81 q5.0 -2 10.0 0 t10.0 0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <ellipse cx="22" cy="37" rx="7" ry="4" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="33" cy="29" rx="7" ry="4" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="105" cy="20" rx="7" ry="4" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="119" cy="30" rx="7" ry="4" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

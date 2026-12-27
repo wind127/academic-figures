@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="131" height="123" viewBox="0 0 131 123">
+  <!-- 1366 | 雷雨 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="lemon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff49c" />
+      <stop offset="50.0%" stop-color="#ffce44" />
+      <stop offset="100.0%" stop-color="#f09420" />
+    </linearGradient>
+    <linearGradient id="slate" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#adc3d7" />
+      <stop offset="50.0%" stop-color="#607787" />
+      <stop offset="100.0%" stop-color="#254464" />
+    </linearGradient>
+  </defs>
+  <path d="M27.21 62.37 C2.35 62.37 3.48 23.95 29.47 26.21 C37.38 0.22 78.06 2.48 83.71 23.95 C99.53 18.30 107.44 29.60 106.31 35.25 C128.91 38.64 125.52 62.37 105.18 62.37Z" fill="url(#slate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18.17 46.55 Q17.04 32.99 32.86 32.99 Q36.25 16.04 52.07 14.91" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M24 73 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24 91 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 73 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 91 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M94 73 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M94 91 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M111 73 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M111 91 l-7 13" fill="none" stroke="#228ad2" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72.1 46 L40 86.66 L59.26 86.66 L52.84 114.48 L89.22 69.54 L69.96 69.54Z" fill="url(#lemon)" stroke="#b46019" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

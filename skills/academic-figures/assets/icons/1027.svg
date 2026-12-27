@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="327" viewBox="-66 -49 302 327" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1027 | 羊角锤 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1027_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1027_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1027_amber" x1="0.1" y1="0" x2="0.43" y2="1">
+      <stop offset="0" stop-color="#fff7bb" />
+      <stop offset="0.33" stop-color="#ffd05f" />
+      <stop offset="0.67" stop-color="#f79817" />
+      <stop offset="1" stop-color="#e66812" />
+    </linearGradient>
+    <linearGradient id="h1027_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h1027_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="60" cy="220" rx="84" ry="13.44" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="60" cy="220" rx="80.64" ry="12.9" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="60" cy="220" rx="77.28" ry="12.36" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="60" cy="220" rx="73.92" ry="11.83" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="60" cy="220" rx="70.56" ry="11.29" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="60" cy="220" rx="67.2" ry="10.75" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="60" cy="220" rx="63.84" ry="10.21" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="60" cy="220" rx="60.48" ry="9.68" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="60" cy="220" rx="57.12" ry="9.14" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="60" cy="220" rx="53.76" ry="8.6" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="60" cy="220" rx="50.4" ry="8.06" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="60" cy="220" rx="47.04" ry="7.53" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="60" cy="220" rx="43.68" ry="6.99" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(129 29) rotate(27) scale(1)">
+    <rect x="-12" y="0" width="24" height="202" rx="1" fill="url(#h1027_cyl)" stroke="#203858" stroke-width="1.35" />
+    <rect x="-20" y="82" width="40" height="137" rx="38.36" fill="url(#h1027_amber)" stroke="#203858" stroke-width="1.35" />
+    <rect x="-14.8" y="125.84" width="28.8" height="49.32" rx="24.66" fill="url(#h1027_black)" stroke="#203858" stroke-width="1.35" />
+    <path d="M-10 86L-12 215" fill="none" stroke="#301e32" stroke-width="1.5" />
+    <path d="M-5 86L-7 215" fill="none" stroke="#301e32" stroke-width="1.5" />
+    <path d="M0 86L-2 215" fill="none" stroke="#301e32" stroke-width="1.5" />
+    <path d="M5 86L3 215" fill="none" stroke="#301e32" stroke-width="1.5" />
+    <path d="M-90 -25L25 -25L83 3L95 31L23 0L17 27H-27V11L-70 12L-78 20L-92 14Z" fill="url(#h1027_chrome)" stroke="#203858" stroke-width="1.4" />
+    <rect x="-95" y="-27" width="27" height="53" rx="4" fill="url(#h1027_cyl)" stroke="#203858" stroke-width="1.35" />
+    <path d="M52 5L91 25" fill="none" stroke="#203858" stroke-width="2" />
+    <circle cx="-2" cy="0" r="8" fill="url(#h1027_navyFace)" stroke="#203858" stroke-width="1.2" />
+  </g>
+</svg>

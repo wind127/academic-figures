@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="98" viewBox="0 0 152 98">
+  <!-- 1374 | 雨后彩虹 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+  </defs>
+  <path d="M17 69 A59 59 0 0 1 135 69" fill="none" stroke="#e35c61" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21 69 A55 55 0 0 1 131 69" fill="none" stroke="#f58b3b" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 69 A51 51 0 0 1 127 69" fill="none" stroke="#f4c744" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M29 69 A47 47 0 0 1 123 69" fill="none" stroke="#69ba60" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33 69 A43 43 0 0 1 119 69" fill="none" stroke="#31b4cd" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M37 69 A39 39 0 0 1 115 69" fill="none" stroke="#467ee5" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M41 69 A35 35 0 0 1 111 69" fill="none" stroke="#976ad0" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16.20 87.40 C3.00 87.40 3.60 67.00 17.40 68.20 C21.60 54.40 43.20 55.60 46.20 67.00 C54.60 64.00 58.80 70.00 58.20 73.00 C70.20 74.80 68.40 87.40 57.60 87.40Z" fill="url(#plate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M11.40 79.00 Q10.80 71.80 19.20 71.80 Q21.00 62.80 29.40 62.20" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M99.52 87.44 C87.20 87.44 87.76 68.40 100.64 69.52 C104.56 56.64 124.72 57.76 127.52 68.40 C135.36 65.60 139.28 71.20 138.72 74.00 C149.92 75.68 148.24 87.44 138.16 87.44Z" fill="url(#plate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M95.04 79.60 Q94.48 72.88 102.32 72.88 Q104.00 64.48 111.84 63.92" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+</svg>

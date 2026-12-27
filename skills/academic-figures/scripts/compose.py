@@ -64,7 +64,7 @@ def run(src,inp,width,allow=()):
   for i,(key,x,y,w,hh) in enumerate(res['used']):
    if key not in allow:raise ValueError('lookup first: '+str(key)[:15])
    s=s.replace('<!--aficon'+str(i)+'-->',library.embed(key,x,y,w,hh,'i'+str(i)))
-  res['credits']=library.credits(sorted(set(v[0] for v in res['used'])))
+  res['credits']=library.credits(sorted(set(v[0] for v in res['used']),key=int))
  final=xml.fromstring(s)
  ids=[e.attrib['id'] for e in final.iter() if 'id' in e.attrib]
  if len(set(ids))!=len(ids):raise ValueError('Nonunique IDs after attaching icons')

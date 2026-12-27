@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="197" viewBox="-1 -1.9 124 197">
+  <!-- 1223 | 牙种植体模型 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506D88" />
+      <stop offset="25%" stop-color="#B3CCDC" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#8195AA" />
+      <stop offset="100%" stop-color="#304F70" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="61" cy="186" rx="57" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="61" cy="186" rx="45.03" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M34 89H88L76 160Q60 196 46 160Z" fill="url(#metal)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M32 105l56 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 115l52 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M36 125l48 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M38 135l44 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M40 145l40 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M42 155l36 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M44 165l32 -9" fill="none" stroke="#476480" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="30" y="81" width="61" height="18" rx="4" fill="url(#rim)" stroke="#476480" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="43" y="54" width="35" height="30" rx="3" fill="url(#metal)" stroke="#476480" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M17 54Q-4 10 35 5Q56 2 65 10Q102 -4 111 26Q116 45 98 58L17 60Z" fill="url(#shell)" stroke="#476480" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M20 28Q25 11 42 13" fill="none" stroke="#FFFFFF" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="139" viewBox="0 0 153 139" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 818 | 层状薄膜 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+  </defs>
+  <path d="M7 100L94 122L146 101L146 109L94 130L7 108Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M7 100L94 122L146 101L60 79Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M11 100L94 120L141 101" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" />
+  <path d="M7 78L94 100L146 79L146 87L94 108L7 86Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M7 78L94 100L146 79L60 57Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M11 78L94 98L141 79" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" />
+  <path d="M7 56L94 78L146 57L146 65L94 86L7 64Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M7 56L94 78L146 57L60 35Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M11 56L94 76L141 57" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" />
+  <path d="M7 34L94 56L146 35L146 43L94 64L7 42Z" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M7 34L94 56L146 35L60 13Z" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M11 34L94 54L141 35" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8" />
+</svg>

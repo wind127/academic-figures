@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1544 | 圆头画笔 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCE97" />
+      <stop offset="0.3333" stop-color="#EF8545" />
+      <stop offset="0.6667" stop-color="#A64132" />
+      <stop offset="1.0" stop-color="#62254E" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(36 80 72)">
+    <path d="M70 96Q55 112 83 136Q95 111 84 96Z" fill="url(#bronze)" stroke="#243E5D" stroke-width="1.8" />
+    <path d="M73 94Q66 18 80 6Q92 16 85 94Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.8" />
+    <rect x="69" y="72" width="20" height="27" rx="3" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M71.6 78V75Q71.6 74.4 72 74.4H85" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  </g>
+</svg>

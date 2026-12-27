@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1520 | 有序归并 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+  </defs>
+  <rect x="14" y="11" width="49" height="45" rx="5" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M16.6 19V16Q16.6 13.4 19 13.4H57" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="28" cy="35" rx="7" ry="7" fill="url(#blue)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="49" cy="35" rx="7" ry="7" fill="url(#blue)" stroke="#243E5D" stroke-width="1.15" />
+  <path d="M38 57V76H80" fill="none" stroke="#243E5D" stroke-width="3" />
+  <rect x="96" y="11" width="49" height="45" rx="5" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M98.6 19V16Q98.6 13.4 101 13.4H139" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="110" cy="35" rx="7" ry="7" fill="url(#teal)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="131" cy="35" rx="7" ry="7" fill="url(#teal)" stroke="#243E5D" stroke-width="1.15" />
+  <path d="M120 57V76H80" fill="none" stroke="#243E5D" stroke-width="3" />
+  <path d="M80.00 76.00L80.00 88.00" fill="none" stroke="#2C6083" stroke-width="3" />
+  <path d="M80 96L74.88 88.0L85.12 88.0Z" fill="#2C6083" stroke="#2C6083" stroke-width="1" />
+  <rect x="22" y="98" width="28" height="30" rx="5" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M24.6 106V103Q24.6 100.4 27 100.4H44" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="51" y="98" width="28" height="30" rx="5" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M53.6 106V103Q53.6 100.4 56 100.4H73" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="80" y="98" width="28" height="30" rx="5" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M82.6 106V103Q82.6 100.4 85 100.4H102" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="109" y="98" width="28" height="30" rx="5" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M111.6 106V103Q111.6 100.4 114 100.4H131" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+</svg>

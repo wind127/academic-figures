@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1590 | 运动秒表 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="71" y="6" width="18" height="23" rx="3" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M73.6 12V9Q73.6 8.4 74 8.4H85" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <g transform="rotate(-43 80 72)">
+    <rect x="74" y="8" width="14" height="20" rx="3" fill="url(#ruby)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M76.6 14V11Q76.6 10.4 77 10.4H84" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  </g>
+  <ellipse cx="80" cy="76" rx="54" ry="54" fill="url(#blue)" stroke="#243E5D" stroke-width="1.4" />
+  <ellipse cx="80" cy="76" rx="45" ry="45" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.4" />
+  <path d="M121.00 76.00L114.00 76.00" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M118.99 88.67L116.14 87.74" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M113.17 100.10L110.74 98.34" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M104.10 109.17L102.34 106.74" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M92.67 114.99L91.74 112.14" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M80.00 117.00L80.00 110.00" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M67.33 114.99L68.26 112.14" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M55.90 109.17L57.66 106.74" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M46.83 100.10L49.26 98.34" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M41.01 88.67L43.86 87.74" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M39.00 76.00L46.00 76.00" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M41.01 63.33L43.86 64.26" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M46.83 51.90L49.26 53.66" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M55.90 42.83L57.66 45.26" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M67.33 37.01L68.26 39.86" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M80.00 35.00L80.00 42.00" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M92.67 37.01L91.74 39.86" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M104.10 42.83L102.34 45.26" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M113.17 51.90L110.74 53.66" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M118.99 63.33L116.14 64.26" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M80.00 76.00L99.11 58.42" fill="none" stroke="#E04A34" stroke-width="3" />
+  <path d="M105 53L102.58 62.19L95.64 54.65Z" fill="#E04A34" stroke="#E04A34" stroke-width="1" />
+  <path d="M80 76V47" fill="none" stroke="#243E5D" stroke-width="3" />
+  <ellipse cx="80" cy="76" rx="6" ry="6" fill="url(#steel)" stroke="#243E5D" stroke-width="1.3" />
+  <ellipse cx="78.4" cy="73.5" rx="2.4" ry="1.3" fill="#FFFFFF" opacity="0.74" />
+</svg>

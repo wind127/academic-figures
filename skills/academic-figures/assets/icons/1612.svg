@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1612 | 云端部署 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#7497BC" />
+      <stop offset="0.5" stop-color="#325577" />
+      <stop offset="1.0" stop-color="#152842" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <g transform="translate(80 60) scale(0.91)">
+    <path d="M-41 28C-74 28 -79 -21 -44 -23C-38 -60 14 -58 22 -34C39 -43 55 -26 50 -10C79 -6 76 29 51 28Z" fill="url(#sky)" stroke="#243E5D" stroke-width="1.8" />
+    <path d="M-54 -11Q-49 -18 -39 -17Q-32 -45 -10 -43" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.8" />
+  </g>
+  <path d="M80 28L51 63L68 63L68 106L92 106L92 63L109 63Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="33" y="112" width="94" height="14" rx="4" fill="url(#slate)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M35.6 119V116Q35.6 114.4 37 114.4H122" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+</svg>

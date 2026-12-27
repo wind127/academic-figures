@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="168" viewBox="0 0 222 168">
+  <!-- 871 | 带环行星 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(-20 110 84)">
+    <ellipse cx="110" cy="85" rx="108" ry="24" fill="url(#gold)" stroke="#885733" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cx="110" cy="85" rx="91" ry="17" fill="url(#casing)" stroke="#CA8141" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cx="110" cy="85" rx="65" ry="65" fill="url(#orange)" stroke="#A74D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M52 58Q113 72 168 58L172 69Q111 83 48 69Z" fill="#FFDB78" opacity="0.88" />
+    <path d="M56 50Q68 25 107 21Q140 20 157 43Q124 59 56 50Z" fill="#FFE1A2" opacity="0.6" />
+    <path d="M52 114Q111 128 169 111L165 119Q120 139 58 124Z" fill="#FFECA6" opacity="0.7" />
+    <path d="M98 149Q167 116 158 41Q195 92 153 133Q131 155 98 149Z" fill="#A34417" opacity="0.33" />
+    <path d="M2 85C2 116 218 116 218 85Q207 101 110 101Q13 101 2 85Z" fill="url(#gold)" stroke="#975B32" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M9 90Q29 104 111 105Q189 104 212 90" fill="none" stroke="#FFF8BF" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <path d="M194 130 q1.2600000000000002 7.92 7.47 9 q-6.209999999999999 1.08 -7.47 9 q-1.2600000000000002 -7.92 -7.47 -9 q6.209999999999999 -1.08 7.47 -9Z" fill="#70C9ED" />
+  <path d="M24 22 q1.6800000000000002 10.56 9.959999999999999 12 q-8.28 1.44 -9.959999999999999 12 q-1.6800000000000002 -10.56 -9.959999999999999 -12 q8.28 -1.44 9.959999999999999 -12Z" fill="#70C9ED" />
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="218" height="155" viewBox="0 0 218 155">
+  <!-- 876 | 返回舱再入 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="dial" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#70D7FF" />
+      <stop offset="33%" stop-color="#207FB1" />
+      <stop offset="66%" stop-color="#09345E" />
+      <stop offset="100%" stop-color="#429BC4" />
+    </linearGradient>
+  </defs>
+  <path d="M26 76L199 4Q154 57 103 110Z" fill="url(#orange)" stroke="#EB8320" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M25 91Q102 19 137 14Q101 43 91 92L211 52L84 144Z" fill="url(#gold)" stroke="#DF8125" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M24 100L165 29L96 99L176 68L54 139Z" fill="#FFF2AA" />
+  <g transform="rotate(48 64 98)">
+    <path d="M11 110Q19 76 41 60H86Q108 77 116 110Z" fill="url(#metal)" stroke="#476480" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="39" y="53" width="48" height="10" rx="3" fill="url(#bar)" stroke="#0E1D31" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M31 75H95L105 96H21Z" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="37" y="78" width="12" height="13" rx="1" fill="url(#dial)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="58" y="78" width="12" height="13" rx="1" fill="url(#dial)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="79" y="78" width="12" height="13" rx="1" fill="url(#dial)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M8 102Q62 119 118 102Q130 126 69 141Q3 131 8 102Z" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M7 111Q62 151 120 111Q102 146 60 146Q16 139 7 111Z" fill="url(#orange)" stroke="#BF481E" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

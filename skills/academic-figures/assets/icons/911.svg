@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="125" viewBox="0 0 149 125">
+  <!-- 911 | 广场喷泉 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f7fdff" />
+      <stop offset="33.33%" stop-color="#c5dced" />
+      <stop offset="66.67%" stop-color="#92b3d2" />
+      <stop offset="100.0%" stop-color="#7396bb" />
+    </linearGradient>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#aaf5ff" />
+      <stop offset="50.0%" stop-color="#49bdf2" />
+      <stop offset="100.0%" stop-color="#1a70d1" />
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#baf7ff" />
+      <stop offset="50.0%" stop-color="#6cdfee" />
+      <stop offset="100.0%" stop-color="#30c5e7" />
+    </linearGradient>
+    <linearGradient id="chrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#658ebb" />
+      <stop offset="16%" stop-color="#b0d1ee" />
+      <stop offset="32%" stop-color="#f8ffff" />
+      <stop offset="56%" stop-color="#d0e3f8" />
+      <stop offset="85%" stop-color="#8aaacb" />
+      <stop offset="100%" stop-color="#597c9e" />
+    </linearGradient>
+    <linearGradient id="pole" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#aecde1" />
+      <stop offset="33.33%" stop-color="#f3fdff" />
+      <stop offset="66.67%" stop-color="#a0bad4" />
+      <stop offset="100.0%" stop-color="#6886a6" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="74" cy="113" rx="69" ry="8" fill="#122e56" opacity="0.055" />
+  <ellipse cx="74" cy="113" rx="60.7" ry="7.0" fill="#122e56" opacity="0.08" />
+  <ellipse cx="74" cy="113" rx="50.4" ry="5.8" fill="#122e56" opacity="0.11" />
+  <path d="M7.0 92 v8 a67.0 14 0 0 0 134 0 v-8 Z" fill="url(#chrome)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="74" cy="92" rx="67.0" ry="14" fill="url(#plate)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="74" cy="92" rx="58" ry="9" fill="url(#water)" stroke="#388dc6" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M67.0 41 v52 a7.0 3 0 0 0 14 0 v-52 Z" fill="url(#pole)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="74" cy="41" rx="7.0" ry="3" fill="url(#plate)" stroke="#173e67" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35.0 67 q39.0 34.32 78 0Z" fill="url(#steel)" stroke="#36628b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="74" cy="67" rx="39.0" ry="5" fill="url(#water)" stroke="#36628b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.46 67 q-11 -4 -13 24" fill="none" stroke="#259ad0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40.46 67 q-11 -4 -13 24" fill="none" stroke="#a9ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M107.53999999999999 67 q11 -4 13 24" fill="none" stroke="#259ad0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M107.53999999999999 67 q11 -4 13 24" fill="none" stroke="#a9ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M51.5 40 q22.5 19.8 45 0Z" fill="url(#steel)" stroke="#36628b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="74" cy="40" rx="22.5" ry="5" fill="url(#water)" stroke="#36628b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M54.65 40 q-11 -4 -13 24" fill="none" stroke="#259ad0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M54.65 40 q-11 -4 -13 24" fill="none" stroke="#a9ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M93.35 40 q11 -4 13 24" fill="none" stroke="#259ad0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M93.35 40 q11 -4 13 24" fill="none" stroke="#a9ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74 36 V9" fill="none" stroke="#25a4dc" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74 36 V9" fill="none" stroke="#b7faff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 38 Q58 5 47 28" fill="none" stroke="#25a4dc" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 38 Q58 5 47 28" fill="none" stroke="#b7faff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M76 38 Q90 5 101 28" fill="none" stroke="#25a4dc" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M76 38 Q90 5 101 28" fill="none" stroke="#b7faff" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="74" cy="5" r="2.5" fill="url(#sky)" stroke="#2081c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="41" cy="34" r="2.5" fill="url(#sky)" stroke="#2081c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="107" cy="34" r="2.5" fill="url(#sky)" stroke="#2081c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="62" cy="12" r="2.5" fill="url(#sky)" stroke="#2081c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="86" cy="12" r="2.5" fill="url(#sky)" stroke="#2081c0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

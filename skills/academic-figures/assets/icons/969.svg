@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="211" height="143" viewBox="0 0 211 143">
+  <!-- 969 | 带穗学位帽 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="105.5" cy="138" rx="101.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="105.5" cy="138" rx="80.19" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M43 49H165V114Q107 149 43 114Z" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M45 98Q108 129 163 99V112Q108 146 45 112Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M5 46L105 4L205 46V52L105 96L5 52Z" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M5 46L105 4L205 46L105 89Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M13 46L105 7L189 42" fill="none" stroke="#A0DFFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 45L186 67V99" fill="none" stroke="#824717" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M106 45L186 67V99" fill="none" stroke="#FFC756" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="105" cy="45" rx="10" ry="6" fill="url(#gold)" stroke="#A86C24" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 98Q188 92 193 98L199 130Q188 137 174 130Z" fill="url(#gold)" stroke="#9E5C1E" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M180 105v24" fill="none" stroke="#D38031" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M186 105v24" fill="none" stroke="#D38031" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M192 105v24" fill="none" stroke="#D38031" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="186" cy="97" rx="8" ry="8" fill="url(#orange)" stroke="#A6582B" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

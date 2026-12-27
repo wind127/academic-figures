@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135.3" height="174.1" viewBox="-0.4 -0.4 135.3 174.1">
+  <!-- 1171 | 闪存存储卡 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9996" />
+      <stop offset="50%" stop-color="#EF5867" />
+      <stop offset="100%" stop-color="#B22347" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="67" cy="165" rx="63" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="67" cy="165" rx="49.77" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M6 13Q6 5 15 5H99L127 33V154Q127 161 119 161H15Q6 161 6 152V74H13V52H6Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="27" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="37" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="47" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="57" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="67" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="77" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="87" y="9" width="7" height="29" rx="2.73" fill="url(#gold)" />
+  <rect x="8" y="54" width="9" height="14" rx="2" fill="url(#orange)" stroke="#476480" stroke-width="0.65" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="18" y="48" width="100" height="98" rx="6" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M20 99.94V54.68q0 -4.68 4.68 -4.68h85.64" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="22" y="52" width="92" height="30" rx="4" fill="url(#red)" />
+  <rect x="30" y="97" width="73" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="30" y="107" width="73" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="30" y="117" width="47.45" height="2.7" rx="1.35" fill="#476480" />
+</svg>

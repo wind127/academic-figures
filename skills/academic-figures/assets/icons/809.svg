@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="166" height="120" viewBox="0 0 166 120" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 809 | 分束立方体 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#639ABF" stop-opacity=".7" />
+      <stop offset=".21" stop-color="#FFFFFF" stop-opacity=".86" />
+      <stop offset=".45" stop-color="#B5E6FF" stop-opacity=".3" />
+      <stop offset=".9" stop-color="#51A3D1" stop-opacity=".5" />
+      <stop offset="1" stop-color="#3473A5" stop-opacity=".7" />
+    </linearGradient>
+  </defs>
+  <path d="M80 35.6L120 54L120 94L80 112.4L40 94L40 54Z" fill="url(#sky)" stroke="#243E5D" stroke-width="1.1" />
+  <path d="M40 54L80 72.4L120 54L80 35.6Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.1" />
+  <path d="M80 72.4L120 54L120 94L80 112.4Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.1" />
+  <path d="M40 54L80 36L120 94L80 112Z" fill="url(#glass)" stroke="#24638F" stroke-width="1.4" />
+  <path d="M6 71H80H156M80 71V6" fill="none" stroke="#F19336" stroke-width="4" />
+  <path d="M6 71H80H156M80 71V6" fill="none" stroke="#FFFFFF" stroke-width="1.2" />
+  <path d="M160 71l-12 -7v14ZM80 3l-7 12h14Z" fill="#ED7028" />
+  <rect x="5" y="61" width="28" height="20" rx="4" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M7.6 68V65Q7.6 63.4 9 63.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M27 64v13" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.85" />
+</svg>

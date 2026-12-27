@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1551 | 绘图工具筒 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFDB99" />
+      <stop offset="0.5" stop-color="#C97D3B" />
+      <stop offset="1.0" stop-color="#83431F" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M25 82H135L117 123H43Z" fill="url(#wood)" stroke="#243E5D" stroke-width="1.8" />
+  <g transform="rotate(-20 58 87)">
+    <rect x="52" y="34" width="12" height="52" rx="1" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M54.6 38V35Q54.6 36.4 53 36.4H62" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M52 34L58 16L64 34Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+  </g>
+  <g transform="rotate(0 79 87)">
+    <rect x="73" y="28" width="12" height="52" rx="1" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M75.6 32V29Q75.6 30.4 74 30.4H83" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M73 28L79 10L85 28Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+  </g>
+  <g transform="rotate(18 99 87)">
+    <rect x="93" y="38" width="12" height="52" rx="1" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M95.6 42V39Q95.6 40.4 94 40.4H103" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M93 38L99 20L105 38Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+  </g>
+  <rect x="24" y="76" width="112" height="17" rx="3" fill="url(#orange)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M26.6 82V79Q26.6 78.4 27 78.4H132" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M53 100l3 17" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.65" />
+  <path d="M76 100l3 17" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.65" />
+  <path d="M99 100l3 17" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.65" />
+</svg>

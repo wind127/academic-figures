@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1485 | 长旋转椭球 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="124" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="124" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="124" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <g transform="rotate(-16 80 72)">
+    <path d="M12 69C12 11 146 11 148 69C148 127 12 127 12 69Z" fill="url(#green)" stroke="#243E5D" stroke-width="1.8" />
+    <ellipse cx="80" cy="69" rx="27" ry="43" fill="none" stroke="#FFFFFF" stroke-width="1.7" opacity="0.8" />
+    <ellipse cx="80" cy="69" rx="67" ry="18" fill="none" stroke="#DBF6FF" stroke-width="2" opacity="0.8" />
+    <path d="M37 48Q53 34 96 35" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.65" />
+  </g>
+</svg>

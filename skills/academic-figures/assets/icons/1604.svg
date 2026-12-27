@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1604 | 源代码编辑器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#7497BC" />
+      <stop offset="0.5" stop-color="#325577" />
+      <stop offset="1.0" stop-color="#152842" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="13" y="16" width="133" height="106" rx="5" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M15.6 24V21Q15.6 18.4 18 18.4H140" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="13" y="16" width="133" height="14" rx="3" fill="url(#slate)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M15.6 22V19Q15.6 18.4 16 18.4H142" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="21" cy="23" rx="2.4" ry="2.4" fill="url(#ruby)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="29" cy="23" rx="2.4" ry="2.4" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="37" cy="23" rx="2.4" ry="2.4" fill="url(#green)" stroke="#243E5D" stroke-width="1.15" />
+  <g transform="translate(80 73) scale(1)">
+    <path d="M-16 -13L-31 0L-16 13M16 -13L31 0L16 13" fill="none" stroke="url(#blue)" stroke-width="6" />
+    <path d="M7 -21L-6 21" fill="none" stroke="url(#orange)" stroke-width="5" />
+  </g>
+  <path d="M30 107H61M75 107H111" fill="none" stroke="#21AEB4" stroke-width="3" />
+</svg>

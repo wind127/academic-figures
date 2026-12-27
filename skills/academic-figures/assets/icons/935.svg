@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="131" viewBox="0 0 120 131">
+  <!-- 935 | 阔叶与叶脉 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+  </defs>
+  <path d="M9 123 Q26 103 39 91" fill="none" stroke="#275b38" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 123 Q26 103 39 91" fill="none" stroke="#78b542" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25.0 105.0 C-7.54 45.36 62.29 11.29 110.0 9.0 C118.61 50.87 103.09 115.91 25.0 105.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25.0 105.0 Q52.94 61.23 110.0 9.0 C118.61 50.87 103.09 115.91 25.0 105.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M25.0 105.0 Q51.41 61.59 102.35 17.64" fill="none" stroke="#e0fda1" stroke-width="3.42" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M33.27 90.23 Q30.78 79.46 32.61 65.66" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M33.27 90.23 Q49.65 96.17 63.13 92.68" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M44.24 77.84 Q41.75 67.07 45.84 55.28" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M44.24 77.84 Q60.62 83.78 71.83 78.29" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M55.21 65.45 Q52.72 54.69 59.07 44.89" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M55.21 65.45 Q71.59 71.39 80.54 63.91" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M66.18 53.07 Q63.69 42.3 72.29 34.51" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M66.18 53.07 Q82.55 59.0 89.25 49.52" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M77.14 40.68 Q74.66 29.91 85.52 24.12" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M77.14 40.68 Q93.52 46.62 97.96 35.13" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M88.11 28.29 Q85.62 17.52 98.75 13.73" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M88.11 28.29 Q104.49 34.23 106.66 20.74" fill="none" stroke="#e6ffa1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+</svg>

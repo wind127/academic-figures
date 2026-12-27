@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="181.4" viewBox="-0.5 0 147 181.4">
+  <!-- 1213 | 弹簧握力器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="73" cy="173" rx="69" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="73" cy="173" rx="54.51" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M25 155L68 27L124 156" fill="none" stroke="#0E1D31" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M25 155L68 27L124 156" fill="none" stroke="#476480" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M25 155L68 27L124 156" fill="none" stroke="#AAC1D7" stroke-width="1.74" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <ellipse cx="68" cy="34" rx="24" ry="24" fill="url(#bar)" stroke="#AAC1D7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="72" cy="34" rx="24" ry="24" fill="url(#bar)" stroke="#AAC1D7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="76" cy="34" rx="24" ry="24" fill="url(#bar)" stroke="#AAC1D7" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="76" cy="34" rx="12" ry="12" fill="url(#satin)" stroke="#0E1D31" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="rotate(19 37 115)">
+    <rect x="22" y="68" width="30" height="100" rx="10" fill="url(#azure)" stroke="#16477A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M24 121.0V77.8q0 -7.800000000000001 7.800000000000001 -7.800000000000001h9.399999999999999" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+    <rect x="25" y="90" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="25" y="100" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="25" y="110" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="25" y="120" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="25" y="130" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="25" y="140" width="24" height="4" rx="1.56" fill="#0E1D31" />
+  </g>
+  <g transform="rotate(-24 107 115)">
+    <rect x="92" y="68" width="30" height="100" rx="10" fill="url(#teal)" stroke="#16477A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M94 121.0V77.8q0 -7.800000000000001 7.800000000000001 -7.800000000000001h9.399999999999999" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+    <rect x="95" y="90" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="95" y="100" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="95" y="110" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="95" y="120" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="95" y="130" width="24" height="4" rx="1.56" fill="#0E1D31" />
+    <rect x="95" y="140" width="24" height="4" rx="1.56" fill="#0E1D31" />
+  </g>
+</svg>

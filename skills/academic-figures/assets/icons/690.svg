@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="287" height="140" viewBox="-4 -18 287 140" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 690 | 轴向色环电阻 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h690_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+    <linearGradient id="h690_shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a77949" />
+      <stop offset="0.25" stop-color="#fbe8b1" />
+      <stop offset="0.5" stop-color="#fff4d3" />
+      <stop offset="0.75" stop-color="#e1b582" />
+      <stop offset="1" stop-color="#9d6e38" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="138" cy="91" rx="132" ry="18" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="138" cy="91" rx="126.72" ry="17.28" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="138" cy="91" rx="121.44" ry="16.56" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="138" cy="91" rx="116.16" ry="15.84" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="138" cy="91" rx="110.88" ry="15.12" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="138" cy="91" rx="105.6" ry="14.4" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="138" cy="91" rx="100.32" ry="13.68" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="138" cy="91" rx="95.04" ry="12.96" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="138" cy="91" rx="89.76" ry="12.24" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="138" cy="91" rx="84.48" ry="11.52" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="138" cy="91" rx="79.2" ry="10.8" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="138" cy="91" rx="73.92" ry="10.08" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="138" cy="91" rx="68.64" ry="9.36" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(8 16) rotate(15) scale(1)">
+    <rect x="0" y="-4" width="272" height="8" rx="3" fill="url(#h690_lead)" stroke="#203858" stroke-width="1.2" />
+    <path d="M55 0Q55 -32 69 -32H91Q100 -32 109 -24H166Q176 -32 184 -32H203C222 -32 222 32 203 32H184Q176 32 166 24H109Q100 32 91 32H69Q55 32 55 0Z" fill="url(#h690_shell)" stroke="#203858" stroke-width="1.6" />
+    <path d="M80 -32q-11 32 0 64h11q-10 -32 0 -64Z" fill="#92441e" stroke="#203858" stroke-width="0.45" />
+    <path d="M113 -24q-11 24 0 48h11q-10 -24 0 -48Z" fill="#262638" stroke="#203858" stroke-width="0.45" />
+    <path d="M139 -24q-11 24 0 48h11q-10 -24 0 -48Z" fill="#db2734" stroke="#203858" stroke-width="0.45" />
+    <path d="M192 -32q-11 32 0 64h11q-10 -32 0 -64Z" fill="#ba8b20" stroke="#203858" stroke-width="0.45" />
+    <path d="M67 -16H94L108 -11H166L181 -16H207" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.46" />
+  </g>
+</svg>

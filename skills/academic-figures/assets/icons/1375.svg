@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="105" viewBox="0 0 146 105">
+  <!-- 1375 | 透镜状荚状云 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="73.0" cy="95" rx="64.2" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="73.0" cy="95" rx="56.5" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="73.0" cy="95" rx="46.9" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M7 92 L42 49 L68 67 L91 42 L138 92Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 62 L42 49 L60 62 L44 58Z" fill="url(#plate)" />
+  <ellipse cx="71" cy="40" rx="54" ry="12" fill="url(#mist)" stroke="#1d6186" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="75" cy="27" rx="62" ry="14" fill="url(#mist)" stroke="#1d6186" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="67" cy="14" rx="37" ry="8" fill="url(#mist)" stroke="#1d6186" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 27 Q75 8 124 25" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+</svg>

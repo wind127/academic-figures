@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1508 | 后进先出栈 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M38 111L56 100L126 100L108 111Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M108 111L126 100L126 117L108 128Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="38" y="111" width="70" height="17" rx="1.6" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M40.6 115.6V112.6Q40.6 113.4 39.6 113.4H105.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M38 90L56 79L126 79L108 90Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M108 90L126 79L126 96L108 107Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="38" y="90" width="70" height="17" rx="1.6" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M40.6 94.6V91.6Q40.6 92.4 39.6 92.4H105.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M38 69L56 58L126 58L108 69Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M108 69L126 58L126 75L108 86Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="38" y="69" width="70" height="17" rx="1.6" fill="url(#orange)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M40.6 73.6V70.6Q40.6 71.4 39.6 71.4H105.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M38 48L56 37L126 37L108 48Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M108 48L126 37L126 54L108 65Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="38" y="48" width="70" height="17" rx="1.6" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M40.6 52.6V49.6Q40.6 50.4 39.6 50.4H105.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M51.00 8.00L51.00 22.00" fill="none" stroke="#2C6083" stroke-width="3" />
+  <path d="M51 30L45.88 22.0L56.12 22.0Z" fill="#2C6083" stroke="#2C6083" stroke-width="1" />
+  <path d="M97.00 30.00L97.00 15.00" fill="none" stroke="#DD671B" stroke-width="3" />
+  <path d="M97 7L102.12 15.0L91.88 15.0Z" fill="#DD671B" stroke="#DD671B" stroke-width="1" />
+</svg>

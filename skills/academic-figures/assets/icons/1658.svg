@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1658 | 样本分类标签 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="citrus" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFCB3" />
+      <stop offset="0.3333" stop-color="#FFC746" />
+      <stop offset="0.6667" stop-color="#F58512" />
+      <stop offset="1.0" stop-color="#C6560F" />
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#BAF4FF" />
+      <stop offset="0.3333" stop-color="#42C8F6" />
+      <stop offset="0.6667" stop-color="#1A84DF" />
+      <stop offset="1.0" stop-color="#1553A1" />
+    </linearGradient>
+    <linearGradient id="pearl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#7D8EA3" />
+      <stop offset="0.2" stop-color="#E6F1F8" />
+      <stop offset="0.4" stop-color="#FFFFFF" />
+      <stop offset="0.6" stop-color="#A9C2D8" />
+      <stop offset="0.8" stop-color="#9BAEC5" />
+      <stop offset="1.0" stop-color="#455876" />
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#56728D" />
+      <stop offset="0.2" stop-color="#EBF5FB" />
+      <stop offset="0.4" stop-color="#FFFFFF" />
+      <stop offset="0.6" stop-color="#A2B9CE" />
+      <stop offset="0.8" stop-color="#52789B" />
+      <stop offset="1.0" stop-color="#A3BCCF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="78" cy="130" rx="66" ry="7" fill="#19365A" opacity="0.05" />
+  <ellipse cx="78" cy="130" rx="56.1" ry="5.95" fill="#19365A" opacity="0.07" />
+  <ellipse cx="78" cy="130" rx="44.88" ry="4.76" fill="#19365A" opacity="0.09" />
+  <g id="lower" transform="translate(9 6) rotate(13 118 35)">
+    <path d="M99 18H121L139 35V101L134 106H86L81 101V35Z" fill="url(#ocean)" stroke="#164877" stroke-width="1.8" />
+    <path d="M85 38L101 22H119L135 37V99L132 102H88L85 99Z" fill="none" stroke="#C0F6FF" stroke-width="1.6" />
+    <ellipse cx="110" cy="35" rx="8" ry="8" fill="url(#pearl)" stroke="#243E5D" stroke-width="1.5" />
+    <ellipse cx="110" cy="35" rx="4.6" ry="4.6" fill="#255998" stroke="#243E5D" stroke-width="1" />
+    <path d="M95 59H124" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.86" />
+    <path d="M95 69H124" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.86" />
+    <path d="M95 79H124" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.86" />
+  </g>
+  <path d="M12 82L74 20Q76 18 80 18H112Q117 18 117 23L117 55Q117 60 114 63L53 124Q48 129 43 124L12 93Q7 88 12 82Z" fill="#C55D19" stroke="#953D16" stroke-width="1.8" />
+  <path d="M12 79L74 17Q76 15 80 15H112Q117 15 117 20L117 52Q117 57 114 60L53 121Q48 126 43 121L12 90Q7 85 12 79Z" fill="url(#citrus)" stroke="#A3531B" stroke-width="1.6" />
+  <path d="M13 85Q13 82 17 79L77 19Q80 18 85 18H111" fill="none" stroke="#FFFFFF" stroke-width="1.8" opacity="0.82" />
+  <path d="M18 84L78 24Q80 22 83 22H110V52L48 115Z" fill="none" stroke="#FFF3AE" stroke-width="1.6" opacity="0.96" />
+  <ellipse cx="94" cy="38" rx="10" ry="10" fill="url(#metal)" stroke="#985020" stroke-width="1.4" />
+  <ellipse cx="94" cy="38" rx="5.8" ry="5.8" fill="#784021" stroke="#FCE3B3" stroke-width="1" />
+  <path d="M94 39C108 -3 151 2 145 24Q142 37 118 39" fill="none" stroke="#243E5D" stroke-width="5.5" />
+  <path d="M94 39C108 -3 151 2 145 24Q142 37 118 39" fill="none" stroke="url(#pearl)" stroke-width="3.5" />
+  <g id="code" transform="translate(30 79) rotate(-45)">
+    <rect x="0" y="0" width="3" height="23" rx="0.6" fill="#623319" />
+    <rect x="6" y="0" width="1.5" height="23" rx="0.6" fill="#623319" />
+    <rect x="10" y="0" width="4" height="23" rx="0.6" fill="#623319" />
+    <rect x="17" y="0" width="2" height="23" rx="0.6" fill="#623319" />
+    <rect x="22" y="0" width="1" height="23" rx="0.6" fill="#623319" />
+    <rect x="26" y="0" width="4" height="23" rx="0.6" fill="#623319" />
+    <rect x="33" y="0" width="1.7" height="23" rx="0.6" fill="#623319" />
+    <rect x="37" y="0" width="2" height="23" rx="0.6" fill="#623319" />
+  </g>
+</svg>

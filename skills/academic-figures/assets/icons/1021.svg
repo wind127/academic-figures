@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297" height="201" viewBox="-34 -17 297 201" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1021 | 两用扳手 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1021_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1021_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1021_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="132" cy="153" rx="96" ry="15.36" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="153" rx="92.16" ry="14.75" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="153" rx="88.32" ry="14.13" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="153" rx="84.48" ry="13.52" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="153" rx="80.64" ry="12.9" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="153" rx="76.8" ry="12.29" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="153" rx="72.96" ry="11.67" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="153" rx="69.12" ry="11.06" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="153" rx="65.28" ry="10.44" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="153" rx="61.44" ry="9.83" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="153" rx="57.6" ry="9.22" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="153" rx="53.76" ry="8.6" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="153" rx="49.92" ry="7.99" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(10 136) rotate(-26) scale(1)">
+    <path d="M12 -21L191 -14Q204 -48 252 -26L217 -11L222 12L255 7Q233 43 193 15L12 21Z" fill="url(#h1021_lead)" stroke="#203858" stroke-width="1.4" />
+    <rect x="39" y="-5" width="145" height="10" rx="5" fill="url(#h1021_chrome)" stroke="#455879" stroke-width="1.35" />
+    <circle cx="11" cy="0" r="31" fill="url(#h1021_chrome)" stroke="#203858" stroke-width="1.2" />
+    <path d="M29.13,-1.5Q30,0 29.13,1.5L21.37,14.95Q20.5,16.45 19,16.45L3,16.45Q1.5,16.45 0.63,14.95L-7.13,1.5Q-8,0 -7.13,-1.5L0.63,-14.95Q1.5,-16.45 3,-16.45L19,-16.45Q20.5,-16.45 21.37,-14.95Z" fill="url(#h1021_well)" stroke="#203858" stroke-width="1.4" />
+    <path d="M35 -14L186 -10" fill="none" stroke="#deeaf9" stroke-width="2" />
+  </g>
+</svg>

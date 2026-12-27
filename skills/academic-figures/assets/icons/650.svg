@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="119" viewBox="0 0 138 119">
+  <!-- 650 | 叠层存储阵列 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="lid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f0f7ff" />
+      <stop offset="50.0%" stop-color="#b8dcfb" />
+      <stop offset="100.0%" stop-color="#819cce" />
+    </linearGradient>
+    <linearGradient id="chassis" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#dbe9fa" />
+      <stop offset="50.0%" stop-color="#8eb8df" />
+      <stop offset="100.0%" stop-color="#6685af" />
+    </linearGradient>
+    <linearGradient id="side" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#9cbde1" />
+      <stop offset="50.0%" stop-color="#637ea8" />
+      <stop offset="100.0%" stop-color="#475d8d" />
+    </linearGradient>
+    <linearGradient id="slot" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#0d2445" />
+      <stop offset="50.0%" stop-color="#214577" />
+      <stop offset="100.0%" stop-color="#182955" />
+    </linearGradient>
+    <linearGradient id="button" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#8ffff7" />
+      <stop offset="100.0%" stop-color="#2ac4e2" />
+    </linearGradient>
+    <linearGradient id="inset" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#1c5f92" />
+      <stop offset="100.0%" stop-color="#2a3e76" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="69" cy="108" rx="66" ry="9" fill="#122e56" opacity="0.055" />
+  <ellipse cx="69" cy="108" rx="58.1" ry="7.9" fill="#122e56" opacity="0.08" />
+  <ellipse cx="69" cy="108" rx="48.2" ry="6.6" fill="#122e56" opacity="0.11" />
+  <path d="M10 77 L30 58 H130 V89 L112 103 H11Z" fill="#273d67" stroke="#1a3459" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10 47 L30 28 H130 V59 L112 73 H11Z" fill="#273d67" stroke="#1a3459" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6 28 L29 6 Q31 4 37 4 H123 Q132 4 132 11 L110 30Z" fill="url(#lid)" stroke="#2c527f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 26 L35 9 H122 L105 26Z" fill="#c3dbef" stroke="#87aacf" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M48 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M57 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M59 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M66 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M68 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M75 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M77 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M84 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M86 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M93 13 l-8 9" fill="none" stroke="#7ea3c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M95 13 l-8 9" fill="none" stroke="#f0faff" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M112 84 L132 65 V85 Q132 89 129 92 L112 106Z" fill="url(#side)" stroke="#203b65" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="5" y="82" width="110" height="26" rx="5" fill="url(#chassis)" stroke="#253f6b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10 85 H109" fill="none" stroke="#ebfbff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="12" y="87" width="82" height="16" rx="3" fill="url(#slot)" stroke="#243b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16 90 H89" fill="none" stroke="#6692b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M55 93 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="75" y="93" width="13" height="5" rx="2" fill="#41f0d3" />
+  <circle cx="104" cy="95" r="5.6" fill="url(#inset)" stroke="#deefff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="104" cy="95" r="2.9" fill="url(#button)" />
+  <path d="M120 83 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 87 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 91 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M112 56 L132 37 V57 Q132 61 129 64 L112 78Z" fill="url(#side)" stroke="#203b65" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="5" y="54" width="110" height="26" rx="5" fill="url(#chassis)" stroke="#253f6b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10 57 H109" fill="none" stroke="#ebfbff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="12" y="59" width="82" height="16" rx="3" fill="url(#slot)" stroke="#243b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16 62 H89" fill="none" stroke="#6692b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M55 65 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="75" y="65" width="13" height="5" rx="2" fill="#68c9ff" />
+  <circle cx="104" cy="67" r="5.6" fill="url(#inset)" stroke="#deefff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="104" cy="67" r="2.9" fill="url(#button)" />
+  <path d="M120 55 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 59 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 63 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M112 28 L132 9 V29 Q132 33 129 36 L112 50Z" fill="url(#side)" stroke="#203b65" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="5" y="26" width="110" height="26" rx="5" fill="url(#chassis)" stroke="#253f6b" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M10 29 H109" fill="none" stroke="#ebfbff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="12" y="31" width="82" height="16" rx="3" fill="url(#slot)" stroke="#243b63" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16 34 H89" fill="none" stroke="#6692b7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M25 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M35 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M45 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M50 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M55 37 v6" fill="none" stroke="#7799c1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="75" y="37" width="13" height="5" rx="2" fill="#41f0d3" />
+  <circle cx="104" cy="39" r="5.6" fill="url(#inset)" stroke="#deefff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="104" cy="39" r="2.9" fill="url(#button)" />
+  <path d="M120 27 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 31 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M120 35 l8 -7" fill="none" stroke="#315580" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

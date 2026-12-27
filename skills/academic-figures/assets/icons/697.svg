@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="206" viewBox="-9 -4 244 206" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 697 | 铁芯变压器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h697_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h697_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h697_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h697_navyTop" x1="0" y1="0.45" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#6c8db0" />
+      <stop offset="0.33" stop-color="#94b1d1" />
+      <stop offset="0.67" stop-color="#516d95" />
+      <stop offset="1" stop-color="#324b6e" />
+    </linearGradient>
+    <linearGradient id="h697_navySide" x1="0" y1="0" x2="0.34" y2="1">
+      <stop offset="0" stop-color="#506d92" />
+      <stop offset="0.5" stop-color="#2c4267" />
+      <stop offset="1" stop-color="#172542" />
+    </linearGradient>
+    <linearGradient id="h697_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h697_copper" x1="0" y1="0" x2="0.9" y2="0.6">
+      <stop offset="0" stop-color="#9d370b" />
+      <stop offset="0.25" stop-color="#fc863c" />
+      <stop offset="0.5" stop-color="#ffd08d" />
+      <stop offset="0.75" stop-color="#d96b2c" />
+      <stop offset="1" stop-color="#8b310f" />
+    </linearGradient>
+    <linearGradient id="h697_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+    <linearGradient id="h697_green" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#9df1c7" />
+      <stop offset="0.33" stop-color="#30b79a" />
+      <stop offset="0.67" stop-color="#087368" />
+      <stop offset="1" stop-color="#075269" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(66 75) rotate(0) scale(1)">
+    <path d="M-12,119.18Q0,125.3 12,121.46L159,74.42Q171,70.58 159,64.46L105,36.92Q93,30.8 81,34.64L-66,81.68Q-78,85.52 -66,91.64Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,117.85Q0,123.97 12,120.13L155.8,74.12Q167.8,70.28 155.8,64.16L105,38.25Q93,32.13 81,35.97L-62.8,81.98Q-74.8,85.82 -62.8,91.94Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,116.52Q0,122.64 12,118.8L152.6,73.81Q164.6,69.97 152.6,63.85L105,39.58Q93,33.46 81,37.3L-59.6,82.29Q-71.6,86.13 -59.6,92.25Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,115.2Q0,121.32 12,117.48L149.4,73.51Q161.4,69.67 149.4,63.55L105,40.9Q93,34.78 81,38.62L-56.4,82.59Q-68.4,86.43 -56.4,92.55Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,113.87Q0,119.99 12,116.15L146.2,73.2Q158.2,69.36 146.2,63.24L105,42.23Q93,36.11 81,39.95L-53.2,82.9Q-65.2,86.74 -53.2,92.86Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,112.54Q0,118.66 12,114.82L143,72.9Q155,69.06 143,62.94L105,43.56Q93,37.44 81,41.28L-50,83.2Q-62,87.04 -50,93.16Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,111.21Q0,117.33 12,113.49L139.8,72.6Q151.8,68.76 139.8,62.64L105,44.89Q93,38.77 81,42.61L-46.8,83.5Q-58.8,87.34 -46.8,93.46Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,109.88Q0,116 12,112.16L136.6,72.29Q148.6,68.45 136.6,62.33L105,46.22Q93,40.1 81,43.94L-43.6,83.81Q-55.6,87.65 -43.6,93.77Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,108.56Q0,114.68 12,110.84L133.4,71.99Q145.4,68.15 133.4,62.03L105,47.54Q93,41.42 81,45.26L-40.4,84.11Q-52.4,87.95 -40.4,94.07Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,107.23Q0,113.35 12,109.51L130.2,71.68Q142.2,67.84 130.2,61.72L105,48.87Q93,42.75 81,46.59L-37.2,84.42Q-49.2,88.26 -37.2,94.38Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(61 76) rotate(0) scale(1)">
+    <path d="M-48,90.52Q-51,88.99 -51,85.99L-51,-23.01Q-51,-26.01 -48,-26.97L107,-76.57Q110,-77.53 113,-76L158,-53.05Q161,-51.52 161,-48.52L161,60.48Q161,63.48 158,64.44L3,114.04Q0,115 -3,113.47Z" fill="url(#h697_navySide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-48,-24.48Q-51,-26.01 -48,-26.97L107,-76.57Q110,-77.53 113,-76L158,-53.05Q161,-51.52 158,-50.56L3,-0.96Q0,0 -3,-1.53Z" fill="url(#h697_navyTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="161" height="115" rx="3" fill="url(#h697_navyFace)" />
+      <rect x="0.7" y="0.7" width="159.6" height="113.6" rx="2" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-48,-24.48Q-51,-26.01 -48,-26.97L107,-76.57Q110,-77.53 113,-76L158,-53.05Q161,-51.52 158,-50.56L3,-0.96Q0,0 -3,-1.53Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-48,90.52Q-51,88.99 -51,85.99L-51,-23.01Q-51,-26.01 -48,-26.97L107,-76.57Q110,-77.53 113,-76L158,-53.05Q161,-51.52 161,-48.52L161,60.48Q161,63.48 158,64.44L3,114.04Q0,115 -3,113.47Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="translate(61 76) rotate(0) scale(1)">
+    <g transform="matrix(-1 -0.51 0 1 0 0)">
+      <rect x="7" y="10.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="10" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="18.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="18" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="26.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="26" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="34.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="34" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="42.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="42" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="50.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="50" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="58.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="58" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="66.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="66" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="74.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="74" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="82.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="82" width="36" height="2.5" rx="1.25" fill="#101e34" />
+      <rect x="7" y="90.95" width="36" height="2.5" rx="1.25" fill="#83a3ca" opacity="0.52" />
+      <rect x="7" y="90" width="36" height="2.5" rx="1.25" fill="#101e34" />
+    </g>
+  </g>
+  <g transform="matrix(1 -0.32 0 1 61 76)">
+    <rect x="14" y="17" width="134" height="80" rx="4" fill="url(#h697_well)" stroke="#203858" stroke-width="1.5" />
+    <circle cx="9" cy="10" r="1.75" fill="url(#h697_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M8.25 10.55L9.75 9.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="9" cy="104" r="1.75" fill="url(#h697_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M8.25 104.55L9.75 103.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="153" cy="10" r="1.75" fill="url(#h697_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M152.25 10.55L153.75 9.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="153" cy="104" r="1.75" fill="url(#h697_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M152.25 104.55L153.75 103.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <rect x="40" y="15" width="36" height="86" rx="4" fill="url(#h697_brass)" stroke="#203858" stroke-width="1.4" />
+    <rect x="39" y="19" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="26.1" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="33.2" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="40.3" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="47.4" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="54.5" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="61.6" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="68.7" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="75.8" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="82.9" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="39" y="90" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="36" y="11" width="44" height="7" rx="2" fill="url(#h697_gold)" stroke="#203858" stroke-width="1" />
+    <rect x="36" y="98" width="44" height="7" rx="2" fill="url(#h697_gold)" stroke="#203858" stroke-width="1" />
+    <rect x="85" y="15" width="36" height="86" rx="4" fill="url(#h697_brass)" stroke="#203858" stroke-width="1.4" />
+    <rect x="84" y="19" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="26.1" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="33.2" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="40.3" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="47.4" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="54.5" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="61.6" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="68.7" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="75.8" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="82.9" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="84" y="90" width="38" height="7" rx="3" fill="url(#h697_copper)" stroke="#7f341c" stroke-width="0.8" />
+    <rect x="81" y="11" width="44" height="7" rx="2" fill="url(#h697_gold)" stroke="#203858" stroke-width="1" />
+    <rect x="81" y="98" width="44" height="7" rx="2" fill="url(#h697_gold)" stroke="#203858" stroke-width="1" />
+  </g>
+  <g transform="translate(65 55) rotate(0) scale(1)">
+    <path d="M-22,8.78Q-24,7.76 -24,5.76L-24,-10.24Q-24,-12.24 -22,-12.88L71,-42.64Q73,-43.28 75,-42.26L95,-32.06Q97,-31.04 97,-29.04L97,-13.04Q97,-11.04 95,-10.4L2,19.36Q0,20 -2,18.98Z" fill="#0c5b5e" stroke="#203858" stroke-width="1.3" />
+    <path d="M-22,-11.22Q-24,-12.24 -22,-12.88L71,-42.64Q73,-43.28 75,-42.26L95,-32.06Q97,-31.04 95,-30.4L2,-0.64Q0,0 -2,-1.02Z" fill="#5fc29f" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="97" height="20" rx="2" fill="url(#h697_green)" />
+      <rect x="0.7" y="0.7" width="95.6" height="18.6" rx="1" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-22,-11.22Q-24,-12.24 -22,-12.88L71,-42.64Q73,-43.28 75,-42.26L95,-32.06Q97,-31.04 95,-30.4L2,-0.64Q0,0 -2,-1.02Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-22,8.78Q-24,7.76 -24,5.76L-24,-10.24Q-24,-12.24 -22,-12.88L71,-42.64Q73,-43.28 75,-42.26L95,-32.06Q97,-31.04 97,-29.04L97,-13.04Q97,-11.04 95,-10.4L2,19.36Q0,20 -2,18.98Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <circle cx="74" cy="63" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="61" cy="46" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+  <circle cx="89.5" cy="58.04" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="76.5" cy="41.04" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+  <circle cx="105" cy="53.08" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="92" cy="36.08" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+  <circle cx="120.5" cy="48.12" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="107.5" cy="31.12" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+  <circle cx="136" cy="43.16" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="123" cy="26.16" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+  <circle cx="151.5" cy="38.2" r="5" fill="url(#h697_well)" stroke="#203858" stroke-width="0.7" />
+  <ellipse cx="138.5" cy="21.2" rx="4" ry="2.8" fill="url(#h697_trim)" stroke="#203858" stroke-width="0.7" />
+</svg>

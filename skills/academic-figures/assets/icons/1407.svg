@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="135" viewBox="0 0 108 135">
+  <!-- 1407 | 牛油果纵切面 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="tank" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#117c80" />
+      <stop offset="25.0%" stop-color="#49e0c3" />
+      <stop offset="50.0%" stop-color="#24b8ae" />
+      <stop offset="75.0%" stop-color="#0a95a4" />
+      <stop offset="100.0%" stop-color="#026184" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#a6693f" />
+      <stop offset="33.33%" stop-color="#fbc77e" />
+      <stop offset="66.67%" stop-color="#e3a45f" />
+      <stop offset="100.0%" stop-color="#975536" />
+    </linearGradient>
+    <linearGradient id="lime" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#effc7f" />
+      <stop offset="50.0%" stop-color="#94d653" />
+      <stop offset="100.0%" stop-color="#4ea544" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="54.0" cy="125" rx="47.5" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="54.0" cy="125" rx="41.8" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="54.0" cy="125" rx="34.7" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M35 24 Q53 -7 73 24 Q102 69 98 90 Q96 125 53 126 Q10 124 10 87 Q10 61 35 24Z" fill="url(#tank)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 29 Q53 4 68 29 Q96 64 91 89 Q90 119 53 119 Q15 117 16 86 Q16 62 40 29Z" fill="url(#lime)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="55" cy="83" rx="25" ry="29" fill="url(#wood)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M39 80 Q39 67 49 64" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.54" />
+</svg>

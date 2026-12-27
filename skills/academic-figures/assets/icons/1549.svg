@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1549 | 十二色色相环 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#F55755" />
+      <stop offset="1.0" stop-color="#F55755" />
+    </linearGradient>
+    <linearGradient id="h1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#FA8C35" />
+      <stop offset="1.0" stop-color="#FA8C35" />
+    </linearGradient>
+    <linearGradient id="h2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#FFBC35" />
+      <stop offset="1.0" stop-color="#FFBC35" />
+    </linearGradient>
+    <linearGradient id="h3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#F5DD49" />
+      <stop offset="1.0" stop-color="#F5DD49" />
+    </linearGradient>
+    <linearGradient id="h4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#9AD753" />
+      <stop offset="1.0" stop-color="#9AD753" />
+    </linearGradient>
+    <linearGradient id="h5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#26B675" />
+      <stop offset="1.0" stop-color="#26B675" />
+    </linearGradient>
+    <linearGradient id="h6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#0FBEBB" />
+      <stop offset="1.0" stop-color="#0FBEBB" />
+    </linearGradient>
+    <linearGradient id="h7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#36A7ED" />
+      <stop offset="1.0" stop-color="#36A7ED" />
+    </linearGradient>
+    <linearGradient id="h8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#3967C4" />
+      <stop offset="1.0" stop-color="#3967C4" />
+    </linearGradient>
+    <linearGradient id="h9" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#6A58C9" />
+      <stop offset="1.0" stop-color="#6A58C9" />
+    </linearGradient>
+    <linearGradient id="h10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#A551D3" />
+      <stop offset="1.0" stop-color="#A551D3" />
+    </linearGradient>
+    <linearGradient id="h11" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset=".25" stop-color="#DE5288" />
+      <stop offset="1.0" stop-color="#DE5288" />
+    </linearGradient>
+  </defs>
+  <path d="M140.85 55.69L141.62 58.9L142.22 62.14L142.65 65.41L142.91 68.7L143.0 72.0L142.91 75.3L142.65 78.59L142.22 81.86L141.62 85.1L140.85 88.31L104.15 78.47L104.45 77.2L104.69 75.91L104.86 74.61L104.97 73.31L105.0 72.0L104.97 70.69L104.86 69.39L104.69 68.09L104.45 66.8L104.15 65.53Z" fill="url(#h0)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M140.85 88.31L139.92 91.47L138.82 94.58L137.55 97.62L136.13 100.6L134.56 103.5L132.84 106.31L130.97 109.03L128.96 111.65L126.82 114.16L124.55 116.55L97.68 89.68L98.58 88.73L99.43 87.73L100.23 86.69L100.97 85.62L101.65 84.5L102.28 83.35L102.84 82.17L103.34 80.96L103.78 79.73L104.15 78.47Z" fill="url(#h1)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M124.55 116.55L122.16 118.82L119.65 120.96L117.03 122.97L114.31 124.84L111.5 126.56L108.6 128.13L105.62 129.55L102.58 130.82L99.47 131.92L96.31 132.85L86.47 96.15L87.73 95.78L88.96 95.34L90.17 94.84L91.35 94.28L92.5 93.65L93.62 92.97L94.69 92.23L95.73 91.43L96.73 90.58L97.68 89.68Z" fill="url(#h2)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M96.31 132.85L93.1 133.62L89.86 134.22L86.59 134.65L83.3 134.91L80.0 135.0L76.7 134.91L73.41 134.65L70.14 134.22L66.9 133.62L63.69 132.85L73.53 96.15L74.8 96.45L76.09 96.69L77.39 96.86L78.69 96.97L80.0 97.0L81.31 96.97L82.61 96.86L83.91 96.69L85.2 96.45L86.47 96.15Z" fill="url(#h3)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M63.69 132.85L60.53 131.92L57.42 130.82L54.38 129.55L51.4 128.13L48.5 126.56L45.69 124.84L42.97 122.97L40.35 120.96L37.84 118.82L35.45 116.55L62.32 89.68L63.27 90.58L64.27 91.43L65.31 92.23L66.38 92.97L67.5 93.65L68.65 94.28L69.83 94.84L71.04 95.34L72.27 95.78L73.53 96.15Z" fill="url(#h4)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M35.45 116.55L33.18 114.16L31.04 111.65L29.03 109.03L27.16 106.31L25.44 103.5L23.87 100.6L22.45 97.62L21.18 94.58L20.08 91.47L19.15 88.31L55.85 78.47L56.22 79.73L56.66 80.96L57.16 82.17L57.72 83.35L58.35 84.5L59.03 85.62L59.77 86.69L60.57 87.73L61.42 88.73L62.32 89.68Z" fill="url(#h5)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M19.15 88.31L18.38 85.1L17.78 81.86L17.35 78.59L17.09 75.3L17.0 72.0L17.09 68.7L17.35 65.41L17.78 62.14L18.38 58.9L19.15 55.69L55.85 65.53L55.55 66.8L55.31 68.09L55.14 69.39L55.03 70.69L55.0 72.0L55.03 73.31L55.14 74.61L55.31 75.91L55.55 77.2L55.85 78.47Z" fill="url(#h6)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M19.15 55.69L20.08 52.53L21.18 49.42L22.45 46.38L23.87 43.4L25.44 40.5L27.16 37.69L29.03 34.97L31.04 32.35L33.18 29.84L35.45 27.45L62.32 54.32L61.42 55.27L60.57 56.27L59.77 57.31L59.03 58.38L58.35 59.5L57.72 60.65L57.16 61.83L56.66 63.04L56.22 64.27L55.85 65.53Z" fill="url(#h7)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M35.45 27.45L37.84 25.18L40.35 23.04L42.97 21.03L45.69 19.16L48.5 17.44L51.4 15.87L54.38 14.45L57.42 13.18L60.53 12.08L63.69 11.15L73.53 47.85L72.27 48.22L71.04 48.66L69.83 49.16L68.65 49.72L67.5 50.35L66.38 51.03L65.31 51.77L64.27 52.57L63.27 53.42L62.32 54.32Z" fill="url(#h8)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M63.69 11.15L66.9 10.38L70.14 9.78L73.41 9.35L76.7 9.09L80.0 9.0L83.3 9.09L86.59 9.35L89.86 9.78L93.1 10.38L96.31 11.15L86.47 47.85L85.2 47.55L83.91 47.31L82.61 47.14L81.31 47.03L80.0 47.0L78.69 47.03L77.39 47.14L76.09 47.31L74.8 47.55L73.53 47.85Z" fill="url(#h9)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M96.31 11.15L99.47 12.08L102.58 13.18L105.62 14.45L108.6 15.87L111.5 17.44L114.31 19.16L117.03 21.03L119.65 23.04L122.16 25.18L124.55 27.45L97.68 54.32L96.73 53.42L95.73 52.57L94.69 51.77L93.62 51.03L92.5 50.35L91.35 49.72L90.17 49.16L88.96 48.66L87.73 48.22L86.47 47.85Z" fill="url(#h10)" stroke="#FFFFFF" stroke-width="1.6" />
+  <path d="M124.55 27.45L126.82 29.84L128.96 32.35L130.97 34.97L132.84 37.69L134.56 40.5L136.13 43.4L137.55 46.38L138.82 49.42L139.92 52.53L140.85 55.69L104.15 65.53L103.78 64.27L103.34 63.04L102.84 61.83L102.28 60.65L101.65 59.5L100.97 58.38L100.23 57.31L99.43 56.27L98.58 55.27L97.68 54.32Z" fill="url(#h11)" stroke="#FFFFFF" stroke-width="1.6" />
+</svg>

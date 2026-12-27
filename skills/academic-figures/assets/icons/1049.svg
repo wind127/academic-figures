@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="277" height="207" viewBox="-10 9 277 207" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1049 | 穿线缝针 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1049_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1049_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="132" cy="185" rx="124" ry="19.84" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="185" rx="119.04" ry="19.05" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="132" cy="185" rx="114.08" ry="18.25" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="185" rx="109.12" ry="17.46" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="132" cy="185" rx="104.16" ry="16.67" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="185" rx="99.2" ry="15.87" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="185" rx="94.24" ry="15.08" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="185" rx="89.28" ry="14.28" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="185" rx="84.32" ry="13.49" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="185" rx="79.36" ry="12.7" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="132" cy="185" rx="74.4" ry="11.9" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="185" rx="69.44" ry="11.11" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="132" cy="185" rx="64.48" ry="10.32" fill="#223c5e" opacity="0.02" />
+  <path d="M63 138Q0 144 17 93C32 48 158 89 218 38" fill="none" stroke="#bf244a" stroke-width="6" />
+  <g transform="translate(8 179) rotate(-34) scale(1)">
+    <path d="M0 0L239 -13C275 -13 275 13 239 13Z" fill="url(#h1049_lead)" stroke="#203858" stroke-width="1.4" />
+    <ellipse cx="239" cy="0" rx="15" ry="5" fill="url(#h1049_well)" stroke="#203858" stroke-width="1.25" />
+  </g>
+  <path d="M207 43C207 122 92 60 90 115C88 161 235 165 235 112" fill="none" stroke="#db4264" stroke-width="5" />
+</svg>

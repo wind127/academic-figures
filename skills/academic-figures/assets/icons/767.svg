@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="140" viewBox="0 0 92 140">
+  <!-- 767 | 圆柱岩芯 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="sand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffdf95" />
+      <stop offset="50.0%" stop-color="#eaa757" />
+      <stop offset="100.0%" stop-color="#a36c46" />
+    </linearGradient>
+    <linearGradient id="graph" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#254262" />
+      <stop offset="33.33%" stop-color="#678294" />
+      <stop offset="66.67%" stop-color="#3b567e" />
+      <stop offset="100.0%" stop-color="#122c4b" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#ef792f" />
+      <stop offset="25.0%" stop-color="#ffd681" />
+      <stop offset="50.0%" stop-color="#ffa447" />
+      <stop offset="75.0%" stop-color="#ef6a25" />
+      <stop offset="100.0%" stop-color="#bf411a" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#a6693f" />
+      <stop offset="33.33%" stop-color="#fbc77e" />
+      <stop offset="66.67%" stop-color="#e3a45f" />
+      <stop offset="100.0%" stop-color="#975536" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="46" cy="129" rx="38" ry="7" fill="#122e56" opacity="0.055" />
+  <ellipse cx="46" cy="129" rx="33.4" ry="6.2" fill="#122e56" opacity="0.08" />
+  <ellipse cx="46" cy="129" rx="27.7" ry="5.1" fill="#122e56" opacity="0.11" />
+  <path d="M17.0 14 v104 a29.0 10 0 0 0 58 0 v-104 Z" fill="url(#wood)" stroke="#7b4727" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="46" cy="14" rx="29.0" ry="10" fill="url(#sand)" stroke="#7b4727" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 27 Q30 42 55 31 Q68 26 75 30 v22 Q60 47 49 54 Q31 66 17 49Z" fill="url(#graph)" stroke="#42342a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 60 Q30 75 55 64 Q68 59 75 63 v13 Q60 71 49 78 Q31 90 17 73Z" fill="url(#orange)" stroke="#bb5e25" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 87 Q30 102 55 91 Q68 86 75 90 v22 Q60 107 49 114 Q31 126 17 109Z" fill="url(#wood)" stroke="#89432c" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 27 V118" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.21" />
+  <path d="M65 22 V118" fill="none" stroke="#452815" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.18" />
+  <path d="M50 5 L42 14 L50 17 L44 24 L51 31 L40 43 L47 54 L44 63" fill="none" stroke="#522f22" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="27" cy="13" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="36" cy="16" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="62" cy="16" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="34" cy="31" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="49" cy="58" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="52" cy="76" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="28" cy="91" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="63" cy="83" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="53" cy="116" rx="2.7" ry="1.8" fill="#774326" />
+  <ellipse cx="31" cy="113" rx="2.7" ry="1.8" fill="#774326" />
+</svg>

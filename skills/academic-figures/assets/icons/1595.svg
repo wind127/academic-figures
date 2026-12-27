@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1595 | 四轮滑板 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="116" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="116" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="116" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="23" y="75" width="28" height="18" rx="5" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M25.6 83V80Q25.6 77.4 28 77.4H45" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="37" cy="94" rx="14" ry="14" fill="url(#teal)" stroke="#243E5D" stroke-width="1.4" />
+  <ellipse cx="37" cy="94" rx="6" ry="6" fill="url(#steel)" stroke="#243E5D" stroke-width="1.15" />
+  <rect x="107" y="75" width="28" height="18" rx="5" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M109.6 83V80Q109.6 77.4 112 77.4H129" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="121" cy="94" rx="14" ry="14" fill="url(#teal)" stroke="#243E5D" stroke-width="1.4" />
+  <ellipse cx="121" cy="94" rx="6" ry="6" fill="url(#steel)" stroke="#243E5D" stroke-width="1.15" />
+  <path d="M6 55Q18 79 40 79H119Q142 79 154 55L147 45Q133 63 118 63H40Q24 63 13 45Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M9 52Q20 71 40 71H118Q141 71 150 52" fill="none" stroke="#243E5D" stroke-width="3" />
+</svg>

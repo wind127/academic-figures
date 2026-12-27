@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="262" height="171" viewBox="0 0 262 171">
+  <!-- 634 | 横屏平板电脑 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF5FA" />
+      <stop offset="11%" stop-color="#FFFFFF" />
+      <stop offset="29%" stop-color="#ACBDCB" />
+      <stop offset="49%" stop-color="#F6FBFE" />
+      <stop offset="75%" stop-color="#94A7B8" />
+      <stop offset="90%" stop-color="#F1F6FA" />
+      <stop offset="100%" stop-color="#798DA3" />
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFEFF" />
+      <stop offset="34%" stop-color="#EDF2F7" />
+      <stop offset="73%" stop-color="#DEE6ED" />
+      <stop offset="100%" stop-color="#C1CEDB" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="131" cy="166" rx="122" ry="3.7" fill="#153C62" opacity="0.09" />
+  <ellipse cx="131" cy="166" rx="96.38" ry="2.52" fill="#183654" opacity="0.12" />
+  <rect x="45" y="1" width="25" height="4" rx="1.5" fill="url(#steel)" stroke="#506880" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="76" y="1" width="14" height="4" rx="1.5" fill="url(#steel)" stroke="#506880" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="2" y="3" width="258" height="163" rx="15" fill="url(#steel)" stroke="#506880" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="4.7" y="5.3" width="252.6" height="157.8" rx="12.7" fill="url(#silver)" stroke="#8799AC" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M6 124V18Q6 6.5 18 6.5H243" fill="none" stroke="#FFFFFF" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="20" y="12" width="222" height="144" rx="1" fill="#15273B" stroke="#6C8196" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="22" y="14" width="218" height="140" id="screen" fill="#E5F3FF" />
+  <ellipse cx="12.5" cy="84" rx="2.75" ry="2.75" fill="#15273B" stroke="#788CA3" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="12.5" cy="84" rx="1.52" ry="1.52" fill="#245789" />
+  <ellipse cx="12.02" cy="83.34" rx="0.73" ry="0.73" fill="#B6E5FF" />
+  <ellipse cx="249.6" cy="84.75" rx="6.35" ry="6.35" fill="#FFFFFF" />
+  <ellipse cx="249.6" cy="84" rx="6.2" ry="6.2" fill="url(#steel)" stroke="#8296AB" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="249.6" cy="84" rx="4.7" ry="4.7" fill="url(#silver)" />
+</svg>

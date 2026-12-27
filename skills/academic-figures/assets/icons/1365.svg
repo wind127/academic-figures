@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="108" viewBox="0 0 139 108">
+  <!-- 1365 | 山间层云 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+    <linearGradient id="glaze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#fffefa" />
+      <stop offset="50.0%" stop-color="#d0f8ef" />
+      <stop offset="100.0%" stop-color="#63cacf" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="69.5" cy="98" rx="61.2" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="69.5" cy="98" rx="53.9" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="69.5" cy="98" rx="44.7" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M6 89 L44 25 L65 52 L97 10 L132 91Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M72 40 L97 10 L112 38 L97 29 L87 41Z" fill="url(#plate)" stroke="#38536d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M16.69 66.93 C4.15 66.93 4.72 47.55 17.83 48.69 C21.82 35.58 42.34 36.72 45.19 47.55 C53.17 44.70 57.16 50.40 56.59 53.25 C67.99 54.96 66.28 66.93 56.02 66.93Z" fill="url(#plate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M12.13 58.95 Q11.56 52.11 19.54 52.11 Q21.25 43.56 29.23 42.99" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M76.05 66.85 C61.75 66.85 62.40 44.75 77.35 46.05 C81.90 31.10 105.30 32.40 108.55 44.75 C117.65 41.50 122.20 48.00 121.55 51.25 C134.55 53.20 132.60 66.85 120.90 66.85Z" fill="url(#mist)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70.85 57.75 Q70.20 49.95 79.30 49.95 Q81.25 40.20 90.35 39.55" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <rect x="17" y="61" width="104" height="8" rx="4" fill="url(#glaze)" stroke="#1d6186" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="9" y="72" width="117" height="8" rx="4" fill="url(#glaze)" stroke="#1d6186" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="32" y="83" width="72" height="8" rx="4" fill="url(#glaze)" stroke="#1d6186" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

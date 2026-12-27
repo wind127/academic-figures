@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1533 | 经纬坐标定位 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="131" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="131" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="131" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <ellipse cx="78" cy="67" rx="55" ry="55" fill="url(#sky)" stroke="#243E5D" stroke-width="1.4" />
+  <ellipse cx="78" cy="67" rx="20" ry="55" fill="none" stroke="#457293" stroke-width="1.45" />
+  <ellipse cx="78" cy="67" rx="39" ry="55" fill="none" stroke="#457293" stroke-width="1.45" />
+  <path d="M30 42h96" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M24 67h108" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M30 92h96" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M78 12V121M23 67H133" fill="none" stroke="#243E5D" stroke-width="2.6" />
+  <g transform="translate(102 67) scale(1.0)">
+    <path d="M0 0C-4 -8 -20 -21 -20 -34A20 20 0 1 1 20 -34C20 -21 4 -8 0 0Z" fill="url(#ruby)" stroke="#243E5D" stroke-width="1.8" />
+    <ellipse cx="0" cy="-34" rx="8" ry="8" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.4" />
+    <path d="M-16 -33Q-16 -47 -3 -50" fill="none" stroke="#FFFFFF" stroke-width="2.3" opacity="0.82" />
+  </g>
+</svg>

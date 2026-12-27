@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="130" viewBox="0 0 160 130" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1641 | 拉链压缩档案 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+    <linearGradient id="surf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#C1FBFF" />
+      <stop offset="0.25" stop-color="#4BCDFB" />
+      <stop offset="0.5" stop-color="#208DF4" />
+      <stop offset="0.75" stop-color="#175FC8" />
+      <stop offset="1.0" stop-color="#19398B" />
+    </linearGradient>
+    <linearGradient id="teal2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#D6FFDC" />
+      <stop offset="0.25" stop-color="#64E8B0" />
+      <stop offset="0.5" stop-color="#16BF8A" />
+      <stop offset="0.75" stop-color="#0E9569" />
+      <stop offset="1.0" stop-color="#166157" />
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#F9FCFF" />
+      <stop offset="1.0" stop-color="#D3EAFD" />
+    </linearGradient>
+    <linearGradient id="berry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#ECE2FF" />
+      <stop offset="0.25" stop-color="#B59CFF" />
+      <stop offset="0.5" stop-color="#8360ED" />
+      <stop offset="0.75" stop-color="#613AB1" />
+      <stop offset="1.0" stop-color="#482575" />
+    </linearGradient>
+    <linearGradient id="mirror" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#567497" />
+      <stop offset="0.25" stop-color="#B2CBE3" />
+      <stop offset="0.5" stop-color="#F7FFFF" />
+      <stop offset="0.75" stop-color="#99BDE1" />
+      <stop offset="1.0" stop-color="#52708F" />
+    </linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#F8FEFF" />
+      <stop offset="0.3333" stop-color="#9CBBDE" />
+      <stop offset="0.6667" stop-color="#506F9C" />
+      <stop offset="1.0" stop-color="#A1C6E4" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="81" cy="119" rx="71" ry="8" fill="#19365A" opacity="0.05" />
+  <ellipse cx="81" cy="119" rx="60.35" ry="6.8" fill="#19365A" opacity="0.07" />
+  <ellipse cx="81" cy="119" rx="48.28" ry="5.44" fill="#19365A" opacity="0.09" />
+  <path d="M15 35H134V101L124 105H15Z" fill="url(#deep)" />
+  <path d="M18 81l25 -14h106l-24 14Z" fill="#B8A7FF" stroke="#593593" stroke-width="1.5" />
+  <path d="M124 81l25 -14v27l-25 15Z" fill="#593589" stroke="#593593" stroke-width="1.4" />
+  <rect x="9" y="81" width="116" height="26" rx="7" fill="url(#berry)" stroke="#593593" stroke-width="1.4" />
+  <path d="M11.6 91V88Q11.6 83.4 16 83.4H117" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M22 86H124L144 75V89L124 101H22Q15 101 15 94Q15 86 22 86Z" fill="url(#paper)" stroke="#593593" stroke-width="1.2" />
+  <path d="M23 91H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 96H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 104h98" fill="none" stroke="#FFFFFF" stroke-width="1.3" opacity="0.5" />
+  <path d="M18 53l25 -14h106l-24 14Z" fill="#87ECC5" stroke="#166457" stroke-width="1.5" />
+  <path d="M124 53l25 -14v27l-25 15Z" fill="#16786A" stroke="#166457" stroke-width="1.4" />
+  <rect x="9" y="53" width="116" height="26" rx="7" fill="url(#teal2)" stroke="#166457" stroke-width="1.4" />
+  <path d="M11.6 63V60Q11.6 55.4 16 55.4H117" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M22 58H124L144 47V61L124 73H22Q15 73 15 66Q15 58 22 58Z" fill="url(#paper)" stroke="#166457" stroke-width="1.2" />
+  <path d="M23 63H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 68H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 76h98" fill="none" stroke="#FFFFFF" stroke-width="1.3" opacity="0.5" />
+  <path d="M18 25l25 -14h106l-24 14Z" fill="#86E5FF" stroke="#215286" stroke-width="1.5" />
+  <path d="M124 25l25 -14v27l-25 15Z" fill="#24559F" stroke="#215286" stroke-width="1.4" />
+  <rect x="9" y="25" width="116" height="26" rx="7" fill="url(#surf)" stroke="#215286" stroke-width="1.4" />
+  <path d="M11.6 35V32Q11.6 27.4 16 27.4H117" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M22 30H124L144 19V33L124 45H22Q15 45 15 38Q15 30 22 30Z" fill="url(#paper)" stroke="#215286" stroke-width="1.2" />
+  <path d="M23 35H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 40H122l19 -10" fill="none" stroke="#8FAECE" stroke-width="1" />
+  <path d="M23 48h98" fill="none" stroke="#FFFFFF" stroke-width="1.3" opacity="0.5" />
+  <path d="M54 25L79 11H106L81 25V108L77 111H54Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M56 25L79 12H103L80 25Z" fill="url(#iron)" />
+  <rect x="58" y="28" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="32" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="36" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="40" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="44" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="48" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="52" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="56" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="60" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="64" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="68" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="72" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="58" y="76" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="68" y="80" width="10" height="4" rx="1" fill="url(#mirror)" stroke="#243E5D" stroke-width="0.65" />
+  <rect x="54" y="81" width="27" height="15" rx="4" fill="url(#foil)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M56.6 88V85Q56.6 83.4 58 83.4H76" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M63 89H72L79 112Q80 117 74 117H60Q55 117 56 112Z" fill="url(#steel)" stroke="#243E5D" stroke-width="1.4" />
+  <rect x="63" y="103" width="9" height="9" rx="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1" />
+  <path d="M58 85H76" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+</svg>

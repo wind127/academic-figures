@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="315" height="186" viewBox="-12 -3 315 186" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 988 | 带轮传动组 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h988_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h988_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h988_cobalt" x1="0.05" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#a6e3ff" />
+      <stop offset="0.25" stop-color="#4aabf0" />
+      <stop offset="0.5" stop-color="#257acb" />
+      <stop offset="0.75" stop-color="#1e57a1" />
+      <stop offset="1" stop-color="#0a3679" />
+    </linearGradient>
+    <linearGradient id="h988_round" x1="0.2" y1="0.04" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#fffefc" />
+      <stop offset="0.33" stop-color="#a8cced" />
+      <stop offset="0.67" stop-color="#5f80a8" />
+      <stop offset="1" stop-color="#1c3251" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="145" cy="148" rx="147" ry="23.52" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="145" cy="148" rx="141.12" ry="22.58" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="145" cy="148" rx="135.24" ry="21.64" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="145" cy="148" rx="129.36" ry="20.7" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="145" cy="148" rx="123.48" ry="19.76" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="145" cy="148" rx="117.6" ry="18.82" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="145" cy="148" rx="111.72" ry="17.88" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="145" cy="148" rx="105.84" ry="16.93" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="145" cy="148" rx="99.96" ry="15.99" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="145" cy="148" rx="94.08" ry="15.05" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="145" cy="148" rx="88.2" ry="14.11" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="145" cy="148" rx="82.32" ry="13.17" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="145" cy="148" rx="76.44" ry="12.23" fill="#223c5e" opacity="0.02" />
+  <path d="M61 26L225 8A39 39 0 0 1 244 83L90 141A59 59 0 1 1 61 26Z" fill="none" stroke="#203858" stroke-width="12" />
+  <path d="M61 26L225 8A39 39 0 0 1 244 83L90 141A59 59 0 1 1 61 26Z" fill="none" stroke="#344762" stroke-width="7" />
+  <circle cx="70" cy="83" r="52" fill="url(#h988_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="70" cy="83" r="45" fill="url(#h988_cobalt)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="101.2" cy="83" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M99.3 84.71L103.1 81.29" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="79.64" cy="112.67" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M77.74 114.38L81.54 110.96" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="44.76" cy="101.34" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M42.86 103.05L46.66 99.63" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="44.76" cy="64.66" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M42.86 66.37L46.66 62.95" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="79.64" cy="53.33" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M77.74 55.04L81.54 51.62" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="70" cy="83" r="19.76" fill="url(#h988_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="70" cy="83" r="10.4" fill="url(#h988_well)" stroke="#203858" stroke-width="0.9" />
+  <path d="M60.6 83a9.4 9.4 0 0 0 18.8 0" fill="none" stroke="#94aac4" stroke-width="1.3" />
+  <circle cx="233" cy="46" r="32" fill="url(#h988_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="233" cy="46" r="25" fill="url(#h988_cobalt)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="252.2" cy="46" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M250.3 47.71L254.1 44.29" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="238.93" cy="64.26" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M237.03 65.97L240.83 62.55" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="217.47" cy="57.29" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M215.57 59L219.37 55.58" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="217.47" cy="34.71" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M215.57 36.42L219.37 33" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="238.93" cy="27.74" r="3.8" fill="url(#h988_round)" stroke="#203858" stroke-width="0.9" />
+  <path d="M237.03 29.45L240.83 26.03" fill="none" stroke="#203858" stroke-width="0.97" />
+  <circle cx="233" cy="46" r="12.16" fill="url(#h988_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="233" cy="46" r="6.4" fill="url(#h988_well)" stroke="#203858" stroke-width="0.9" />
+  <path d="M227.6 46a5.4 5.4 0 0 0 10.8 0" fill="none" stroke="#94aac4" stroke-width="1.3" />
+  <path d="M47 26L219 7M124 130L240 85" fill="none" stroke="#7794b4" stroke-width="1.9" />
+</svg>

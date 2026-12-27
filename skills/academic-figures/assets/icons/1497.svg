@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1497 | 网格热力图 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="14" width="20" height="20" rx="3" fill="url(#ruby)" stroke="#457293" stroke-width="1" />
+  <path d="M14.6 20V17Q14.6 16.4 15 16.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="35" y="14" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M37.6 20V17Q37.6 16.4 38 16.4H51" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="58" y="14" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M60.6 20V17Q60.6 16.4 61 16.4H74" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="81" y="14" width="20" height="20" rx="3" fill="url(#blue)" stroke="#457293" stroke-width="1" />
+  <path d="M83.6 20V17Q83.6 16.4 84 16.4H97" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="104" y="14" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M106.6 20V17Q106.6 16.4 107 16.4H120" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="127" y="14" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M129.6 20V17Q129.6 16.4 130 16.4H143" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="12" y="37" width="20" height="20" rx="3" fill="url(#blue)" stroke="#457293" stroke-width="1" />
+  <path d="M14.6 43V40Q14.6 39.4 15 39.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="35" y="37" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M37.6 43V40Q37.6 39.4 38 39.4H51" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="58" y="37" width="20" height="20" rx="3" fill="url(#ruby)" stroke="#457293" stroke-width="1" />
+  <path d="M60.6 43V40Q60.6 39.4 61 39.4H74" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="81" y="37" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M83.6 43V40Q83.6 39.4 84 39.4H97" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="104" y="37" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M106.6 43V40Q106.6 39.4 107 39.4H120" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="127" y="37" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M129.6 43V40Q129.6 39.4 130 39.4H143" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="12" y="60" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M14.6 66V63Q14.6 62.4 15 62.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="35" y="60" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M37.6 66V63Q37.6 62.4 38 62.4H51" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="58" y="60" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M60.6 66V63Q60.6 62.4 61 62.4H74" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="81" y="60" width="20" height="20" rx="3" fill="url(#ruby)" stroke="#457293" stroke-width="1" />
+  <path d="M83.6 66V63Q83.6 62.4 84 62.4H97" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="104" y="60" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M106.6 66V63Q106.6 62.4 107 62.4H120" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="127" y="60" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M129.6 66V63Q129.6 62.4 130 62.4H143" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="12" y="83" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M14.6 89V86Q14.6 85.4 15 85.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="35" y="83" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M37.6 89V86Q37.6 85.4 38 85.4H51" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="58" y="83" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M60.6 89V86Q60.6 85.4 61 85.4H74" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="81" y="83" width="20" height="20" rx="3" fill="url(#orange)" stroke="#457293" stroke-width="1" />
+  <path d="M83.6 89V86Q83.6 85.4 84 85.4H97" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="104" y="83" width="20" height="20" rx="3" fill="url(#blue)" stroke="#457293" stroke-width="1" />
+  <path d="M106.6 89V86Q106.6 85.4 107 85.4H120" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="127" y="83" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M129.6 89V86Q129.6 85.4 130 85.4H143" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="12" y="106" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M14.6 112V109Q14.6 108.4 15 108.4H28" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="35" y="106" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M37.6 112V109Q37.6 108.4 38 108.4H51" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="58" y="106" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M60.6 112V109Q60.6 108.4 61 108.4H74" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="81" y="106" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M83.6 112V109Q83.6 108.4 84 108.4H97" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="104" y="106" width="20" height="20" rx="3" fill="url(#sky)" stroke="#457293" stroke-width="1" />
+  <path d="M106.6 112V109Q106.6 108.4 107 108.4H120" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="127" y="106" width="20" height="20" rx="3" fill="url(#ice)" stroke="#457293" stroke-width="1" />
+  <path d="M129.6 112V109Q129.6 108.4 130 108.4H143" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154.5" height="172.3" viewBox="0 0 154.5 172.3">
+  <!-- 1280 | 木柄印章 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9996" />
+      <stop offset="50%" stop-color="#EF5867" />
+      <stop offset="100%" stop-color="#B22347" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#633631" />
+      <stop offset="29%" stop-color="#D9884E" />
+      <stop offset="48%" stop-color="#FCBA74" />
+      <stop offset="74%" stop-color="#A34B26" />
+      <stop offset="100%" stop-color="#552824" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="77" cy="164" rx="73" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="77" cy="164" rx="57.67" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="11" y="131" width="131" height="26" rx="5" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M13 144.78V136.9q0 -3.9000000000000004 3.9000000000000004 -3.9000000000000004h118.2" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="14" y="144" width="125" height="8" rx="2" fill="url(#red)" />
+  <rect x="6" y="111" width="142" height="30" rx="6" fill="url(#wood)" stroke="#692A15" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 126.9V117.68q0 -4.68 4.68 -4.68h127.63999999999999" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <path d="M40 114Q57 100 57 72Q57 62 43 53Q33 46 33 31Q34 6 77 6Q120 6 121 31Q121 48 105 57Q96 65 97 72Q97 100 115 114Z" fill="url(#wood)" stroke="#622C1B" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M45 35Q43 15 75 14" fill="none" stroke="#FFE3AF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="0.84" />
+  <rect x="47" y="101" width="60" height="12" rx="5" fill="url(#gold)" stroke="#98501B" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

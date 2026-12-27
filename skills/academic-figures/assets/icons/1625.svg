@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1625 | 半透膜渗透 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#CDFFFF" />
+      <stop offset="0.25" stop-color="#5DE9F1" />
+      <stop offset="0.5" stop-color="#13B7D6" />
+      <stop offset="0.75" stop-color="#047BA8" />
+      <stop offset="1.0" stop-color="#0C4570" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="15" y="18" width="130" height="104" rx="8" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M17.6 29V26Q17.6 20.4 23 20.4H136" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M19 74Q41 65 79 75V118H23Q19 118 19 113Z" fill="url(#sky)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M81 48Q106 39 141 48V113Q141 118 136 118H81Z" fill="url(#aqua)" stroke="#243E5D" stroke-width="1.8" />
+  <rect x="75" y="20" width="10" height="100" rx="2" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+  <ellipse cx="80" cy="29" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="43" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="57" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="71" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="85" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="99" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="80" cy="113" rx="2" ry="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  <ellipse cx="100" cy="63" rx="7" ry="7" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="98.2" cy="60.1" rx="2.8" ry="1.5" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="129" cy="57" rx="7" ry="7" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="127.2" cy="54.1" rx="2.8" ry="1.5" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="117" cy="80" rx="7" ry="7" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="115.2" cy="77.1" rx="2.8" ry="1.5" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="98" cy="100" rx="7" ry="7" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="96.2" cy="97.1" rx="2.8" ry="1.5" fill="#FFFFFF" opacity="0.74" />
+  <ellipse cx="132" cy="104" rx="7" ry="7" fill="url(#orange)" stroke="#B75D1B" stroke-width="1.3" />
+  <ellipse cx="130.2" cy="101.1" rx="2.8" ry="1.5" fill="#FFFFFF" opacity="0.74" />
+  <path d="M36.00 90.00L95.00 90.00" fill="none" stroke="#243E5D" stroke-width="4" />
+  <path d="M104 90L95.0 95.76L95.0 84.24Z" fill="#243E5D" stroke="#243E5D" stroke-width="1" />
+</svg>

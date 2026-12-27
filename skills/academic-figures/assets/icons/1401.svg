@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="117" viewBox="0 0 144 117">
+  <!-- 1401 | 剖开的橙子 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="burn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffdc7a" />
+      <stop offset="50.0%" stop-color="#ff9244" />
+      <stop offset="100.0%" stop-color="#d94721" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#ef792f" />
+      <stop offset="25.0%" stop-color="#ffd681" />
+      <stop offset="50.0%" stop-color="#ffa447" />
+      <stop offset="75.0%" stop-color="#ef6a25" />
+      <stop offset="100.0%" stop-color="#bf411a" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+    <linearGradient id="beige" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff7d9" />
+      <stop offset="50.0%" stop-color="#ffd99c" />
+      <stop offset="100.0%" stop-color="#d69555" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="72.0" cy="107" rx="63.4" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="72.0" cy="107" rx="55.8" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="72.0" cy="107" rx="46.3" ry="4.4" fill="#122e56" opacity="0.11" />
+  <circle cx="54" cy="59" r="47" fill="url(#orange)" stroke="#bc531b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53.0 17.0 C63.84 1.41 88.41 13.16 99.0 24.0 C88.43 31.62 66.0 36.7 53.0 17.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53.0 17.0 Q71.72 17.66 99.0 24.0 C88.43 31.62 66.0 36.7 53.0 17.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M53.0 17.0 Q71.3 17.36 94.86 23.37" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M21 48 Q26 30 40 28" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <circle cx="97" cy="73" r="39" fill="url(#burn)" stroke="#bd5827" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="97" cy="73" r="35" fill="url(#beige)" stroke="#ffdc81" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M101.71 74.67 L127.98 74.24 Q130.94 85.01 121.68 91.76Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M99.54 77.31 L119.93 93.86 Q115.28 104.01 103.85 103.23Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M96.18 77.93 L101.16 103.72 Q91.07 108.51 82.81 100.56Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M93.20 76.25 L80.44 99.21 Q69.63 96.39 68.41 84.99Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M92.00 73.05 L67.47 82.43 Q61.00 73.33 67.39 63.81Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M93.14 69.82 L68.32 61.24 Q69.21 50.11 80.23 46.93Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M96.09 68.08 L82.59 45.55 Q90.43 37.61 100.91 42.25Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M99.46 68.65 L103.60 42.71 Q114.72 41.66 119.76 51.95Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M101.68 71.25 L121.53 54.04 Q130.72 60.38 127.96 71.51Z" fill="url(#burn)" stroke="#ffbd63" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

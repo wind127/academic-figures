@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="151.4" height="170.4" viewBox="0 -1.2 151.4 170.4">
+  <!-- 1219 | 磨牙模型 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="75.5" cy="161" rx="71.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="75.5" cy="161" rx="56.48" ry="2.72" fill="#183654" opacity="0.12" />
+  <g transform="translate(75 69) scale(1.24)">
+    <path d="M0 -43C-17 -60 -53 -53 -54 -23Q-56 -1 -42 18Q-32 31 -30 58Q-23 86 -13 54C-8 21 8 21 13 54Q23 86 30 58Q32 31 42 18Q56 -1 54 -23C52 -58 23 -56 0 -43Z" fill="url(#shell)" stroke="#476480" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-45 -19Q-45 -42 -25 -43" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-20 -36Q0 -27 17 -36" fill="none" stroke="#AAC1D7" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

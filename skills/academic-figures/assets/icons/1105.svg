@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="225" height="266" viewBox="-26 1 225 266" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1105 | 壁挂式采暖炉 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1105_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h1105_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1105_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h1105_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1105_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h1105_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1105_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+    <linearGradient id="h1105_glass" x1="0.2" y1="0" x2="0.44" y2="1">
+      <stop offset="0" stop-color="#9ce6fb" />
+      <stop offset="0.33" stop-color="#3e9dc5" />
+      <stop offset="0.67" stop-color="#1e5177" />
+      <stop offset="1" stop-color="#102e51" />
+    </linearGradient>
+    <linearGradient id="h1105_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(48 87) rotate(0) scale(1)">
+    <path d="M-12,165.18Q0,171.3 12,167.46L134,128.42Q146,124.58 134,118.46L88,95Q76,88.88 64,92.72L-58,131.76Q-70,135.6 -58,141.72Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,163.85Q0,169.97 12,166.13L130.8,128.12Q142.8,124.28 130.8,118.16L88,96.33Q76,90.21 64,94.05L-54.8,132.06Q-66.8,135.9 -54.8,142.02Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,162.52Q0,168.64 12,164.8L127.6,127.81Q139.6,123.97 127.6,117.85L88,97.66Q76,91.54 64,95.38L-51.6,132.37Q-63.6,136.21 -51.6,142.33Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,161.2Q0,167.32 12,163.48L124.4,127.51Q136.4,123.67 124.4,117.55L88,98.98Q76,92.86 64,96.7L-48.4,132.67Q-60.4,136.51 -48.4,142.63Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,159.87Q0,165.99 12,162.15L121.2,127.2Q133.2,123.36 121.2,117.24L88,100.31Q76,94.19 64,98.03L-45.2,132.98Q-57.2,136.82 -45.2,142.94Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,158.54Q0,164.66 12,160.82L118,126.9Q130,123.06 118,116.94L88,101.64Q76,95.52 64,99.36L-42,133.28Q-54,137.12 -42,143.24Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,157.21Q0,163.33 12,159.49L114.8,126.6Q126.8,122.76 114.8,116.64L88,102.97Q76,96.85 64,100.69L-38.8,133.58Q-50.8,137.42 -38.8,143.54Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,155.88Q0,162 12,158.16L111.6,126.29Q123.6,122.45 111.6,116.33L88,104.3Q76,98.18 64,102.02L-35.6,133.89Q-47.6,137.73 -35.6,143.85Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,154.56Q0,160.68 12,156.84L108.4,125.99Q120.4,122.15 108.4,116.03L88,105.62Q76,99.5 64,103.34L-32.4,134.19Q-44.4,138.03 -32.4,144.15Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,153.23Q0,159.35 12,155.51L105.2,125.68Q117.2,121.84 105.2,115.72L88,106.95Q76,100.83 64,104.67L-29.2,134.5Q-41.2,138.34 -29.2,144.46Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(48 87) rotate(0) scale(1)">
+    <path d="M-44,136.56Q-50,133.5 -50,127.5L-50,-19.5Q-50,-25.5 -44,-27.42L70,-63.9Q76,-65.82 82,-62.76L120,-43.38Q126,-40.32 126,-34.32L126,112.68Q126,118.68 120,120.6L6,157.08Q0,159 -6,155.94Z" fill="url(#h1105_trim)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-44,-22.44Q-50,-25.5 -44,-27.42L70,-63.9Q76,-65.82 82,-62.76L120,-43.38Q126,-40.32 120,-38.4L6,-1.92Q0,0 -6,-3.06Z" fill="#ffffff" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="126" height="159" rx="6" fill="url(#h1105_alTop)" />
+      <rect x="0.7" y="0.7" width="124.6" height="157.6" rx="5" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-44,-22.44Q-50,-25.5 -44,-27.42L70,-63.9Q76,-65.82 82,-62.76L120,-43.38Q126,-40.32 120,-38.4L6,-1.92Q0,0 -6,-3.06Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-44,136.56Q-50,133.5 -50,127.5L-50,-19.5Q-50,-25.5 -44,-27.42L70,-63.9Q76,-65.82 82,-62.76L120,-43.38Q126,-40.32 126,-34.32L126,112.68Q126,118.68 120,120.6L6,157.08Q0,159 -6,155.94Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <path d="M64 18v33a22 7 0 0 0 44 0v-33Z" fill="url(#h1105_cyl)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="86" cy="18" rx="22" ry="7" fill="url(#h1105_chrome)" stroke="#203858" stroke-width="1.2" />
+  <path d="M65.2 18a20.8 6.1 0 0 0 41.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <ellipse cx="86" cy="18" rx="15" ry="5" fill="url(#h1105_well)" stroke="#203858" stroke-width="1.25" />
+  <path d="M68 206.64v49" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M68 206.64v49" fill="none" stroke="#b67f5c" stroke-width="12" />
+  <path d="M68 206.64v49" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M68 206.64v49" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M102 195.76v49" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M102 195.76v49" fill="none" stroke="#b67f5c" stroke-width="12" />
+  <path d="M102 195.76v49" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M102 195.76v49" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M136 184.88v49" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M136 184.88v49" fill="none" stroke="#b67f5c" stroke-width="12" />
+  <path d="M136 184.88v49" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M136 184.88v49" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <g transform="matrix(1 -0.32 0 1 48 87)">
+    <rect x="9" y="10" width="108" height="91" rx="5" fill="url(#h1105_pearl)" stroke="#90a8c5" stroke-width="1.35" />
+    <rect x="29" y="17.95" width="67" height="3" rx="1.5" fill="#edf7ff" opacity="0.52" />
+    <rect x="29" y="17" width="67" height="3" rx="1.5" fill="#12233a" />
+    <rect x="29" y="24.95" width="67" height="3" rx="1.5" fill="#edf7ff" opacity="0.52" />
+    <rect x="29" y="24" width="67" height="3" rx="1.5" fill="#12233a" />
+    <rect x="29" y="31.95" width="67" height="3" rx="1.5" fill="#edf7ff" opacity="0.52" />
+    <rect x="29" y="31" width="67" height="3" rx="1.5" fill="#12233a" />
+    <rect x="10" y="112" width="106" height="37" rx="3" fill="url(#h1105_navyFace)" stroke="#203858" stroke-width="1.35" />
+    <rect x="47" y="118" width="35" height="21" rx="3" fill="url(#h1105_dark)" stroke="#ddf1ff" stroke-width="1.3" />
+    <rect x="50" y="121" width="29" height="15" rx="1.7" fill="url(#h1105_glass)" stroke="#091831" stroke-width="1.25" />
+    <path d="M51 122h27L51 132.28Z" fill="#dff9ff" opacity="0.21" />
+    <circle cx="28" cy="130" r="11" fill="#203858" stroke="#b9cfe3" stroke-width="1.1" />
+    <circle cx="28" cy="129" r="10" fill="url(#h1105_chrome)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="28" cy="129" r="7.8" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.75" />
+    <path d="M28 124L28 120.3" fill="none" stroke="#203858" stroke-width="1.55" />
+    <circle cx="97" cy="130" r="11" fill="#203858" stroke="#b9cfe3" stroke-width="1.1" />
+    <circle cx="97" cy="129" r="10" fill="url(#h1105_chrome)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="97" cy="129" r="7.8" fill="none" stroke="#ffffff" stroke-width="0.8" opacity="0.75" />
+    <path d="M97 124L97 120.3" fill="none" stroke="#203858" stroke-width="1.55" />
+  </g>
+</svg>

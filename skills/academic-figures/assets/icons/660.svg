@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="157" viewBox="0 0 142 157" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 660 | 特征筛选漏斗 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#8CEBFF" />
+      <stop offset="0.38" stop-color="#2DADF2" />
+      <stop offset="0.79" stop-color="#2464D1" />
+      <stop offset="1.0" stop-color="#194CA8" />
+    </linearGradient>
+    <linearGradient id="honey" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFE6A8" />
+      <stop offset="0.47" stop-color="#FFA54D" />
+      <stop offset="0.8" stop-color="#F0772F" />
+      <stop offset="1.0" stop-color="#D25E28" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9BF3C8" />
+      <stop offset="0.44" stop-color="#3ECB9B" />
+      <stop offset="0.82" stop-color="#179782" />
+      <stop offset="1.0" stop-color="#107685" />
+    </linearGradient>
+    <linearGradient id="funnel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#2277C1" />
+      <stop offset="0.19" stop-color="#60C1FF" />
+      <stop offset="0.31" stop-color="#9DE3FF" />
+      <stop offset="0.62" stop-color="#4598E1" />
+      <stop offset="1" stop-color="#1B529D" />
+    </linearGradient>
+    <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#174B92" />
+      <stop offset="1.0" stop-color="#76D6FF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="71" cy="48" rx="63" ry="16" fill="url(#bowl)" stroke="#204E8A" stroke-width="2" />
+  <ellipse cx="34" cy="21" rx="9.2" ry="9.2" fill="url(#azure)" stroke="#134E8D" stroke-width="1.55" />
+  <ellipse cx="31.61" cy="17.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="37.68" cy="24.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="68" cy="13" rx="9.2" ry="9.2" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="65.61" cy="9.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="71.68" cy="16.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="102" cy="21" rx="9.2" ry="9.2" fill="url(#leaf)" stroke="#146D64" stroke-width="1.55" />
+  <ellipse cx="99.61" cy="17.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="105.68" cy="24.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="51" cy="40" rx="9.2" ry="9.2" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="48.61" cy="36.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="54.68" cy="43.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="87" cy="41" rx="9.2" ry="9.2" fill="url(#azure)" stroke="#134E8D" stroke-width="1.55" />
+  <ellipse cx="84.61" cy="37.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="90.68" cy="44.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="115" cy="43" rx="9.2" ry="9.2" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="112.61" cy="39.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="118.68" cy="46.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="27" cy="47" rx="9.2" ry="9.2" fill="url(#leaf)" stroke="#146D64" stroke-width="1.55" />
+  <ellipse cx="24.61" cy="43.32" rx="3.59" ry="2.02" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="30.68" cy="50.5" rx="1.29" ry="1.29" fill="#FFFFFF" opacity="0.33" />
+  <path d="M8 48Q13 65 71 65T134 48L85 107V123Q71 132 57 123V107Z" fill="url(#funnel)" stroke="#21589A" stroke-width="2" />
+  <path d="M12 54C30 71 109 73 129 55" fill="none" stroke="#D2F7FF" stroke-width="2.6" opacity="0.9" />
+  <path d="M43 69L65 106V121" fill="none" stroke="#D5F7FF" stroke-width="3" opacity="0.75" />
+  <path d="M59 123Q71 120 83 123Q71 130 59 123Z" fill="#1A4D94" />
+  <ellipse cx="47" cy="144" rx="8" ry="8" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="44.92" cy="140.8" rx="3.12" ry="1.76" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="50.2" cy="147.04" rx="1.12" ry="1.12" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="71" cy="144" rx="8" ry="8" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="68.92" cy="140.8" rx="3.12" ry="1.76" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="74.2" cy="147.04" rx="1.12" ry="1.12" fill="#FFFFFF" opacity="0.33" />
+  <ellipse cx="95" cy="144" rx="8" ry="8" fill="url(#honey)" stroke="#AD521F" stroke-width="1.55" />
+  <ellipse cx="92.92" cy="140.8" rx="3.12" ry="1.76" fill="#FFFFFF" opacity="0.67" />
+  <ellipse cx="98.2" cy="147.04" rx="1.12" ry="1.12" fill="#FFFFFF" opacity="0.33" />
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220.7" height="151.2" viewBox="-1.6 0 220.7 151.2">
+  <!-- 1206 | 无障碍坡道 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="109" cy="142" rx="105" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="109" cy="142" rx="82.95" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M6 124L33 104L173 56H210L180 72L32 137Z" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M32 137L180 72L210 70V137Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 103v-33" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 103v-33" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M34 103v-33" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M164 62v-50" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 62v-50" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M164 62v-50" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M207 67v-52" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M207 67v-52" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M207 67v-52" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M25 72L160 12H208" fill="none" stroke="#0E1D31" stroke-width="7.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M25 72L160 12H208" fill="none" stroke="#AAC1D7" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M25 72L160 12H208" fill="none" stroke="#FFFFFF" stroke-width="1.74" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M47 128v-48" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M47 128v-48" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M47 128v-48" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M112 100v-48" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 100v-48" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M112 100v-48" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M183 72v-48" fill="none" stroke="#0E1D31" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M183 72v-48" fill="none" stroke="#476480" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M183 72v-48" fill="none" stroke="#D5E4F2" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  <path d="M18 93L183 23H207" fill="none" stroke="#0E1D31" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M18 93L183 23H207" fill="none" stroke="#AAC1D7" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M18 93L183 23H207" fill="none" stroke="#FFFFFF" stroke-width="2.03" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+</svg>

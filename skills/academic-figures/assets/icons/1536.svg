@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1536 | 空间柱状专题图 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="130" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="130" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="130" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M10 85L80 48L150 85L80 129Z" fill="url(#green)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M70 15v58a12 5 0 0 0 24 0v-58Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="82" cy="15" rx="12" ry="5" fill="url(#sky)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M73.0 23v27.84" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+  <path d="M40 52v39a12 5 0 0 0 24 0v-39Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="52" cy="52" rx="12" ry="5" fill="url(#sky)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M43.0 60v18.72" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+  <path d="M103 51v41a12 5 0 0 0 24 0v-41Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="115" cy="51" rx="12" ry="5" fill="url(#sky)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M106.0 59v19.68" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+  <path d="M69 83v26a12 5 0 0 0 24 0v-26Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="81" cy="83" rx="12" ry="5" fill="url(#sky)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M72.0 91v12.48" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+</svg>

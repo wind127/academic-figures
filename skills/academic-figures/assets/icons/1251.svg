@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="192.4" viewBox="-0.5 -1.8 157 192.4">
+  <!-- 1251 | 一次性检查手套 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F7494" />
+      <stop offset="33%" stop-color="#57D9E7" />
+      <stop offset="66%" stop-color="#25BCC8" />
+      <stop offset="100%" stop-color="#087084" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="78" cy="182" rx="74" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="78" cy="182" rx="58.46" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M43 177L44 145L12 93Q-3 64 15 66Q21 66 38 90V27Q38 12 49 13Q60 13 60 27V70L65 14Q65 3 75 4Q86 4 86 14V69L91 27Q91 12 102 13Q112 14 112 26V77L119 51Q122 39 132 40Q147 43 134 86L127 118L112 148V177Z" fill="url(#teal)" stroke="#037A89" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M43 99Q76 103 80 130M53 157Q82 147 104 157" fill="none" stroke="#037A89" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 78L46 28M73 58V16M100 60V28" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.61" />
+  <rect x="39" y="166" width="79" height="13" rx="4" fill="url(#sea)" stroke="#037A89" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

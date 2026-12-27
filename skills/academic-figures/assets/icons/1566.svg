@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1566 | 活塞小号 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E9F4FF" />
+      <stop offset="0.5" stop-color="#B7CBDA" />
+      <stop offset="1.0" stop-color="#7697B1" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#DB751A" />
+      <stop offset="0.25" stop-color="#FFF0AB" />
+      <stop offset="0.5" stop-color="#FFB637" />
+      <stop offset="0.75" stop-color="#C96713" />
+      <stop offset="1.0" stop-color="#FFC65A" />
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCE97" />
+      <stop offset="0.3333" stop-color="#EF8545" />
+      <stop offset="0.6667" stop-color="#A64132" />
+      <stop offset="1.0" stop-color="#62254E" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="123" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="123" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="123" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M13 57H93Q108 57 108 80Q108 104 82 104H41Q24 104 24 85Q24 73 45 73H114" fill="none" stroke="#243E5D" stroke-width="11" />
+  <path d="M13 57H93Q108 57 108 80Q108 104 82 104H41Q24 104 24 85Q24 73 45 73H114" fill="none" stroke="url(#gold)" stroke-width="8" />
+  <path d="M13 57H93Q108 57 108 80Q108 104 82 104H41Q24 104 24 85Q24 73 45 73H114" fill="none" stroke="#FFFFFF" stroke-width="1.44" opacity="0.35" />
+  <path d="M96 64Q130 56 142 32V102Q125 82 96 80Z" fill="url(#gold)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="142" cy="67" rx="8" ry="35" fill="url(#bronze)" stroke="#243E5D" stroke-width="2" />
+  <rect x="46" y="44" width="10" height="50" rx="4" fill="url(#gold)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="43" y="37" width="16" height="7" rx="2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="64" y="44" width="10" height="50" rx="4" fill="url(#gold)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="61" y="37" width="16" height="7" rx="2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="82" y="44" width="10" height="50" rx="4" fill="url(#gold)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="79" y="37" width="16" height="7" rx="2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.7" />
+  <rect x="5" y="47" width="9" height="21" rx="2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.7" />
+</svg>

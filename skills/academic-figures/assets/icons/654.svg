@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="99" viewBox="0 0 120 99" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 654 | 渐变无线信号 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="wifi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#D96CFA" />
+      <stop offset="0.34" stop-color="#B560F5" />
+      <stop offset="0.64" stop-color="#7359F4" />
+      <stop offset="1.0" stop-color="#376BEB" />
+    </linearGradient>
+    <linearGradient id="spot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#CB88FF" />
+      <stop offset="0.35" stop-color="#9F56F3" />
+      <stop offset="1.0" stop-color="#5754D5" />
+    </linearGradient>
+  </defs>
+  <path d="M7 36Q60 -14 113 36" fill="none" stroke="#4F43B7" stroke-width="11.6" />
+  <path d="M7 34Q60 -16 113 34" fill="none" stroke="url(#wifi)" stroke-width="11.5" />
+  <path d="M7 32Q60 -18 113 32" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.32" />
+  <path d="M23 53Q60 12 97 53" fill="none" stroke="#4F43B7" stroke-width="11.6" />
+  <path d="M23 51Q60 10 97 51" fill="none" stroke="url(#wifi)" stroke-width="11.5" />
+  <path d="M23 49Q60 8 97 49" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.32" />
+  <path d="M39 70Q60 48 81 70" fill="none" stroke="#4F43B7" stroke-width="11.6" />
+  <path d="M39 68Q60 46 81 68" fill="none" stroke="url(#wifi)" stroke-width="11.5" />
+  <path d="M39 66Q60 44 81 66" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.32" />
+  <ellipse cx="60" cy="86" rx="8.8" ry="8.8" fill="url(#spot)" stroke="#5448B9" stroke-width="1.3" />
+  <ellipse cx="57.5" cy="82.7" rx="2.9" ry="1.7" fill="#FFFFFF" opacity="0.55" />
+</svg>

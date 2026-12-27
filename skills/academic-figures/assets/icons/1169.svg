@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="228.4" height="92" viewBox="-1.7 -0.1 228.4 92">
+  <!-- 1169 | 内存条 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#506579" />
+      <stop offset="20%" stop-color="#34475C" />
+      <stop offset="61%" stop-color="#17283B" />
+      <stop offset="100%" stop-color="#0A1422" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F7494" />
+      <stop offset="33%" stop-color="#57D9E7" />
+      <stop offset="66%" stop-color="#25BCC8" />
+      <stop offset="100%" stop-color="#087084" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="112.5" cy="82" rx="108.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="112.5" cy="82" rx="85.72" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="5" y="7" width="215" height="63" rx="2" fill="url(#sea)" stroke="#126D64" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M7 40.39V10.56q0 -1.56 1.56 -1.56h206.88" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="12" y="65" width="201" height="11" fill="#126D64" />
+  <rect x="15" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="19.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="24.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="28.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="33.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="38" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="42.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="47.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="51.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="56.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="61" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="65.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="70.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="74.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="79.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="84" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="88.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="93.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="97.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="102.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="115" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="119.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="124.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="128.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="133.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="138" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="142.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="147.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="151.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="156.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="161" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="165.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="170.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="174.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="179.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="184" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="188.6" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="193.2" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="197.8" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="202.4" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="207" y="63" width="3" height="12" rx="1.17" fill="url(#gold)" />
+  <rect x="108" y="63" width="4" height="13" rx="1" fill="url(#bar)" />
+  <rect x="14" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M17.0 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="39.5" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M42.5 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="65" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M68.0 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="90.5" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M93.5 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="116" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M119.0 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="141.5" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144.5 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="167" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M170.0 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="192.5" y="18" width="21" height="34" rx="2" fill="url(#frame)" stroke="#0E1D31" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M195.5 23h13" fill="none" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="13" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="27" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="41" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="55" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="69" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="83" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="97" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="111" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="125" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="139" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="153" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="167" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="181" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="195" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+  <ellipse cx="209" cy="12" rx="1.5" ry="1.5" fill="#FFD577" />
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1579 | 橙色篮球 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <ellipse cx="80" cy="71" rx="59" ry="59" fill="url(#orange)" stroke="#243E5D" stroke-width="1.4" />
+  <g transform="rotate(26 80 72)">
+    <path d="M21 71H139M80 12V130M38 30C77 59 63 90 38 112M122 30C83 59 97 90 122 112" fill="none" stroke="#243E5D" stroke-width="3.5" />
+    <path d="M45 34Q54 24 70 20" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.7" />
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1596 | 轻量跑鞋 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M12 52Q18 28 29 36Q55 56 69 34L104 73L140 82Q158 87 149 111Q103 130 14 109Z" fill="url(#blue)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M11 89Q99 113 148 92L153 108Q105 134 11 109Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M11 72Q35 59 56 92L13 85Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M45 61L65 83L113 81M49 73L61 89L103 87" fill="none" stroke="#DBF6FF" stroke-width="4" />
+  <path d="M63 49l15 -9" fill="none" stroke="url(#ivory)" stroke-width="3.8" />
+  <path d="M71 57l15 -9" fill="none" stroke="url(#ivory)" stroke-width="3.8" />
+  <path d="M79 65l15 -9" fill="none" stroke="url(#ivory)" stroke-width="3.8" />
+  <path d="M87 73l15 -9" fill="none" stroke="url(#ivory)" stroke-width="3.8" />
+  <path d="M28 112l5 -7M42 115l5 -8M114 118l5 -8M128 114l5 -7" fill="none" stroke="#457293" stroke-width="2" />
+</svg>

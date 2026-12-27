@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1580 | 黑白足球 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#7497BC" />
+      <stop offset="0.5" stop-color="#325577" />
+      <stop offset="1.0" stop-color="#152842" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <ellipse cx="80" cy="71" rx="59" ry="59" fill="url(#ice)" stroke="#243E5D" stroke-width="1.4" />
+  <path d="M80.0 48.0L101.87 63.89L93.52 89.61L66.48 89.61L58.13 63.89Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M80.00 48.00L80.00 17.00" fill="none" stroke="#335F88" stroke-width="2" />
+  <path d="M62.08 15.84L80.0 13.0L97.92 15.84L92.68 26.78L80.0 31.0L67.32 26.78Z" fill="url(#slate)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M92.68 26.78L118.14 45.28" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M101.87 63.89L131.36 54.31" fill="none" stroke="#335F88" stroke-width="2" />
+  <path d="M126.92 36.91L135.16 53.08L138.0 71.0L125.97 69.39L118.04 58.64L118.14 45.28Z" fill="url(#slate)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M125.97 69.39L116.25 99.32" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M93.52 89.61L111.74 114.69" fill="none" stroke="#335F88" stroke-width="2" />
+  <path d="M126.92 105.09L114.09 117.92L97.92 126.16L95.73 114.23L103.51 103.36L116.25 99.32Z" fill="url(#slate)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M95.73 114.23L64.27 114.23" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M66.48 89.61L48.26 114.69" fill="none" stroke="#335F88" stroke-width="2" />
+  <path d="M62.08 126.16L45.91 117.92L33.08 105.09L43.75 99.32L56.49 103.36L64.27 114.23Z" fill="url(#slate)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M43.75 99.32L34.03 69.39" fill="none" stroke="#457293" stroke-width="1.6" />
+  <path d="M58.13 63.89L28.64 54.31" fill="none" stroke="#335F88" stroke-width="2" />
+  <path d="M22.0 71.0L24.84 53.08L33.08 36.91L41.86 45.28L41.96 58.64L34.03 69.39Z" fill="url(#slate)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M41.86 45.28L67.32 26.78" fill="none" stroke="#457293" stroke-width="1.6" />
+</svg>

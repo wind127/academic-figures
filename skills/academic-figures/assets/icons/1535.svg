@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1535 | 分区专题图 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="130" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="130" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="130" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="16" y="16" width="128" height="109" rx="5" fill="url(#ice)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M18.6 24V21Q18.6 18.4 21 18.4H138" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M17 37L48 19L69 31L58 68L21 80Z" fill="url(#green)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M76 20L139 20L138 59L99 75L63 68Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M22 84L61 75L92 86L69 120L21 119Z" fill="url(#sky)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M97 80L140 67L140 120L78 120Z" fill="url(#orange)" stroke="#243E5D" stroke-width="1.5" />
+</svg>

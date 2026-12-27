@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="291" height="198" viewBox="-30 -1 291 198" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1068 | 悬挂式铜板 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1068_bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5d8be" />
+      <stop offset="0.33" stop-color="#d5946a" />
+      <stop offset="0.67" stop-color="#ab5935" />
+      <stop offset="1" stop-color="#7e4120" />
+    </linearGradient>
+    <linearGradient id="h1068_copper" x1="0" y1="0" x2="0.9" y2="0.6">
+      <stop offset="0" stop-color="#9d370b" />
+      <stop offset="0.25" stop-color="#fc863c" />
+      <stop offset="0.5" stop-color="#ffd08d" />
+      <stop offset="0.75" stop-color="#d96b2c" />
+      <stop offset="1" stop-color="#8b310f" />
+    </linearGradient>
+    <linearGradient id="h1068_stripe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a65e25" />
+      <stop offset="0.25" stop-color="#f8b868" />
+      <stop offset="0.5" stop-color="#fffdcb" />
+      <stop offset="0.75" stop-color="#f0ae55" />
+      <stop offset="1" stop-color="#ae6428" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="103" cy="166" rx="123" ry="19.68" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="103" cy="166" rx="118.08" ry="18.89" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="103" cy="166" rx="113.16" ry="18.11" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="103" cy="166" rx="108.24" ry="17.32" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="103" cy="166" rx="103.32" ry="16.53" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="166" rx="98.4" ry="15.74" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="166" rx="93.48" ry="14.96" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="166" rx="88.56" ry="14.17" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="166" rx="83.64" ry="13.38" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="166" rx="78.72" ry="12.6" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="166" rx="73.8" ry="11.81" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="166" rx="68.88" ry="11.02" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="166" rx="63.96" ry="10.23" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(32 25) rotate(3) scale(1)">
+    <rect x="-19" y="-15" width="155" height="11" rx="2" fill="url(#h1068_stripe)" stroke="#203858" stroke-width="1.35" />
+    <rect x="7" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <rect x="91" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <path d="M-2 2H115V115L102 119H0Z" fill="url(#h1068_copper)" stroke="#7c3d22" stroke-width="1.4" />
+    <path d="M2 3H82L2 90Z" fill="#ffdcae" />
+  </g>
+  <g transform="translate(59 32) rotate(3) scale(1)">
+    <rect x="-19" y="-15" width="155" height="11" rx="2" fill="url(#h1068_stripe)" stroke="#203858" stroke-width="1.35" />
+    <rect x="7" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <rect x="91" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <path d="M-2 2H115V115L102 119H0Z" fill="url(#h1068_copper)" stroke="#7c3d22" stroke-width="1.4" />
+    <path d="M2 3H82L2 90Z" fill="#ffdcae" />
+  </g>
+  <g transform="translate(86 39) rotate(3) scale(1)">
+    <rect x="-19" y="-15" width="155" height="11" rx="2" fill="url(#h1068_stripe)" stroke="#203858" stroke-width="1.35" />
+    <rect x="7" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <rect x="91" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <path d="M-2 2H115V115L102 119H0Z" fill="url(#h1068_copper)" stroke="#7c3d22" stroke-width="1.4" />
+    <path d="M2 3H82L2 90Z" fill="#ffdcae" />
+  </g>
+  <g transform="translate(113 46) rotate(3) scale(1)">
+    <rect x="-19" y="-15" width="155" height="11" rx="2" fill="url(#h1068_stripe)" stroke="#203858" stroke-width="1.35" />
+    <rect x="7" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <rect x="91" y="-14" width="17" height="24" rx="3" fill="url(#h1068_bronze)" stroke="#203858" stroke-width="1.35" />
+    <path d="M-2 2H115V115L102 119H0Z" fill="url(#h1068_copper)" stroke="#7c3d22" stroke-width="1.4" />
+    <path d="M2 3H82L2 90Z" fill="#ffdcae" />
+  </g>
+</svg>

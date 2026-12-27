@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="125.3" viewBox="-1 -0.1 194 125.3">
+  <!-- 1265 | 电子货架标签 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF9996" />
+      <stop offset="50%" stop-color="#EF5867" />
+      <stop offset="100%" stop-color="#B22347" />
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A9CCDC" />
+      <stop offset="50%" stop-color="#D6EFF6" />
+      <stop offset="100%" stop-color="#EEF8FF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="96" cy="116" rx="92" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="96" cy="116" rx="72.68" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M5 41l12 -11h169l-12 11Z" fill="url(#shell)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M174 41l12 -11v43l-12 11Z" fill="url(#casing)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="5" y="41" width="169" height="43" rx="2" fill="url(#casing)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M7 63.790000000000006V44.56q0 -1.56 1.56 -1.56h160.88" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="7" y="57" width="166" height="18" rx="2" fill="url(#satin)" stroke="#476480" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="29" y="6" width="128" height="103" rx="10" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M31 60.59V15.8q0 -7.800000000000001 7.800000000000001 -7.800000000000001h107.4" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="38" y="15" width="110" height="83" rx="3.7" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="41" y="18" width="104" height="77" rx="1.5" fill="url(#lcd)" stroke="#7C97B1" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M42 19 h102 v16.6 q-44.0 0 -102 31.54Z" fill="#FFFFFF" opacity="0.38" />
+  <rect x="48" y="24" width="36" height="39" rx="3" fill="url(#teal)" />
+  <rect x="94" y="24" width="45" height="12" rx="2" fill="url(#red)" />
+  <rect x="94" y="44" width="41" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="94" y="51" width="41" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="94" y="58" width="26.65" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="50" y="71" width="2" height="15" fill="url(#casing)" />
+  <rect x="57" y="71" width="3" height="15" fill="url(#casing)" />
+  <rect x="64" y="71" width="4" height="15" fill="url(#casing)" />
+  <rect x="71" y="71" width="5" height="15" fill="url(#casing)" />
+  <rect x="78" y="71" width="2" height="15" fill="url(#casing)" />
+  <rect x="85" y="71" width="3" height="15" fill="url(#casing)" />
+  <rect x="92" y="71" width="4" height="15" fill="url(#casing)" />
+  <rect x="99" y="71" width="5" height="15" fill="url(#casing)" />
+  <rect x="106" y="71" width="2" height="15" fill="url(#casing)" />
+  <rect x="113" y="71" width="3" height="15" fill="url(#casing)" />
+  <rect x="120" y="71" width="4" height="15" fill="url(#casing)" />
+  <rect x="127" y="71" width="5" height="15" fill="url(#casing)" />
+  <rect x="134" y="71" width="2" height="15" fill="url(#casing)" />
+</svg>

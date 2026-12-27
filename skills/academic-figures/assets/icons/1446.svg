@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="114" viewBox="0 0 115 114">
+  <!-- 1446 | 方孔古钱 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#a6693f" />
+      <stop offset="33.33%" stop-color="#fbc77e" />
+      <stop offset="66.67%" stop-color="#e3a45f" />
+      <stop offset="100.0%" stop-color="#975536" />
+    </linearGradient>
+    <linearGradient id="amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#d97825" />
+      <stop offset="33.33%" stop-color="#ffed89" />
+      <stop offset="66.67%" stop-color="#f9b941" />
+      <stop offset="100.0%" stop-color="#c67c20" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="57.5" cy="104" rx="50.6" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="57.5" cy="104" rx="44.5" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="57.5" cy="104" rx="36.9" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M14 53 a46 46 0 1 0 92 0 a46 46 0 1 0 -92 0Z M42 41 H66 V65 H42Z" fill="url(#wood)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 53 a46 46 0 1 0 92 0 a46 46 0 1 0 -92 0Z M42 41 H66 V65 H42Z" fill="url(#amber)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="54" cy="53" r="37" fill="none" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <circle cx="54" cy="53" r="40" fill="none" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.7" />
+  <rect x="38" y="37" width="32" height="32" rx="1" fill="none" stroke="#7c4528" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M48 32 h13 v-8.84 h-9.36 v5.46 h5.8500000000000005 v-2.08" fill="none" stroke="#7c4528" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M48 83 h13 v-8.84 h-9.36 v5.46 h5.8500000000000005 v-2.08" fill="none" stroke="#7c4528" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21 59 h13 v-8.84 h-9.36 v5.46 h5.8500000000000005 v-2.08" fill="none" stroke="#7c4528" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M73 59 h13 v-8.84 h-9.36 v5.46 h5.8500000000000005 v-2.08" fill="none" stroke="#7c4528" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13 50 Q17 17 52 12 M40 40 V66" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.71" />
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="112" viewBox="0 0 140 112">
+  <!-- 646 | 网页分析看板 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0.0%" stop-color="#bedafb" />
+      <stop offset="50.0%" stop-color="#6995ca" />
+      <stop offset="100.0%" stop-color="#5771a5" />
+    </linearGradient>
+    <linearGradient id="paper" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#f7faff" />
+      <stop offset="100.0%" stop-color="#d6eafa" />
+    </linearGradient>
+    <linearGradient id="head" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#54b7fa" />
+      <stop offset="50.0%" stop-color="#277cee" />
+      <stop offset="100.0%" stop-color="#4d40d7" />
+    </linearGradient>
+    <linearGradient id="chart" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#96eeff" />
+      <stop offset="50.0%" stop-color="#1faff8" />
+      <stop offset="100.0%" stop-color="#3058e6" />
+    </linearGradient>
+    <linearGradient id="slice" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffd275" />
+      <stop offset="100.0%" stop-color="#ff9349" />
+    </linearGradient>
+    <linearGradient id="bars" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#48edef" />
+      <stop offset="50.0%" stop-color="#14a8d4" />
+      <stop offset="100.0%" stop-color="#236acb" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="71" cy="102" rx="65" ry="8" fill="#122e56" opacity="0.055" />
+  <ellipse cx="71" cy="102" rx="57.2" ry="7.0" fill="#122e56" opacity="0.08" />
+  <ellipse cx="71" cy="102" rx="47.4" ry="5.8" fill="#122e56" opacity="0.11" />
+  <rect x="5" y="8" width="130" height="96" rx="10" fill="url(#edge)" stroke="#213f7c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="5" y="5" width="130" height="95" rx="10" fill="url(#paper)" stroke="#2a4884" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M5 29 V15 Q5 5 15 5 H125 Q135 5 135 15 V29Z" fill="url(#head)" stroke="#245aa4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 15 Q9 8 16 8 H123" fill="none" stroke="#a9ebff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <circle cx="16" cy="18" r="3" fill="#ffdc9e" />
+  <circle cx="26" cy="18" r="3" fill="#b6f9ff" />
+  <circle cx="36" cy="18" r="3" fill="#e0edff" />
+  <rect x="56" y="14" width="69" height="8" rx="4" fill="#cdecff" opacity="0.91" />
+  <path d="M44 41 A25 25 0 1 0 69 66 H44Z" fill="url(#chart)" stroke="#1367b5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49 36 A25 25 0 0 1 74 61 H49Z" fill="url(#slice)" stroke="#c26927" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21 68 A23 23 0 0 1 41 44" fill="none" stroke="#c4f5ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  <rect x="81" y="71" width="10" height="17" rx="2" fill="url(#bars)" stroke="#1363b0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M83 74 H88" fill="none" stroke="#aaf8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <rect x="96" y="58" width="10" height="30" rx="2" fill="url(#bars)" stroke="#1363b0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M98 61 H103" fill="none" stroke="#aaf8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <rect x="111" y="43" width="10" height="45" rx="2" fill="url(#bars)" stroke="#1363b0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M113 46 H118" fill="none" stroke="#aaf8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+  <path d="M78 89 H125" fill="none" stroke="#3e679c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

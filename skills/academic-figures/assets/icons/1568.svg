@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1568 | 横笛 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#617D9B" />
+      <stop offset=".13" stop-color="#E7F1FF" />
+      <stop offset=".27" stop-color="#FBFDFF" />
+      <stop offset=".48" stop-color="#A1B4CA" />
+      <stop offset=".75" stop-color="#667D96" />
+      <stop offset="1" stop-color="#B9CEE6" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="117" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="117" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="117" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <g transform="rotate(-27 80 72)">
+    <rect x="10" y="61" width="141" height="24" rx="6" fill="url(#steel)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M12.6 70V67Q12.6 63.4 16 63.4H144" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <rect x="17" y="58" width="6" height="30" rx="2" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+    <rect x="44" y="58" width="6" height="30" rx="2" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+    <rect x="122" y="58" width="6" height="30" rx="2" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+    <rect x="139" y="58" width="6" height="30" rx="2" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+    <ellipse cx="31" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="54" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="66" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="78" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="90" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="102" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="114" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="133" cy="73" rx="4.8" ry="4.8" fill="url(#deep)" stroke="#243E5D" stroke-width="1.15" />
+  </g>
+</svg>

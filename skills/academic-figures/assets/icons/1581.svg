@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1581 | 双缝线棒球 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <ellipse cx="80" cy="71" rx="58" ry="58" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.4" />
+  <g transform="rotate(25 80 72)">
+    <g transform="rotate(0 80 72)">
+      <path d="M49 22Q96 73 49 120" fill="none" stroke="#CA303E" stroke-width="2.5" />
+      <path d="M51.18 27.17L56.18 32.17L61.18 27.17" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M57.06 35.33L62.06 40.33L67.06 35.33" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M61.62 43.50L66.62 48.50L71.62 43.50" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M64.89 51.67L69.89 56.67L74.89 51.67" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M66.85 59.83L71.85 64.83L76.85 59.83" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M67.50 68.00L72.50 73.00L77.50 68.00" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M66.85 76.17L71.85 81.17L76.85 76.17" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M64.89 84.33L69.89 89.33L74.89 84.33" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M61.62 92.50L66.62 97.50L71.62 92.50" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M57.06 100.67L62.06 105.67L67.06 100.67" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M51.18 108.83L56.18 113.83L61.18 108.83" fill="none" stroke="#BB3549" stroke-width="1.9" />
+    </g>
+    <g transform="rotate(180 80 72)">
+      <path d="M49 22Q96 73 49 120" fill="none" stroke="#CA303E" stroke-width="2.5" />
+      <path d="M51.18 27.17L56.18 32.17L61.18 27.17" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M57.06 35.33L62.06 40.33L67.06 35.33" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M61.62 43.50L66.62 48.50L71.62 43.50" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M64.89 51.67L69.89 56.67L74.89 51.67" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M66.85 59.83L71.85 64.83L76.85 59.83" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M67.50 68.00L72.50 73.00L77.50 68.00" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M66.85 76.17L71.85 81.17L76.85 76.17" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M64.89 84.33L69.89 89.33L74.89 84.33" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M61.62 92.50L66.62 97.50L71.62 92.50" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M57.06 100.67L62.06 105.67L67.06 100.67" fill="none" stroke="#BB3549" stroke-width="1.9" />
+      <path d="M51.18 108.83L56.18 113.83L61.18 108.83" fill="none" stroke="#BB3549" stroke-width="1.9" />
+    </g>
+  </g>
+</svg>

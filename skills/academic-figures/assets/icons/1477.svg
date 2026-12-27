@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1477 | 四棱锥 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="130" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="130" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="130" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M12 92L80 9L86 127Z" fill="url(#green)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M16 89L80 14" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.7" />
+  <path d="M86 127L80 9L149 79Z" fill="url(#teal)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M90 124L80 14" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.7" />
+  <path d="M72.00 64.00L64.80 67.36" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M60.00 69.60L52.80 72.96" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M48.00 75.20L40.80 78.56" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M36.00 80.80L28.80 84.16" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M24.00 86.40L16.80 89.76" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M72.00 64.00L81.24 65.80" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M87.40 67.00L96.64 68.80" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M102.80 70.00L112.04 71.80" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M118.20 73.00L127.44 74.80" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M133.60 76.00L142.84 77.80" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M72.00 64.00L72.96 57.40" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M73.60 53.00L74.56 46.40" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M75.20 42.00L76.16 35.40" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M76.80 31.00L77.76 24.40" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+  <path d="M78.40 20.00L79.36 13.40" fill="none" stroke="#243E5D" stroke-width="1.5" opacity="0.8" />
+</svg>

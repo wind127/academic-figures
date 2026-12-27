@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="287.5" height="194.1" viewBox="-8.1 -1.4 287.5 194.1" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 844 | 地铁列车 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h844_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h844_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h844_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h844_tire" x1="0.2" y1="0.1" x2="0.82" y2="0.9">
+      <stop offset="0" stop-color="#5f7494" />
+      <stop offset="0.5" stop-color="#1c2b42" />
+      <stop offset="1" stop-color="#060e21" />
+    </linearGradient>
+    <linearGradient id="h844_round" x1="0.2" y1="0.04" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#fffefc" />
+      <stop offset="0.33" stop-color="#a8cced" />
+      <stop offset="0.67" stop-color="#5f80a8" />
+      <stop offset="1" stop-color="#1c3251" />
+    </linearGradient>
+    <linearGradient id="h844_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+    <linearGradient id="h844_sky" x1="0.2" y1="-0.1" x2="0.75" y2="0.92">
+      <stop offset="0" stop-color="#c7f0fd" />
+      <stop offset="0.33" stop-color="#649bb9" />
+      <stop offset="0.67" stop-color="#2c5578" />
+      <stop offset="1" stop-color="#13324b" />
+    </linearGradient>
+    <linearGradient id="h844_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+    <linearGradient id="h844_lime" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#caf7d1" />
+      <stop offset="0.25" stop-color="#43cbae" />
+      <stop offset="0.5" stop-color="#00998a" />
+      <stop offset="0.75" stop-color="#007273" />
+      <stop offset="1" stop-color="#005773" />
+    </linearGradient>
+    <linearGradient id="h844_wind" x1="0.2" y1="-0.08" x2="0.72" y2="0.83">
+      <stop offset="0" stop-color="#cae5f2" />
+      <stop offset="0.33" stop-color="#77b3d1" />
+      <stop offset="0.67" stop-color="#326180" />
+      <stop offset="1" stop-color="#1d4164" />
+    </linearGradient>
+    <linearGradient id="h844_teal" x1="0.1" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#bef7f0" />
+      <stop offset="0.25" stop-color="#69d5d9" />
+      <stop offset="0.5" stop-color="#3c9caf" />
+      <stop offset="0.75" stop-color="#247c9a" />
+      <stop offset="1" stop-color="#225370" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="130" cy="174" rx="131" ry="14" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="130" cy="174" rx="125.76" ry="13.44" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="130" cy="174" rx="120.52" ry="12.88" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="130" cy="174" rx="115.28" ry="12.32" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="130" cy="174" rx="110.04" ry="11.76" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="130" cy="174" rx="104.8" ry="11.2" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="130" cy="174" rx="99.56" ry="10.64" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="130" cy="174" rx="94.32" ry="10.08" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="130" cy="174" rx="89.08" ry="9.52" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="130" cy="174" rx="83.84" ry="8.96" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="130" cy="174" rx="78.6" ry="8.4" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="130" cy="174" rx="73.36" ry="7.84" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="130" cy="174" rx="68.12" ry="7.28" fill="#223c5e" opacity="0.02" />
+  <rect x="0" y="163" width="272" height="9" rx="1" fill="url(#h844_lead)" stroke="#203858" stroke-width="1" />
+  <rect x="30" y="137" width="59" height="15" rx="4" fill="url(#h844_dark)" stroke="#203858" stroke-width="1.3" />
+  <circle cx="39" cy="152" r="10.56" fill="url(#h844_tire)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="39" cy="152" r="6.16" fill="url(#h844_round)" stroke="#203858" stroke-width="1" />
+  <circle cx="39" cy="152" r="2.64" fill="url(#h844_dark)" />
+  <circle cx="74" cy="152" r="10.56" fill="url(#h844_tire)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="74" cy="152" r="6.16" fill="url(#h844_round)" stroke="#203858" stroke-width="1" />
+  <circle cx="74" cy="152" r="2.64" fill="url(#h844_dark)" />
+  <path d="M39 152L73 152" fill="none" stroke="#455976" stroke-width="3.3" />
+  <rect x="157" y="137" width="59" height="15" rx="4" fill="url(#h844_dark)" stroke="#203858" stroke-width="1.3" />
+  <circle cx="166" cy="152" r="10.56" fill="url(#h844_tire)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="166" cy="152" r="6.16" fill="url(#h844_round)" stroke="#203858" stroke-width="1" />
+  <circle cx="166" cy="152" r="2.64" fill="url(#h844_dark)" />
+  <circle cx="201" cy="152" r="10.56" fill="url(#h844_tire)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="201" cy="152" r="6.16" fill="url(#h844_round)" stroke="#203858" stroke-width="1" />
+  <circle cx="201" cy="152" r="2.64" fill="url(#h844_dark)" />
+  <path d="M166 152L200 152" fill="none" stroke="#455976" stroke-width="3.3" />
+  <path d="M14 133V35Q14 15 37 15H219Q241 15 244 41L255 125L239 142H21Z" fill="url(#h844_pearl)" stroke="#203858" stroke-width="1.7" />
+  <path d="M15 43L155 37L155 125L15 128Z" fill="url(#h844_teal)" />
+  <path d="M150 21H222Q241 21 242 55L249 106H151Z" fill="url(#h844_dark)" stroke="#203858" stroke-width="1.3" />
+  <rect x="159" y="28" width="71" height="13" rx="4" fill="#0e192d" stroke="#7893ad" stroke-width="1" />
+  <path d="M157 47H235L240 94H158Z" fill="url(#h844_wind)" stroke="#203858" stroke-width="1.15" />
+  <path d="M159 49H206L179 90H158Z" fill="#eefbff" opacity="0.32" />
+  <rect x="20" y="45" width="39" height="82" rx="4" fill="url(#h844_alTop)" stroke="#203858" stroke-width="1" />
+  <rect x="24" y="50" width="31" height="43" rx="4" fill="url(#h844_sky)" stroke="#203858" stroke-width="1" />
+  <path d="M39.5 45L39.5 126" fill="none" stroke="#203858" stroke-width="1.6" />
+  <rect x="93" y="45" width="39" height="82" rx="4" fill="url(#h844_alTop)" stroke="#203858" stroke-width="1" />
+  <rect x="97" y="50" width="31" height="43" rx="4" fill="url(#h844_sky)" stroke="#203858" stroke-width="1" />
+  <path d="M112.5 45L112.5 126" fill="none" stroke="#203858" stroke-width="1.6" />
+  <rect x="63" y="49" width="26" height="44" rx="3" fill="url(#h844_sky)" stroke="#203858" stroke-width="1.2" />
+  <path d="M150 103H252V131L240 144H152Z" fill="url(#h844_lime)" stroke="#203858" stroke-width="1" />
+  <rect x="156" y="110" width="16" height="7" rx="2" fill="url(#h844_alTop)" stroke="#203858" stroke-width="1" />
+  <path d="M159 111.8L166 111.8" fill="none" stroke="#fff5e2" stroke-width="1.4" opacity="0.78" />
+  <rect x="226" y="110" width="16" height="7" rx="2" fill="url(#h844_alTop)" stroke="#203858" stroke-width="1" />
+  <path d="M229 111.8L236 111.8" fill="none" stroke="#fff5e2" stroke-width="1.4" opacity="0.78" />
+  <rect x="184" y="131" width="33" height="17" rx="4" fill="url(#h844_dark)" stroke="#203858" stroke-width="1" />
+  <rect x="42" y="7" width="58" height="9" rx="2" fill="url(#h844_chrome)" stroke="#203858" stroke-width="1.4" />
+</svg>

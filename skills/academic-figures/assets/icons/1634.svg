@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="283.4" height="124.4" viewBox="-2.7 -1.4 283.4 124.4">
+  <!-- 1634 | 铜缆网络配线架 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102744" />
+      <stop offset="33%" stop-color="#2A577C" />
+      <stop offset="66%" stop-color="#1E334E" />
+      <stop offset="100%" stop-color="#0F1C31" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="139" cy="112" rx="135" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="139" cy="112" rx="106.65" ry="2.72" fill="#183654" opacity="0.12" />
+  <g transform="translate(24 38)">
+    <path d="M0 6Q0 1 6 0l30 -31h198q7 0 7 6v48q0 6 -6 9l-30 31H7Q0 62 0 56Z" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M2 3l30 -33q3 -1 8 -1h195q7 0 5 4l-30 31Z" fill="url(#satin)" stroke="#476480" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="0" y="0" width="211" height="62" rx="6" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M2 32.86V6.68q0 -4.68 4.68 -4.68h196.64" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+    <path d="M7 2H204Q209 2 209 7" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" opacity="0.6" />
+  </g>
+  <rect x="6" y="40" width="20" height="57" rx="3" fill="url(#metal)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 70.21000000000001V44.34q0 -2.34 2.34 -2.34h10.32" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="10" y="51" width="12" height="6" rx="3" fill="url(#casing)" stroke="#0E1D31" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="10" y="84" width="12" height="6" rx="3" fill="url(#casing)" stroke="#0E1D31" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="235" y="40" width="20" height="57" rx="3" fill="url(#metal)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M237 70.21000000000001V44.34q0 -2.34 2.34 -2.34h10.32" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="239" y="51" width="12" height="6" rx="3" fill="url(#casing)" stroke="#0E1D31" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="239" y="84" width="12" height="6" rx="3" fill="url(#casing)" stroke="#0E1D31" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(31 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="31" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="31" y="88" width="23" height="5" rx="1" fill="url(#teal)" />
+  <g transform="translate(56 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="56" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="56" y="88" width="23" height="5" rx="1" fill="url(#teal)" />
+  <g transform="translate(81 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="81" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="81" y="88" width="23" height="5" rx="1" fill="url(#teal)" />
+  <g transform="translate(106 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="106" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="106" y="88" width="23" height="5" rx="1" fill="url(#teal)" />
+  <g transform="translate(131 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="131" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="131" y="88" width="23" height="5" rx="1" fill="url(#azure)" />
+  <g transform="translate(156 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="156" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="156" y="88" width="23" height="5" rx="1" fill="url(#azure)" />
+  <g transform="translate(181 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="181" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="181" y="88" width="23" height="5" rx="1" fill="url(#azure)" />
+  <g transform="translate(206 61) scale(0.59)">
+    <rect x="0" y="0" width="40" height="36" rx="3" fill="url(#metal)" stroke="#0E1D31" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 5H36V25H29V29H25V32H15V29H11V25H4Z" fill="url(#blueGlass)" stroke="#0E1D31" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M4 25V5H36" fill="none" stroke="#D5E4F2" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.83" />
+    <rect x="7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="10.45" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="13.9" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="17.35" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="20.8" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="24.25" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="27.7" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+    <rect x="31.15" y="8" width="2" height="8" rx="0.4" fill="url(#gold)" />
+  </g>
+  <rect x="206" y="47" width="23" height="9" rx="1" fill="url(#shell)" />
+  <rect x="206" y="88" width="23" height="5" rx="1" fill="url(#azure)" />
+  <path d="M48 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M53 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M57 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M73 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M78 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M82 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M98 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M103 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M107 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M123 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M128 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M132 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M148 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M153 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M157 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M173 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M178 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M182 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M198 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M203 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M207 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M223 31l14 -15h15l-14 15Z" fill="url(#casing)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M228 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M232 28l9 -10" fill="none" stroke="#AAC1D7" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

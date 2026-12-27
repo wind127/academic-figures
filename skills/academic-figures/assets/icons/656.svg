@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="110" viewBox="0 0 216 110" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 656 | 双向数据包序列 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#A9E7FF" />
+      <stop offset="0.55" stop-color="#409CFA" />
+      <stop offset="1.0" stop-color="#176BD2" />
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFE49E" />
+      <stop offset="0.55" stop-color="#F6A53A" />
+      <stop offset="1.0" stop-color="#D96817" />
+    </linearGradient>
+  </defs>
+  <g id="send">
+    <path d="M7 25H186V15L209 29L186 43V33H7Z" fill="#18568D" />
+    <rect x="19" y="11" width="46" height="36" rx="5" fill="url(#blue)" stroke="#18568D" stroke-width="2" />
+    <path d="M23 18v-2q0 -1 2 -1h34" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+    <path d="M29 14v30" fill="none" stroke="#18568D" stroke-width="1.65" opacity="0.75" />
+    <rect x="78" y="11" width="24" height="36" rx="5" fill="url(#blue)" stroke="#18568D" stroke-width="2" />
+    <path d="M82 18v-2q0 -1 2 -1h12" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+    <rect x="115" y="11" width="53" height="36" rx="5" fill="url(#blue)" stroke="#18568D" stroke-width="2" />
+    <path d="M119 18v-2q0 -1 2 -1h41" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+    <path d="M125 14v30" fill="none" stroke="#18568D" stroke-width="1.65" opacity="0.75" />
+  </g>
+  <g id="receive">
+    <path d="M209 77H30V67L7 81L30 95V85H209Z" fill="#9F521B" />
+    <rect x="44" y="63" width="41" height="36" rx="5" fill="url(#amber)" stroke="#9F521B" stroke-width="2" />
+    <path d="M48 70v-2q0 -1 2 -1h29" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+    <path d="M54 66v30" fill="none" stroke="#9F521B" stroke-width="1.65" opacity="0.75" />
+    <rect x="102" y="63" width="56" height="36" rx="5" fill="url(#amber)" stroke="#9F521B" stroke-width="2" />
+    <path d="M106 70v-2q0 -1 2 -1h44" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+    <path d="M112 66v30" fill="none" stroke="#9F521B" stroke-width="1.65" opacity="0.75" />
+    <rect x="169" y="63" width="28" height="36" rx="5" fill="url(#amber)" stroke="#9F521B" stroke-width="2" />
+    <path d="M173 70v-2q0 -1 2 -1h16" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.8" />
+  </g>
+</svg>

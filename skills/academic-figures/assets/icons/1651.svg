@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="203" viewBox="0 0 290 203" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1651 | 菊花链拓扑 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="glaze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#ADE7FF" />
+      <stop offset="0.3333" stop-color="#399FE6" />
+      <stop offset="0.6667" stop-color="#226ACE" />
+      <stop offset="1.0" stop-color="#11295C" />
+    </linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A3FDF6" />
+      <stop offset="0.3333" stop-color="#3EDBC3" />
+      <stop offset="0.6667" stop-color="#0E9EAD" />
+      <stop offset="1.0" stop-color="#025676" />
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#598AB2" />
+      <stop offset="0.5" stop-color="#2C4F7C" />
+      <stop offset="1.0" stop-color="#152C58" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(0 2) scale(1)">
+    <path d="M51 49h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#304874" stroke-width="9.4" opacity="0.12" />
+  </g>
+  <path d="M51 49h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#0B5367" stroke-width="9.0" />
+  <path d="M51 49h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#27BBAF" stroke-width="7.4" />
+  <path d="M51 49h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#DAF8FF" stroke-width="1.776" opacity="0.68" />
+  <g transform="translate(0 2) scale(1)">
+    <path d="M145 99h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#304874" stroke-width="9.4" opacity="0.12" />
+  </g>
+  <path d="M145 99h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#0B5367" stroke-width="9.0" />
+  <path d="M145 99h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#27BBAF" stroke-width="7.4" />
+  <path d="M145 99h52q9 0 9 9v32q0 9 9 9h24" fill="none" stroke="#DAF8FF" stroke-width="1.776" opacity="0.68" />
+  <g transform="translate(51 49) scale(1.24)">
+    <ellipse cx="0" cy="32" rx="31" ry="6" fill="#19365A" opacity="0.05" />
+    <ellipse cx="0" cy="32" rx="26.35" ry="5.1" fill="#19365A" opacity="0.07" />
+    <ellipse cx="0" cy="32" rx="21.08" ry="4.08" fill="#19365A" opacity="0.09" />
+    <path d="M-25 -20L-10 -29L25 -23L10 -14Z" fill="url(#ice)" stroke="#21426A" stroke-width="1.15" />
+    <path d="M10 -14L25 -23L25 19L10 29Z" fill="url(#front)" stroke="#193857" stroke-width="1.15" />
+    <g transform="translate(-25 -20) scale(1)">
+      <g transform="matrix(1 .17 0 1 0 0)">
+        <rect x="0" y="0" width="35" height="43" rx="3" fill="url(#glaze)" stroke="#21426A" stroke-width="1.1" />
+        <rect x="3" y="4" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 7h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="8.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="8.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="16" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 19h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="20.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="20.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="28" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 31h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="32.5" rx="2.25" ry="2.25" fill="#FFC048" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="32.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+      </g>
+    </g>
+    <path d="M-23 -20L10 -14L24 -22" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.87" />
+    <path d="M14 10l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 14l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 18l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+  </g>
+  <g transform="translate(145 99) scale(1.24)">
+    <ellipse cx="0" cy="32" rx="31" ry="6" fill="#19365A" opacity="0.05" />
+    <ellipse cx="0" cy="32" rx="26.35" ry="5.1" fill="#19365A" opacity="0.07" />
+    <ellipse cx="0" cy="32" rx="21.08" ry="4.08" fill="#19365A" opacity="0.09" />
+    <path d="M-25 -20L-10 -29L25 -23L10 -14Z" fill="url(#ice)" stroke="#21426A" stroke-width="1.15" />
+    <path d="M10 -14L25 -23L25 19L10 29Z" fill="url(#front)" stroke="#193857" stroke-width="1.15" />
+    <g transform="translate(-25 -20) scale(1)">
+      <g transform="matrix(1 .17 0 1 0 0)">
+        <rect x="0" y="0" width="35" height="43" rx="3" fill="url(#jade)" stroke="#21426A" stroke-width="1.1" />
+        <rect x="3" y="4" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 7h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="8.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="8.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="16" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 19h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="20.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="20.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="28" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 31h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="32.5" rx="2.25" ry="2.25" fill="#FFC048" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="32.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+      </g>
+    </g>
+    <path d="M-23 -20L10 -14L24 -22" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.87" />
+    <path d="M14 10l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 14l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 18l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+  </g>
+  <g transform="translate(239 149) scale(1.24)">
+    <ellipse cx="0" cy="32" rx="31" ry="6" fill="#19365A" opacity="0.05" />
+    <ellipse cx="0" cy="32" rx="26.35" ry="5.1" fill="#19365A" opacity="0.07" />
+    <ellipse cx="0" cy="32" rx="21.08" ry="4.08" fill="#19365A" opacity="0.09" />
+    <path d="M-25 -20L-10 -29L25 -23L10 -14Z" fill="url(#ice)" stroke="#21426A" stroke-width="1.15" />
+    <path d="M10 -14L25 -23L25 19L10 29Z" fill="url(#front)" stroke="#193857" stroke-width="1.15" />
+    <g transform="translate(-25 -20) scale(1)">
+      <g transform="matrix(1 .17 0 1 0 0)">
+        <rect x="0" y="0" width="35" height="43" rx="3" fill="url(#glaze)" stroke="#21426A" stroke-width="1.1" />
+        <rect x="3" y="4" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 7h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="8.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="8.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="16" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 19h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="20.5" rx="2.25" ry="2.25" fill="#42FEC7" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="20.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+        <rect x="3" y="28" width="29" height="9" rx="1.6" fill="url(#deep)" stroke="#193857" stroke-width="0.8" />
+        <path d="M6 31h12" fill="none" stroke="#C6E9FF" stroke-width="2" />
+        <ellipse cx="27" cy="32.5" rx="2.25" ry="2.25" fill="#FFC048" stroke="#153C5C" stroke-width="0.85" />
+        <ellipse cx="26.5" cy="32.0" rx="0.86" ry="0.6" fill="#FFFFFF" />
+      </g>
+    </g>
+    <path d="M-23 -20L10 -14L24 -22" fill="none" stroke="#FFFFFF" stroke-width="1.2" opacity="0.87" />
+    <path d="M14 10l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 14l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+    <path d="M14 18l8 -5" fill="none" stroke="#0E2546" stroke-width="1.7" />
+  </g>
+</svg>

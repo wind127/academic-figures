@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="115" viewBox="0 0 139 115">
+  <!-- 1412 | 结球生菜 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="fern" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#98dc50" />
+      <stop offset="50.0%" stop-color="#43ae55" />
+      <stop offset="100.0%" stop-color="#147e57" />
+    </linearGradient>
+    <linearGradient id="sprig" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#d2f265" />
+      <stop offset="50.0%" stop-color="#7bc952" />
+      <stop offset="100.0%" stop-color="#368d42" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="69.5" cy="105" rx="61.2" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="69.5" cy="105" rx="53.9" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="69.5" cy="105" rx="44.7" ry="4.4" fill="#122e56" opacity="0.11" />
+  <ellipse cx="28" cy="56" rx="21" ry="31" fill="url(#sprig)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="103" cy="46" rx="28" ry="28" fill="url(#sprig)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="69" cy="35" rx="33" ry="27" fill="url(#sprig)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="43" cy="40" rx="26" ry="27" fill="url(#sprig)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="85" cy="58" rx="33" ry="38" fill="url(#sprig)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M69 102 Q3 110 12 54 Q69 42 82 91Z" fill="url(#leaf)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M39 106 Q62 52 122 57 Q130 105 73 106Z" fill="url(#fern)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M49 98 Q72 75 110 68" fill="none" stroke="#e6faaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20 62 Q51 67 59 88" fill="none" stroke="#e6faaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M43 23 Q69 43 65 68" fill="none" stroke="#e6faaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M70 33 Q84 36 87 57" fill="none" stroke="#e6faaa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

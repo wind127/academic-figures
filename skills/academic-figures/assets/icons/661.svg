@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="150" viewBox="0 0 128 150" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 661 | 验证盾牌 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#73859F" />
+      <stop offset="0.17" stop-color="#E9FBFF" />
+      <stop offset="0.25" stop-color="#FFFFFF" />
+      <stop offset="0.47" stop-color="#95ACC7" />
+      <stop offset="0.67" stop-color="#D1E7FA" />
+      <stop offset="1" stop-color="#7189A6" />
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#6DE9F9" />
+      <stop offset="0.39" stop-color="#16A5CA" />
+      <stop offset="0.66" stop-color="#1476BA" />
+      <stop offset="1.0" stop-color="#1B4A98" />
+    </linearGradient>
+    <linearGradient id="light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C1FCFF" stop-opacity="0.67" />
+      <stop offset="1" stop-color="#B1EDFF" stop-opacity="0.09" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="143" rx="42" ry="4" fill="#19365A" opacity="0.05" />
+  <ellipse cx="64" cy="143" rx="35.7" ry="3.4" fill="#19365A" opacity="0.07" />
+  <ellipse cx="64" cy="143" rx="28.56" ry="2.72" fill="#19365A" opacity="0.09" />
+  <path d="M64 4C81 16 100 21 121 24V64C121 104 98 126 64 142C30 126 7 104 7 64V24Q41 19 64 4Z" fill="url(#silver)" stroke="#364F72" stroke-width="2.1" />
+  <path d="M64 14C83 25 95 27 112 31V65C112 97 94 116 64 132C34 116 16 97 16 65V31Q42 26 64 14Z" fill="url(#shield)" stroke="#385576" stroke-width="1.8" />
+  <path d="M64 17Q40 30 19 33V64Q20 102 64 128Z" fill="url(#light)" />
+  <path d="M21 67V35Q44 30 64 19Q82 30 106 34" fill="none" stroke="#D8FCFF" stroke-width="2.3" opacity="0.74" />
+  <path d="M40 73L57 89L90 52" fill="none" stroke="#115492" stroke-width="13" />
+  <path d="M40 70L57 86L90 49" fill="none" stroke="#FFFFFF" stroke-width="12" />
+</svg>

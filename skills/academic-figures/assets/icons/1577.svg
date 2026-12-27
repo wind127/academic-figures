@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1577 | 楔形吸声板 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E9F4FF" />
+      <stop offset="0.5" stop-color="#B7CBDA" />
+      <stop offset="1.0" stop-color="#7697B1" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="slate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#7497BC" />
+      <stop offset="0.5" stop-color="#325577" />
+      <stop offset="1.0" stop-color="#152842" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="133" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="133" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="133" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M19 27L32 18L140 18L127 27Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M127 27L140 18L140 115L127 124Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="19" y="27" width="108" height="97" rx="1.6" fill="url(#slate)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M21.6 31.6V28.6Q21.6 29.4 20.6 29.4H124.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M20 49L33 27L46 49Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M33 27L46 49L46 29Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M47 49L60 27L73 49Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M60 27L73 49L73 29Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M74 49L87 27L100 49Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M87 27L100 49L100 29Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M101 49L114 27L127 49Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M114 27L127 49L127 29Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M20 73L33 51L46 73Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M33 51L46 73L46 53Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M47 73L60 51L73 73Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M60 51L73 73L73 53Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M74 73L87 51L100 73Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M87 51L100 73L100 53Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M101 73L114 51L127 73Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M114 51L127 73L127 53Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M20 97L33 75L46 97Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M33 75L46 97L46 77Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M47 97L60 75L73 97Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M60 75L73 97L73 77Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M74 97L87 75L100 97Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M87 75L100 97L100 77Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M101 97L114 75L127 97Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M114 75L127 97L127 77Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M20 121L33 99L46 121Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M33 99L46 121L46 101Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M47 121L60 99L73 121Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M60 99L73 121L73 101Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M74 121L87 99L100 121Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M87 99L100 121L100 101Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M101 121L114 99L127 121Z" fill="url(#tin)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M114 99L127 121L127 101Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.5" />
+</svg>

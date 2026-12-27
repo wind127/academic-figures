@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="268" height="167" viewBox="0 5 268 167" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1074 | 堆叠金属锭 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1074_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1074_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1074_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(113 121) rotate(0) scale(1)">
+    <path d="M-12,36.18Q0,42.3 12,38.46L138,-1.86Q150,-5.7 138,-11.82L53,-55.17Q41,-61.29 29,-57.45L-97,-17.13Q-109,-13.29 -97,-7.17Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,34.85Q0,40.97 12,37.13L134.8,-2.16Q146.8,-6 134.8,-12.12L53,-53.84Q41,-59.96 29,-56.12L-93.8,-16.83Q-105.8,-12.99 -93.8,-6.87Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,33.52Q0,39.64 12,35.8L131.6,-2.47Q143.6,-6.31 131.6,-12.43L53,-52.51Q41,-58.63 29,-54.79L-90.6,-16.52Q-102.6,-12.68 -90.6,-6.56Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,32.2Q0,38.32 12,34.48L128.4,-2.77Q140.4,-6.61 128.4,-12.73L53,-51.19Q41,-57.31 29,-53.47L-87.4,-16.22Q-99.4,-12.38 -87.4,-6.26Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,30.87Q0,36.99 12,33.15L125.2,-3.08Q137.2,-6.92 125.2,-13.04L53,-49.86Q41,-55.98 29,-52.14L-84.2,-15.91Q-96.2,-12.07 -84.2,-5.95Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,29.54Q0,35.66 12,31.82L122,-3.38Q134,-7.22 122,-13.34L53,-48.53Q41,-54.65 29,-50.81L-81,-15.61Q-93,-11.77 -81,-5.65Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,28.21Q0,34.33 12,30.49L118.8,-3.68Q130.8,-7.52 118.8,-13.64L53,-47.2Q41,-53.32 29,-49.48L-77.8,-15.31Q-89.8,-11.47 -77.8,-5.35Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,26.88Q0,33 12,29.16L115.6,-3.99Q127.6,-7.83 115.6,-13.95L53,-45.87Q41,-51.99 29,-48.15L-74.6,-15Q-86.6,-11.16 -74.6,-5.04Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,25.56Q0,31.68 12,27.84L112.4,-4.29Q124.4,-8.13 112.4,-14.25L53,-44.55Q41,-50.67 29,-46.83L-71.4,-14.7Q-83.4,-10.86 -71.4,-4.74Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,24.23Q0,30.35 12,26.51L109.2,-4.6Q121.2,-8.44 109.2,-14.56L53,-43.22Q41,-49.34 29,-45.5L-68.2,-14.39Q-80.2,-10.55 -68.2,-4.43Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(46 88) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <g transform="translate(79 105) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <g transform="translate(112 122) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <g transform="translate(66 74) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <g transform="translate(99 91) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <g transform="translate(81 61) rotate(0) scale(1)">
+    <path d="M0 0L115 -37L127 -8L-8 33Z" fill="url(#h1074_lead)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L-35 19L-8 33Z" fill="url(#h1074_navyFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M0 0L-21 -11L92 -46L115 -37Z" fill="url(#h1074_chrome)" stroke="#203858" stroke-width="1.4" />
+  </g>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1659 | 数据清洗橡皮擦 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="chalk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#F7FAFF" />
+      <stop offset="1.0" stop-color="#D5E5F0" />
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#56728D" />
+      <stop offset="0.2" stop-color="#EBF5FB" />
+      <stop offset="0.4" stop-color="#FFFFFF" />
+      <stop offset="0.6" stop-color="#A2B9CE" />
+      <stop offset="0.8" stop-color="#52789B" />
+      <stop offset="1.0" stop-color="#A3BCCF" />
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFD7E2" />
+      <stop offset="0.3333" stop-color="#F584A8" />
+      <stop offset="0.6667" stop-color="#E2447A" />
+      <stop offset="1.0" stop-color="#A82354" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="81" cy="125" rx="67" ry="7" fill="#19365A" opacity="0.05" />
+  <ellipse cx="81" cy="125" rx="56.95" ry="5.95" fill="#19365A" opacity="0.07" />
+  <ellipse cx="81" cy="125" rx="45.56" ry="4.76" fill="#19365A" opacity="0.09" />
+  <g id="sheet" transform="translate(9 55) skewY(-6)">
+    <rect x="0" y="5" width="117" height="76" rx="6" fill="url(#metal)" stroke="#457293" stroke-width="1.7" />
+    <path d="M2.6 14V11Q2.6 7.4 6 7.4H110" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <rect x="0" y="0" width="117" height="76" rx="6" fill="url(#chalk)" stroke="#457293" stroke-width="1.7" />
+    <path d="M2.6 9V6Q2.6 2.4 6 2.4H110" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <rect x="10" y="10" width="13" height="10" rx="2" fill="url(#blue)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="10" y="25" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="10" y="40" width="13" height="10" rx="2" fill="url(#indigo)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="10" y="55" width="13" height="10" rx="2" fill="url(#orange)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="27" y="10" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="27" y="25" width="13" height="10" rx="2" fill="url(#indigo)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="27" y="40" width="13" height="10" rx="2" fill="url(#orange)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="27" y="55" width="13" height="10" rx="2" fill="url(#blue)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="44" y="10" width="13" height="10" rx="2" fill="url(#indigo)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="44" y="25" width="13" height="10" rx="2" fill="url(#orange)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="44" y="40" width="13" height="10" rx="2" fill="url(#blue)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="44" y="55" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="61" y="10" width="13" height="10" rx="2" fill="url(#orange)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="61" y="25" width="13" height="10" rx="2" fill="url(#blue)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="61" y="40" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="61" y="55" width="13" height="10" rx="2" fill="url(#indigo)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="78" y="10" width="13" height="10" rx="2" fill="url(#blue)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="78" y="25" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="95" y="10" width="13" height="10" rx="2" fill="url(#teal)" stroke="#446B9A" stroke-width="0.85" />
+    <rect x="95" y="25" width="13" height="10" rx="2" fill="url(#indigo)" stroke="#446B9A" stroke-width="0.85" />
+  </g>
+  <path d="M66 68L119 15L151 41L151 60L99 112L66 88Z" fill="#A22B58" stroke="#763153" stroke-width="1.8" />
+  <path d="M66 68L99 94L99 112L66 88Z" fill="#CF4872" stroke="#763153" stroke-width="1.5" />
+  <path d="M66 68L117 15Q121 11 126 15L149 34Q154 38 150 43L99 94Z" fill="url(#pink)" stroke="#8D3454" stroke-width="1.7" />
+  <path d="M92 41L125 68L125 86L106 105V87L73 60Z" fill="#245D91" stroke="#243E5D" stroke-width="1.4" />
+  <path d="M73 60L92 41L125 68L106 87Z" fill="url(#sky)" stroke="#225B84" stroke-width="1.5" />
+  <path d="M70 68L119 17Q122 14 125 17L147 35" fill="none" stroke="#FFFFFF" stroke-width="2.1" opacity="0.82" />
+  <path d="M76 60L106 84L123 68" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.82" />
+  <g id="chip117" transform="translate(117 115) rotate(12)">
+    <rect x="-4" y="-2" width="8" height="4" rx="2" fill="url(#pink)" stroke="#A82B51" stroke-width="0.75" />
+  </g>
+  <g id="chip128" transform="translate(128 109) rotate(-22)">
+    <rect x="-4" y="-2" width="8" height="4" rx="2" fill="url(#pink)" stroke="#A82B51" stroke-width="0.75" />
+  </g>
+  <g id="chip141" transform="translate(141 114) rotate(32)">
+    <rect x="-4" y="-2" width="8" height="4" rx="2" fill="url(#pink)" stroke="#A82B51" stroke-width="0.75" />
+  </g>
+</svg>

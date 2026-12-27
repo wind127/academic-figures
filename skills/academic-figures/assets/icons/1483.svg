@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1483 | 球体扇形切口 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="130" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="130" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="130" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <ellipse cx="81" cy="70" rx="55" ry="55" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.4" />
+  <ellipse cx="81" cy="70" rx="55" ry="24" fill="none" stroke="#FFFFFF" stroke-width="1.7" opacity="0.85" />
+  <path d="M81 70L81 15A55 55 0 0 1 136 70L105 91Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M81 70L136 70L105 91Z" fill="url(#sky)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M81 70L105 91M81 16V70H135" fill="none" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="81" cy="70" rx="3" ry="3" fill="url(#orange)" stroke="#243E5D" stroke-width="1.15" />
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="123" viewBox="0 0 152 123">
+  <!-- 1341 | 填埋场剖面 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f7fdff" />
+      <stop offset="33.33%" stop-color="#c5dced" />
+      <stop offset="66.67%" stop-color="#92b3d2" />
+      <stop offset="100.0%" stop-color="#7396bb" />
+    </linearGradient>
+    <linearGradient id="green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#cdf380" />
+      <stop offset="50.0%" stop-color="#70c665" />
+      <stop offset="100.0%" stop-color="#2d9255" />
+    </linearGradient>
+    <linearGradient id="earth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffc175" />
+      <stop offset="50.0%" stop-color="#c47d47" />
+      <stop offset="100.0%" stop-color="#884b2c" />
+    </linearGradient>
+    <linearGradient id="clay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffd99a" />
+      <stop offset="50.0%" stop-color="#f7b366" />
+      <stop offset="100.0%" stop-color="#db763c" />
+    </linearGradient>
+    <linearGradient id="sand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffdf95" />
+      <stop offset="50.0%" stop-color="#eaa757" />
+      <stop offset="100.0%" stop-color="#a36c46" />
+    </linearGradient>
+    <linearGradient id="graph" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#254262" />
+      <stop offset="33.33%" stop-color="#678294" />
+      <stop offset="66.67%" stop-color="#3b567e" />
+      <stop offset="100.0%" stop-color="#122c4b" />
+    </linearGradient>
+    <linearGradient id="lime" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#effc7f" />
+      <stop offset="50.0%" stop-color="#94d653" />
+      <stop offset="100.0%" stop-color="#4ea544" />
+    </linearGradient>
+    <linearGradient id="sprig" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#d2f265" />
+      <stop offset="50.0%" stop-color="#7bc952" />
+      <stop offset="100.0%" stop-color="#368d42" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="76.0" cy="113" rx="66.9" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="76.0" cy="113" rx="58.9" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="76.0" cy="113" rx="48.8" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M7 48 L33 36 L144 36 L118 48Z" fill="url(#green)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M118 48 L144 36 L144 94 L118 106Z" fill="url(#earth)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="7" y="48" width="111" height="58" rx="0.7" fill="url(#sand)" stroke="#7c4528" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 49.6 H116" fill="none" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M14 50 Q52 24 110 47 L95 98 H29Z" fill="url(#graph)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M20.9 53 h83.2 l-4 11 h-75.2Z" fill="url(#clay)" stroke="#7c4528" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M34 56 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M55 56 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M76 56 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M24.8 66 h75.4 l-4 11 h-67.4Z" fill="url(#steel)" stroke="#7c4528" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33 69 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M54 69 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M75 69 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M28.7 79 h67.6 l-4 11 h-59.6Z" fill="url(#earth)" stroke="#7c4528" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 82 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 82 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74 82 l12 4" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 49 Q57 17 116 49Z" fill="url(#green)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M77 81 V18 H104" fill="none" stroke="#173e67" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M77 81 V18 H104" fill="none" stroke="#8baccc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M77 81 V18 H104" fill="none" stroke="#ffffff" stroke-width="1.7399999999999998" stroke-linecap="round" stroke-linejoin="round" opacity="0.52" />
+  <path d="M32.0 39.0 C24.51 39.9 21.81 29.7 22.4 23.8 C27.4 24.89 34.66 30.09 32.0 39.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 39.0 Q27.43 33.38 22.4 23.8 C27.4 24.89 34.66 30.09 32.0 39.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M32.0 39.0 Q27.44 33.58 23.26 25.17" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M32.0 39.0 C29.08 31.47 38.68 26.73 44.8 26.2 C45.03 31.55 41.72 40.02 32.0 39.0Z" fill="url(#sprig)" stroke="#275b38" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 39.0 Q36.46 33.22 44.8 26.2 C45.03 31.55 41.72 40.02 32.0 39.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M32.0 39.0 Q36.26 33.27 43.65 27.35" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M32.0 39.0 C27.17 34.48 31.99 24.74 36.0 20.6 C38.17 24.93 39.07 33.98 32.0 39.0Z" fill="url(#lime)" stroke="#275b38" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32.0 39.0 Q32.9 31.49 36.0 20.6 C38.17 24.93 39.07 33.98 32.0 39.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M32.0 39.0 Q32.78 31.65 35.64 22.26" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+</svg>

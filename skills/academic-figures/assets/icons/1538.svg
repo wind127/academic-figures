@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1538 | 空间热点分布 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="132" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="132" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="132" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="12" y="16" width="136" height="108" rx="5" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M14.6 24V21Q14.6 18.4 17 18.4H142" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <ellipse cx="40" cy="42" rx="22.5" ry="19.5" fill="url(#sky)" opacity="0.87" />
+  <ellipse cx="40" cy="42" rx="18.0" ry="15.0" fill="url(#green)" opacity="0.87" />
+  <ellipse cx="40" cy="42" rx="13.5" ry="10.500000000000002" fill="url(#orange)" opacity="0.87" />
+  <ellipse cx="40" cy="42" rx="9.000000000000002" ry="6.000000000000002" fill="url(#ruby)" opacity="0.87" />
+  <ellipse cx="101" cy="63" rx="18.0" ry="15.600000000000001" fill="url(#sky)" opacity="0.87" />
+  <ellipse cx="101" cy="63" rx="14.399999999999999" ry="12.0" fill="url(#green)" opacity="0.87" />
+  <ellipse cx="101" cy="63" rx="10.8" ry="8.4" fill="url(#orange)" opacity="0.87" />
+  <ellipse cx="101" cy="63" rx="7.200000000000001" ry="4.800000000000002" fill="url(#ruby)" opacity="0.87" />
+  <ellipse cx="66" cy="90" rx="28.5" ry="24.7" fill="url(#sky)" opacity="0.87" />
+  <ellipse cx="66" cy="90" rx="22.8" ry="19.0" fill="url(#green)" opacity="0.87" />
+  <ellipse cx="66" cy="90" rx="17.1" ry="13.3" fill="url(#orange)" opacity="0.87" />
+  <ellipse cx="66" cy="90" rx="11.400000000000002" ry="7.600000000000002" fill="url(#ruby)" opacity="0.87" />
+  <ellipse cx="118" cy="101" rx="12.0" ry="10.4" fill="url(#sky)" opacity="0.87" />
+  <ellipse cx="118" cy="101" rx="9.6" ry="8.0" fill="url(#green)" opacity="0.87" />
+  <ellipse cx="118" cy="101" rx="7.2" ry="5.6000000000000005" fill="url(#orange)" opacity="0.87" />
+  <ellipse cx="118" cy="101" rx="4.800000000000001" ry="3.200000000000001" fill="url(#ruby)" opacity="0.87" />
+</svg>

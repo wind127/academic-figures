@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="191" height="286" viewBox="6 -7 191 286" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1051 | 立体裁剪人台 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1051_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h1051_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1051_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h1051_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+    <linearGradient id="h1051_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+    <linearGradient id="h1051_paper" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#ffe8b9" />
+      <stop offset="0.5" stop-color="#e9bd7e" />
+      <stop offset="1" stop-color="#c18a48" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="101" cy="252" rx="85" ry="13.6" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="101" cy="252" rx="81.6" ry="13.06" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="101" cy="252" rx="78.2" ry="12.51" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="101" cy="252" rx="74.8" ry="11.97" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="101" cy="252" rx="71.4" ry="11.42" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="101" cy="252" rx="68" ry="10.88" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="101" cy="252" rx="64.6" ry="10.34" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="101" cy="252" rx="61.2" ry="9.79" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="101" cy="252" rx="57.8" ry="9.25" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="101" cy="252" rx="54.4" ry="8.7" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="101" cy="252" rx="51" ry="8.16" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="101" cy="252" rx="47.6" ry="7.62" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="101" cy="252" rx="44.2" ry="7.07" fill="#223c5e" opacity="0.02" />
+  <path d="M40 245v10a63 13 0 0 0 126 0v-10Z" fill="url(#h1051_black)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="103" cy="245" rx="63" ry="13" fill="url(#h1051_navyFace)" stroke="#203858" stroke-width="1.2" />
+  <path d="M41.2 245a61.8 12.1 0 0 0 123.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <rect x="97" y="112" width="14" height="129" rx="1" fill="url(#h1051_cyl)" stroke="#203858" stroke-width="1.35" />
+  <path d="M89 9v22a14 6 0 0 0 28 0v-22Z" fill="url(#h1051_brass)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="103" cy="9" rx="14" ry="6" fill="url(#h1051_gold)" stroke="#203858" stroke-width="1.2" />
+  <path d="M90.2 9a12.8 5.1 0 0 0 25.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M81 24H126Q128 40 161 42L155 80Q130 96 138 123L163 169Q111 197 45 169L69 124Q77 96 51 80L44 42Q79 37 81 24Z" fill="url(#h1051_paper)" stroke="#644535" stroke-width="1.4" />
+  <path d="M82 31Q42 63 82 108Q57 145 65 172" fill="none" stroke="#a46a3c" stroke-width="1.6" />
+  <path d="M125 31Q161 63 124 108Q153 145 142 176" fill="none" stroke="#a46a3c" stroke-width="1.6" />
+  <path d="M104 31L104 180" fill="none" stroke="#a46a3c" stroke-width="1.6" />
+  <path d="M72 113Q105 123 137 113" fill="none" stroke="#813d28" stroke-width="5" />
+</svg>

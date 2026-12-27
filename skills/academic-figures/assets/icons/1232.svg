@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142.4" height="186.5" viewBox="-0.5 -0.5 142.4 186.5">
+  <!-- 1232 | 缺口环视标表 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#607B94" />
+      <stop offset="20%" stop-color="#C1D4E4" />
+      <stop offset="40%" stop-color="#F8FDFF" />
+      <stop offset="60%" stop-color="#D9E5F0" />
+      <stop offset="80%" stop-color="#98B1CA" />
+      <stop offset="100%" stop-color="#5D7895" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="70.5" cy="177" rx="66.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="70.5" cy="177" rx="52.54" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="7" y="5" width="127" height="166" rx="4" fill="url(#metal)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M9 92.98V10.120000000000001q0 -3.12 3.12 -3.12h115.76" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="13" y="11" width="115" height="153" fill="#FFFFFF" />
+  <g transform="rotate(0 70.0 37)">
+    <path d="M85.39 25.98a19 19 0 1 0 0 22.04" fill="none" stroke="#0E1D31" stroke-width="7.98" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(90 43.75 81)">
+    <path d="M54.28 73.46000000000001a13 13 0 1 0 0 15.079999999999998" fill="none" stroke="#0E1D31" stroke-width="5.46" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(0 96.25 81)">
+    <path d="M106.78 73.46000000000001a13 13 0 1 0 0 15.079999999999998" fill="none" stroke="#0E1D31" stroke-width="5.46" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(180 35.0 116)">
+    <path d="M42.29 110.78a9 9 0 1 0 0 10.44" fill="none" stroke="#0E1D31" stroke-width="3.78" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(90 70.0 116)">
+    <path d="M77.29 110.78a9 9 0 1 0 0 10.44" fill="none" stroke="#0E1D31" stroke-width="3.78" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(0 105.0 116)">
+    <path d="M112.29 110.78a9 9 0 1 0 0 10.44" fill="none" stroke="#0E1D31" stroke-width="3.78" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(270 30.625 143)">
+    <path d="M36.295 138.94a7 7 0 1 0 0 8.12" fill="none" stroke="#0E1D31" stroke-width="2.94" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(180 56.875 143)">
+    <path d="M62.545 138.94a7 7 0 1 0 0 8.12" fill="none" stroke="#0E1D31" stroke-width="2.94" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(90 83.125 143)">
+    <path d="M88.795 138.94a7 7 0 1 0 0 8.12" fill="none" stroke="#0E1D31" stroke-width="2.94" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(0 109.375 143)">
+    <path d="M115.045 138.94a7 7 0 1 0 0 8.12" fill="none" stroke="#0E1D31" stroke-width="2.94" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="206.5" height="184.4" viewBox="-2.5 -2.5 206.5 184.4">
+  <!-- 984 | 家庭住户 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="101.5" cy="173" rx="97.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="101.5" cy="173" rx="77.03" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M21 73L101 14L181 73V157Q181 166 171 166H32Q21 166 21 157Z" fill="url(#shell)" stroke="#476480" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M144 42V12H165V54Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M4 74L101 4L198 74L189 86L101 23L13 86Z" fill="url(#azure)" stroke="#16477A" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M12 71L101 7L187 69" fill="none" stroke="#AEE0FF" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" />
+  <g transform="translate(66 98) scale(0.98)">
+    <path d="M-32 24Q-32 10 -16 5Q0 -2 16 5Q32 10 32 24V34Q0 40 -32 34Z" fill="url(#teal)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-10 6L0 17L10 6Q0 2 -10 6Z" fill="#FFFFFF" opacity="0.75" />
+    <ellipse cx="0" cy="-11" rx="19" ry="19" fill="url(#teal)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-14 -16Q-10 -26 -1 -26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7" />
+    <path d="M-27 23Q-26 14 -19 12" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.58" />
+  </g>
+  <g transform="translate(136 98) scale(0.98)">
+    <path d="M-32 24Q-32 10 -16 5Q0 -2 16 5Q32 10 32 24V34Q0 40 -32 34Z" fill="url(#azure)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-10 6L0 17L10 6Q0 2 -10 6Z" fill="#FFFFFF" opacity="0.75" />
+    <ellipse cx="0" cy="-11" rx="19" ry="19" fill="url(#azure)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-14 -16Q-10 -26 -1 -26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7" />
+    <path d="M-27 23Q-26 14 -19 12" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.58" />
+  </g>
+  <g transform="translate(101 129) scale(0.77)">
+    <path d="M-32 24Q-32 10 -16 5Q0 -2 16 5Q32 10 32 24V34Q0 40 -32 34Z" fill="url(#orange)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-10 6L0 17L10 6Q0 2 -10 6Z" fill="#FFFFFF" opacity="0.75" />
+    <ellipse cx="0" cy="-11" rx="19" ry="19" fill="url(#orange)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M-14 -16Q-10 -26 -1 -26" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.7" />
+    <path d="M-27 23Q-26 14 -19 12" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" opacity="0.58" />
+  </g>
+</svg>

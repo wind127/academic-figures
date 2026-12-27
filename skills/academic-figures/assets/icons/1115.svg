@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="227" viewBox="-6 2 219 227" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1115 | 红色警示灯 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1115_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h1115_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1115_redSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#95112b" />
+      <stop offset="0.33" stop-color="#ef372e" />
+      <stop offset="0.67" stop-color="#cf1b2a" />
+      <stop offset="1" stop-color="#740921" />
+    </linearGradient>
+    <linearGradient id="h1115_redTop" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffdad4" />
+      <stop offset="0.5" stop-color="#fe6355" />
+      <stop offset="1" stop-color="#ee353c" />
+    </linearGradient>
+    <linearGradient id="h1115_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h1115_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="103" cy="202" rx="99" ry="15.84" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="103" cy="202" rx="95.04" ry="15.21" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="103" cy="202" rx="91.08" ry="14.57" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="103" cy="202" rx="87.12" ry="13.94" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="103" cy="202" rx="83.16" ry="13.31" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="202" rx="79.2" ry="12.67" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="202" rx="75.24" ry="12.04" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="202" rx="71.28" ry="11.4" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="202" rx="67.32" ry="10.77" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="202" rx="63.36" ry="10.14" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="103" cy="202" rx="59.4" ry="9.5" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="202" rx="55.44" ry="8.87" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="103" cy="202" rx="51.48" ry="8.24" fill="#223c5e" opacity="0.02" />
+  <path d="M11 165v21a92 19 0 0 0 184 0v-21Z" fill="url(#h1115_black)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="103" cy="165" rx="92" ry="19" fill="url(#h1115_navyFace)" stroke="#203858" stroke-width="1.2" />
+  <path d="M12.2 165a90.8 18.1 0 0 0 181.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M21 147v21a82 17 0 0 0 164 0v-21Z" fill="url(#h1115_cyl)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="103" cy="147" rx="82" ry="17" fill="url(#h1115_alTop)" stroke="#203858" stroke-width="1.2" />
+  <path d="M22.2 147a80.8 16.1 0 0 0 161.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M36 147V59Q36 12 103 12Q170 12 170 59V147Q103 178 36 147Z" fill="url(#h1115_redSide)" stroke="#81273f" stroke-width="1.4" />
+  <path d="M52 119V69Q52 25 98 25L82 59V129Z" fill="#ffaea0" />
+  <path d="M42 70Q103 102 164 70" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <path d="M42 82Q103 114 164 82" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <path d="M42 94Q103 126 164 94" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <path d="M42 106Q103 138 164 106" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <path d="M42 118Q103 150 164 118" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <path d="M42 130Q103 162 164 130" fill="none" stroke="#eb644f" stroke-width="1.8" />
+  <rect x="91" y="57" width="24" height="79" rx="9" fill="url(#h1115_redTop)" stroke="#ee3839" stroke-width="1.35" />
+</svg>

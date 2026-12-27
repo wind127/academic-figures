@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="201" height="182" viewBox="-11 -2 201 182" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 680 | 红色急停按钮 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h680_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h680_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff5b7" />
+      <stop offset="0.5" stop-color="#ffb94b" />
+      <stop offset="1" stop-color="#f18c28" />
+    </linearGradient>
+    <linearGradient id="h680_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h680_amber" x1="0.1" y1="0" x2="0.43" y2="1">
+      <stop offset="0" stop-color="#fff7bb" />
+      <stop offset="0.33" stop-color="#ffd05f" />
+      <stop offset="0.67" stop-color="#f79817" />
+      <stop offset="1" stop-color="#e66812" />
+    </linearGradient>
+    <linearGradient id="h680_ochre" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#ffc860" />
+      <stop offset="0.5" stop-color="#e57b1a" />
+      <stop offset="1" stop-color="#a33d15" />
+    </linearGradient>
+    <linearGradient id="h680_red" x1="0.1" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0" stop-color="#ffb096" />
+      <stop offset="0.33" stop-color="#fb4c42" />
+      <stop offset="0.67" stop-color="#c61a2b" />
+      <stop offset="1" stop-color="#881428" />
+    </linearGradient>
+    <linearGradient id="h680_redSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#95112b" />
+      <stop offset="0.33" stop-color="#ef372e" />
+      <stop offset="0.67" stop-color="#cf1b2a" />
+      <stop offset="1" stop-color="#740921" />
+    </linearGradient>
+    <linearGradient id="h680_redTop" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffdad4" />
+      <stop offset="0.5" stop-color="#fe6355" />
+      <stop offset="1" stop-color="#ee353c" />
+    </linearGradient>
+    <linearGradient id="h680_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h680_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(72 121) rotate(0) scale(1)">
+    <path d="M-12,51.18Q0,57.3 12,53.46L108,22.74Q120,18.9 108,12.78L46,-18.84Q34,-24.96 22,-21.12L-74,9.6Q-86,13.44 -74,19.56Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,49.85Q0,55.97 12,52.13L104.8,22.44Q116.8,18.6 104.8,12.48L46,-17.51Q34,-23.63 22,-19.79L-70.8,9.9Q-82.8,13.74 -70.8,19.86Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,48.52Q0,54.64 12,50.8L101.6,22.13Q113.6,18.29 101.6,12.17L46,-16.18Q34,-22.3 22,-18.46L-67.6,10.21Q-79.6,14.05 -67.6,20.17Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,47.2Q0,53.32 12,49.48L98.4,21.83Q110.4,17.99 98.4,11.87L46,-14.86Q34,-20.98 22,-17.14L-64.4,10.51Q-76.4,14.35 -64.4,20.47Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,45.87Q0,51.99 12,48.15L95.2,21.52Q107.2,17.68 95.2,11.56L46,-13.53Q34,-19.65 22,-15.81L-61.2,10.82Q-73.2,14.66 -61.2,20.78Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,44.54Q0,50.66 12,46.82L92,21.22Q104,17.38 92,11.26L46,-12.2Q34,-18.32 22,-14.48L-58,11.12Q-70,14.96 -58,21.08Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,43.21Q0,49.33 12,45.49L88.8,20.92Q100.8,17.08 88.8,10.96L46,-10.87Q34,-16.99 22,-13.15L-54.8,11.42Q-66.8,15.26 -54.8,21.38Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,41.88Q0,48 12,44.16L85.6,20.61Q97.6,16.77 85.6,10.65L46,-9.54Q34,-15.66 22,-11.82L-51.6,11.73Q-63.6,15.57 -51.6,21.69Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,40.56Q0,46.68 12,42.84L82.4,20.31Q94.4,16.47 82.4,10.35L46,-8.22Q34,-14.34 22,-10.5L-48.4,12.03Q-60.4,15.87 -48.4,21.99Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-12,39.23Q0,45.35 12,41.51L79.2,20Q91.2,16.16 79.2,10.04L46,-6.89Q34,-13.01 22,-9.17L-45.2,12.34Q-57.2,16.18 -45.2,22.3Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(72 121) rotate(0) scale(1)">
+    <path d="M-59,16.91Q-66,13.34 -66,6.34L-66,-26.66Q-66,-33.66 -59,-35.9L27,-63.42Q34,-65.66 41,-62.09L93,-35.57Q100,-32 100,-25L100,8Q100,15 93,17.24L7,44.76Q0,47 -7,43.43Z" fill="url(#h680_ochre)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-59,-30.09Q-66,-33.66 -59,-35.9L27,-63.42Q34,-65.66 41,-62.09L93,-35.57Q100,-32 93,-29.76L7,-2.24Q0,0 -7,-3.57Z" fill="url(#h680_gold)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="100" height="47" rx="7" fill="url(#h680_amber)" />
+      <rect x="0.7" y="0.7" width="98.6" height="45.6" rx="6" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-59,-30.09Q-66,-33.66 -59,-35.9L27,-63.42Q34,-65.66 41,-62.09L93,-35.57Q100,-32 93,-29.76L7,-2.24Q0,0 -7,-3.57Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-59,16.91Q-66,13.34 -66,6.34L-66,-26.66Q-66,-33.66 -59,-35.9L27,-63.42Q34,-65.66 41,-62.09L93,-35.57Q100,-32 100,-25L100,8Q100,15 93,17.24L7,44.76Q0,47 -7,43.43Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="matrix(1 -0.32 0 1 72 121)">
+    <circle cx="12" cy="11" r="1.75" fill="url(#h680_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M11.25 11.55L12.75 10.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="12" cy="36" r="1.75" fill="url(#h680_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M11.25 36.55L12.75 35.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="88" cy="11" r="1.75" fill="url(#h680_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M87.25 11.55L88.75 10.45" fill="none" stroke="#354967" stroke-width="0.85" />
+    <circle cx="88" cy="36" r="1.75" fill="url(#h680_trim)" stroke="#243955" stroke-width="0.7" />
+    <path d="M87.25 36.55L88.75 35.45" fill="none" stroke="#354967" stroke-width="0.85" />
+  </g>
+  <path d="M31 79v16a57 18 0 0 0 114 0v-16Z" fill="url(#h680_black)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="88" cy="79" rx="57" ry="18" fill="url(#h680_navyFace)" stroke="#203858" stroke-width="1.2" />
+  <path d="M32.2 79a55.8 17.1 0 0 0 111.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M38 74v8a50 16 0 0 0 100 0v-8Z" fill="url(#h680_brass)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="88" cy="74" rx="50" ry="16" fill="url(#h680_amber)" stroke="#203858" stroke-width="1.2" />
+  <path d="M39.2 74a48.8 15.1 0 0 0 97.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M54 43v32a34 12 0 0 0 68 0v-32Z" fill="url(#h680_redSide)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="88" cy="43" rx="34" ry="12" fill="url(#h680_redTop)" stroke="#203858" stroke-width="1.2" />
+  <path d="M55.2 43a32.8 11.1 0 0 0 65.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M30 20v29a58 19 0 0 0 116 0v-29Z" fill="url(#h680_redSide)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="88" cy="20" rx="58" ry="19" fill="url(#h680_redTop)" stroke="#203858" stroke-width="1.2" />
+  <path d="M31.2 20a56.8 18.1 0 0 0 113.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <ellipse cx="88" cy="18" rx="47" ry="14" fill="url(#h680_red)" stroke="#ff8b79" stroke-width="1" />
+  <path d="M49 15 Q68 2 110 9" fill="none" stroke="#ffe6d4" stroke-width="2.8" opacity="0.8" />
+</svg>

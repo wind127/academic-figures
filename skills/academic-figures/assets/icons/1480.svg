@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1480 | 环面 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#F9D8FF" />
+      <stop offset="0.5" stop-color="#B274EF" />
+      <stop offset="1.0" stop-color="#7538BC" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="122" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="122" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="122" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M10 70A70 42 0 1 0 150 70A70 42 0 1 0 10 70M47 68A33 16 0 1 1 113 68A33 16 0 1 1 47 68Z" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M11 71C16 129 142 129 149 71C135 106 23 105 11 71Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M47 68C52 47 105 46 113 68Q89 48 47 68Z" fill="url(#purple)" stroke="#243E5D" stroke-width="1.8" />
+  <path d="M25 56Q44 33 88 37" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.75" />
+</svg>

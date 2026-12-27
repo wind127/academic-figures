@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="284" height="189" viewBox="-4 -9 284 189" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1072 | 成捆螺纹钢 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1072_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1072_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+    <linearGradient id="h1072_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="139" cy="148" rx="130" ry="20.8" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="139" cy="148" rx="124.8" ry="19.97" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="139" cy="148" rx="119.6" ry="19.14" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="139" cy="148" rx="114.4" ry="18.3" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="139" cy="148" rx="109.2" ry="17.47" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="139" cy="148" rx="104" ry="16.64" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="139" cy="148" rx="98.8" ry="15.81" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="139" cy="148" rx="93.6" ry="14.98" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="139" cy="148" rx="88.4" ry="14.14" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="139" cy="148" rx="83.2" ry="13.31" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="139" cy="148" rx="78" ry="12.48" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="139" cy="148" rx="72.8" ry="11.65" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="139" cy="148" rx="67.6" ry="10.82" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(42 15) rotate(19) scale(1)">
+    <g transform="translate(0 0) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(14 7) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(28 14) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(42 21) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(-8 14) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(6 21) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(20 28) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(34 35) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(-16 28) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(-2 35) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(12 42) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <g transform="translate(26 49) rotate(0) scale(1)">
+      <g transform="translate(0 0) rotate(0) scale(1)">
+        <path d="M0 -8H173V8H0Q-4.144 0 0 -8Z" fill="url(#h1072_lead)" stroke="#203858" stroke-width="1.4" />
+        <ellipse cx="173" cy="0" rx="2.96" ry="8" fill="url(#h1072_navyFace)" stroke="#203858" stroke-width="1.25" />
+      </g>
+      <path d="M19 -6L16 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M33 -6L30 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M47 -6L44 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M61 -6L58 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M75 -6L72 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M89 -6L86 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M103 -6L100 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M117 -6L114 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M131 -6L128 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M145 -6L142 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M159 -6L156 5" fill="none" stroke="#203858" stroke-width="1" />
+      <path d="M173 -6L170 5" fill="none" stroke="#203858" stroke-width="1" />
+    </g>
+    <path d="M24 -8l42 21l-16 44l-41 -21Z" fill="url(#h1072_brass)" stroke="#203858" stroke-width="1.4" />
+    <path d="M113 -8l42 21l-16 44l-41 -21Z" fill="url(#h1072_brass)" stroke="#203858" stroke-width="1.4" />
+  </g>
+</svg>

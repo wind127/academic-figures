@@ -7,8 +7,8 @@
 |目的|命令和解释|
 |---|---|
 |环境|运行 `python scripts/doctor.py`。矢量通道使用 quickjs、defusedxml、PyMuPDF、Pillow、NumPy、Node 与可解析的 playwright。用 AF_CHROME 指向现有无头 Chromium 或使用 Playwright 的默认安装。没有字体时说明替代后重查。|
-|组件与检索|见素材说明。只在选用后带上对应授权和来源。|
-|矢量与数据|运行 `python scripts/compose.py draw.js input out 130`。依次为绘图脚本、含 UTF-8 CSV 或真实 frame.png 的目录、新输出目录及印宽 mm。使用图标时在末尾追加允许的三位编号。脚本在无系统接口的 QuickJS 中使用基础函数，由独立无头排版程序导出。保留脚本、原表及 mapping.json。|
+|组件与检索|见[素材说明](library.md)。只在选用后带上对应授权和来源。|
+|矢量与数据|运行 `python scripts/compose.py draw.js input out 130`。依次为绘图脚本、含 UTF-8 CSV 或真实 frame.png 的目录、新输出目录及印宽 mm。使用图标时在末尾追加允许使用的素材编号。脚本在无系统接口的 QuickJS 中使用基础函数，由独立无头排版程序导出。保留脚本、原表及 mapping.json。|
 |印宽|运行 `python scripts/proof.py paper.pdf out/proof 89 --page 2`。保留实际目标宽的彩色、灰度和缩略色觉模拟、有效字号、线宽和图像分辨率。有效值随字体替代、复用对象和裁框变化。嵌入字体另查 pdffonts，图上复查所有警告。|
 |保护范围|对 PPTX 运行 `python scripts/scope.py old.pptx new.pptx --pages 2` 检查真实页序、递归依赖与非目标部件。对同分辨率页面运行 `python scripts/scope.py old.png new.png --rect 10 20 50 65`，矩形右、下边界排除，可重复。未授权差异退出 1，关系异常或额外部件须逐一查明。像素比较不识别对象，需另查框内未授权属性、共享资源、字体及母版。|
 
@@ -46,7 +46,7 @@ PPTX 交付使用 python-pptx 或可用的原生制作工具。以用户指定�
 - 有核定表时见[折线、区间、散点与热图](charts.md)。没有完整数值就先解决证据缺口。既有绘图代码可沿用，只需接入适用的印宽检查。
 - Python 检索与 [SVG 组件](library.md)使用标准库。可用 `python -m pip install python-pptx quickjs-ng defusedxml PyMuPDF Pillow numpy` 在获准的独立环境安装所需子集。对原生 PPTX 包与像素检查使用 defusedxml、Pillow、NumPy。需解析近期 PyMuPDF 的 pymupdf 模块。无 QuickJS 时可以 Python 生成矢量源，交付前在可信环境完成导出。
 - Node 导出用 `require("playwright")`。在独立工具目录安装 `npm install playwright` 后，可将 NODE_PATH 指向该目录的 node_modules。用已有 AF_CHROME 或在授权环境准备相应 Chromium。命令中的路径始终按真实目录替换，避免把新文件写入 Skill 包。
-- 真实截图通过 frame(x,y,w,h) 等比例嵌入本次输入的 frame.png。图标使用 icon("三位编号",x,y,w,h) 并在命令末尾列该编号。只传入已获准使用的素材。输入不含无关数据。只运行可信代码，不把本地绘图工具当作处理不受信任文件的安全边界。
+- 真实截图通过 frame(x,y,w,h) 等比例嵌入本次输入的 frame.png。图标按目录编号调用，如 `icon("1000",x,y,w,h)`，并在命令末尾列出该编号。`045` 等编号须保留前导零。只传入已获准使用的素材。输入不含无关数据。只运行可信代码，不把本地绘图工具当作处理不受信任文件的安全边界。
 - proof.py 的 out 是**不含扩展名的文件名前缀**。检查 PDF 二次渲染后，读同名前缀的 -proof.json，逐一核对小字、细线和位图。文字转路径后可能没有可提取字号。色觉模拟只帮助发现风险，不能替代实际打印。
 
 ## 排查相邻文字

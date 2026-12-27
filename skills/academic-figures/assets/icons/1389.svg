@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="129" viewBox="0 0 128 129">
+  <!-- 1389 | 橡实 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="earth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffc175" />
+      <stop offset="50.0%" stop-color="#c47d47" />
+      <stop offset="100.0%" stop-color="#884b2c" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#a6693f" />
+      <stop offset="33.33%" stop-color="#fbc77e" />
+      <stop offset="66.67%" stop-color="#e3a45f" />
+      <stop offset="100.0%" stop-color="#975536" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="64.0" cy="119" rx="56.3" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="64.0" cy="119" rx="49.5" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="64.0" cy="119" rx="41.1" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M53 53 Q38 18 66 9" fill="none" stroke="#7c4528" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 53 Q38 18 66 9" fill="none" stroke="#b47a37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52.0 22.0 C69.71 2.06 105.89 21.62 121.0 38.0 C104.37 47.02 70.02 50.91 52.0 22.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52.0 22.0 Q80.27 25.51 121.0 38.0 C104.37 47.02 70.02 50.91 52.0 22.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M52.0 22.0 Q79.66 25.03 114.79 36.56" fill="none" stroke="#e0fda1" stroke-width="1.254" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M66.82 24.08 Q71.02 21.67 77.72 21.01" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M66.82 24.08 Q68.93 30.67 74.66 34.21" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M81.35 27.45 Q85.55 25.04 91.83 26.14" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M81.35 27.45 Q83.46 34.04 89.59 35.82" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M95.88 30.82 Q100.07 28.4 105.95 31.27" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M95.88 30.82 Q97.99 37.41 104.52 37.42" fill="none" stroke="#e6ffa1" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" opacity="0.88" />
+  <path d="M16 56 Q18 105 53 120 Q89 107 91 56Z" fill="url(#wood)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M9 57 Q14 27 53 27 Q92 27 98 57 Q60 86 9 57Z" fill="url(#earth)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21 49 l8 7 l6 -8" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M39 49 l8 7 l6 -8" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M58 49 l8 7 l6 -8" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M77 49 l8 7 l6 -8" fill="none" stroke="#7c4528" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30 73 Q29 84 39 97" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.57" />
+</svg>

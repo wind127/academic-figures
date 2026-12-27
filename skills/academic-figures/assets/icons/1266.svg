@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="181.4" viewBox="-0.5 0 160 181.4">
+  <!-- 1266 | 小票打印机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="79.5" cy="173" rx="75.5" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="79.5" cy="173" rx="59.65" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="8" y="55" width="143" height="111" rx="17" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M10 113.83000000000001V70.26q0 -13.26 13.26 -13.26h111.48" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <path d="M11 113Q9 61 29 50H129Q148 54 148 113Z" fill="url(#satin)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="20" y="86" width="119" height="11" rx="4" fill="url(#casing)" stroke="#0E1D31" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M31 91Q42 69 32 41L27 7L38 12L49 7L60 12L71 7L82 12L93 7L104 12L115 7L122 45Q130 73 118 91Z" fill="url(#shell)" stroke="#476480" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="44" y="23" width="56" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="44" y="31" width="56" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="44" y="39" width="36.4" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="48" y="51" width="59" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="48" y="59" width="59" height="2.7" rx="1.35" fill="#476480" />
+  <rect x="48" y="67" width="38.35" height="2.7" rx="1.35" fill="#476480" />
+  <path d="M47 79H109" fill="none" stroke="#476480" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="18" y="121" width="123" height="32" rx="5" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M20 137.96V126.9q0 -3.9000000000000004 3.9000000000000004 -3.9000000000000004h110.2" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <ellipse cx="120" cy="137" rx="9" ry="9" fill="url(#azure)" stroke="#476480" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="118.38" cy="133.04" rx="4.05" ry="1.71" fill="#FFFFFF" opacity="0.69" />
+  <ellipse cx="33" cy="137" rx="3" ry="3" fill="#57F1DA" stroke="#0E1D31" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="32.34" cy="136.04" rx="1.05" ry="1.05" fill="#FFFFFF" opacity="0.9" />
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1660 | 分类卡片盒 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="citrus" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFCB3" />
+      <stop offset="0.3333" stop-color="#FFC746" />
+      <stop offset="0.6667" stop-color="#F58512" />
+      <stop offset="1.0" stop-color="#C6560F" />
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#BAF4FF" />
+      <stop offset="0.3333" stop-color="#42C8F6" />
+      <stop offset="0.6667" stop-color="#1A84DF" />
+      <stop offset="1.0" stop-color="#1553A1" />
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#AAFFE5" />
+      <stop offset="0.3333" stop-color="#28D4B9" />
+      <stop offset="0.6667" stop-color="#00A592" />
+      <stop offset="1.0" stop-color="#14657B" />
+    </linearGradient>
+    <linearGradient id="chalk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#F7FAFF" />
+      <stop offset="1.0" stop-color="#D5E5F0" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="128" rx="68" ry="8" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="128" rx="57.8" ry="6.8" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="128" rx="46.24" ry="5.44" fill="#19365A" opacity="0.09" />
+  <path d="M10 74L23 34H137L150 74V112Q150 121 140 121H20Q10 121 10 112Z" fill="url(#iron)" stroke="#243E5D" stroke-width="2" />
+  <path d="M14 72L26 39H134L146 72L138 103H22Z" fill="url(#deep)" stroke="#243E5D" stroke-width="1.4" />
+  <rect x="21" y="48" width="34" height="61" rx="4" fill="url(#ocean)" stroke="#164F88" stroke-width="1.5" />
+  <path d="M23.6 55V52Q23.6 50.4 25 50.4H50" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="19" y="39" width="34" height="61" rx="4" fill="url(#ocean)" stroke="#164F88" stroke-width="1.5" />
+  <path d="M21.6 46V43Q21.6 41.4 23 41.4H48" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="17" y="30" width="34" height="61" rx="4" fill="url(#ocean)" stroke="#164F88" stroke-width="1.5" />
+  <path d="M19.6 37V34Q19.6 32.4 21 32.4H46" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M23 41h17M23 48h21" fill="none" stroke="#FFFFFF" stroke-width="2.8" opacity="0.95" />
+  <rect x="17" y="61" width="34" height="39" rx="4" fill="url(#ocean)" stroke="#164F88" stroke-width="1.4" />
+  <path d="M19.6 68V65Q19.6 63.4 21 63.4H46" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="17" y="71" width="34" height="39" rx="4" fill="url(#ocean)" stroke="#164F88" stroke-width="1.4" />
+  <path d="M19.6 78V75Q19.6 73.4 21 73.4H46" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="64" y="32" width="34" height="61" rx="4" fill="url(#citrus)" stroke="#9F5518" stroke-width="1.5" />
+  <path d="M66.6 39V36Q66.6 34.4 68 34.4H93" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="62" y="23" width="34" height="61" rx="4" fill="url(#citrus)" stroke="#9F5518" stroke-width="1.5" />
+  <path d="M64.6 30V27Q64.6 25.4 66 25.4H91" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="60" y="14" width="34" height="61" rx="4" fill="url(#citrus)" stroke="#9F5518" stroke-width="1.5" />
+  <path d="M62.6 21V18Q62.6 16.4 64 16.4H89" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M66 25h17M66 32h21" fill="none" stroke="#FFFFFF" stroke-width="2.8" opacity="0.95" />
+  <rect x="60" y="45" width="34" height="39" rx="4" fill="url(#citrus)" stroke="#9F5518" stroke-width="1.4" />
+  <path d="M62.6 52V49Q62.6 47.4 64 47.4H89" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="60" y="55" width="34" height="39" rx="4" fill="url(#citrus)" stroke="#9F5518" stroke-width="1.4" />
+  <path d="M62.6 62V59Q62.6 57.4 64 57.4H89" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="107" y="42" width="34" height="61" rx="4" fill="url(#mint)" stroke="#11685D" stroke-width="1.5" />
+  <path d="M109.6 49V46Q109.6 44.4 111 44.4H136" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="105" y="33" width="34" height="61" rx="4" fill="url(#mint)" stroke="#11685D" stroke-width="1.5" />
+  <path d="M107.6 40V37Q107.6 35.4 109 35.4H134" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="103" y="24" width="34" height="61" rx="4" fill="url(#mint)" stroke="#11685D" stroke-width="1.5" />
+  <path d="M105.6 31V28Q105.6 26.4 107 26.4H132" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M109 35h17M109 42h21" fill="none" stroke="#FFFFFF" stroke-width="2.8" opacity="0.95" />
+  <rect x="103" y="55" width="34" height="39" rx="4" fill="url(#mint)" stroke="#11685D" stroke-width="1.4" />
+  <path d="M105.6 62V59Q105.6 57.4 107 57.4H132" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="103" y="65" width="34" height="39" rx="4" fill="url(#mint)" stroke="#11685D" stroke-width="1.4" />
+  <path d="M105.6 72V69Q105.6 67.4 107 67.4H132" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M55 90l3 -38" fill="none" stroke="#243E5D" stroke-width="4" />
+  <path d="M55 89l3 -36" fill="none" stroke="#FFFFFF" stroke-width="1.7" />
+  <path d="M98 90l3 -38" fill="none" stroke="#243E5D" stroke-width="4" />
+  <path d="M98 89l3 -36" fill="none" stroke="#FFFFFF" stroke-width="1.7" />
+  <path d="M10 75H150V114Q150 124 141 124H19Q10 124 10 114Z" fill="url(#ice)" stroke="#243E5D" stroke-width="1.9" />
+  <path d="M14 78H146" fill="none" stroke="#FFFFFF" stroke-width="2.4" opacity="0.82" />
+  <rect x="17" y="85" width="34" height="29" rx="3" fill="url(#chalk)" stroke="#457293" stroke-width="1.3" />
+  <path d="M19.6 91V88Q19.6 87.4 20 87.4H47" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="21" y="90" width="26" height="10" rx="2" fill="url(#blue)" />
+  <path d="M24 106h19" fill="none" stroke="#243E5D" stroke-width="2.4" />
+  <rect x="60" y="85" width="34" height="29" rx="3" fill="url(#chalk)" stroke="#457293" stroke-width="1.3" />
+  <path d="M62.6 91V88Q62.6 87.4 63 87.4H90" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="64" y="90" width="26" height="10" rx="2" fill="url(#orange)" />
+  <path d="M67 106h19" fill="none" stroke="#243E5D" stroke-width="2.4" />
+  <rect x="103" y="85" width="34" height="29" rx="3" fill="url(#chalk)" stroke="#457293" stroke-width="1.3" />
+  <path d="M105.6 91V88Q105.6 87.4 106 87.4H133" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="107" y="90" width="26" height="10" rx="2" fill="url(#teal)" />
+  <path d="M110 106h19" fill="none" stroke="#243E5D" stroke-width="2.4" />
+</svg>

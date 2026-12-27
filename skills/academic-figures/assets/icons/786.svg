@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="118" viewBox="0 0 149 118" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 786 | 音频时间窗 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+  </defs>
+  <rect x="5" y="9" width="139" height="100" rx="10" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M7.6 22V19Q7.6 11.4 15 11.4H133" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="10" y="14" width="129" height="90" rx="7" fill="url(#deep)" />
+  <path d="M15 58H134" fill="none" stroke="#DBF6FF" stroke-width="1" opacity="0.7" />
+  <rect x="16.5" y="52.5" width="5" height="11" rx="2.5" fill="url(#teal)" />
+  <rect x="24.5" y="47.5" width="5" height="21" rx="2.5" fill="url(#teal)" />
+  <rect x="32.5" y="52.0" width="5" height="12" rx="2.5" fill="url(#teal)" />
+  <rect x="40.5" y="38.5" width="5" height="39" rx="2.5" fill="url(#teal)" />
+  <rect x="48.5" y="26.5" width="5" height="63" rx="2.5" fill="url(#orange)" />
+  <rect x="56.5" y="32.5" width="5" height="51" rx="2.5" fill="url(#orange)" />
+  <rect x="64.5" y="47.0" width="5" height="22" rx="2.5" fill="url(#orange)" />
+  <rect x="72.5" y="52.0" width="5" height="12" rx="2.5" fill="url(#teal)" />
+  <rect x="80.5" y="46.0" width="5" height="24" rx="2.5" fill="url(#teal)" />
+  <rect x="88.5" y="37.0" width="5" height="42" rx="2.5" fill="url(#teal)" />
+  <rect x="96.5" y="44.0" width="5" height="28" rx="2.5" fill="url(#teal)" />
+  <rect x="104.5" y="35.0" width="5" height="46" rx="2.5" fill="url(#teal)" />
+  <rect x="112.5" y="50.0" width="5" height="16" rx="2.5" fill="url(#teal)" />
+  <rect x="120.5" y="53.5" width="5" height="9" rx="2.5" fill="url(#teal)" />
+  <rect x="128.5" y="48.0" width="5" height="20" rx="2.5" fill="url(#teal)" />
+  <path d="M46 22V94M73 22V94" fill="none" stroke="#FFD995" stroke-width="1.5" />
+</svg>

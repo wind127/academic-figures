@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="254" height="112" viewBox="0 0 254 112" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 651 | 透明网络隧道 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="tube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#77B6E1" stop-opacity="0.94" />
+      <stop offset="0.09" stop-color="#D3EFFF" stop-opacity="0.79" />
+      <stop offset="0.28" stop-color="#F4FBFF" stop-opacity="0.38" />
+      <stop offset="0.62" stop-color="#E6F7FF" stop-opacity="0.28" />
+      <stop offset="0.84" stop-color="#B8E0F8" stop-opacity="0.63" />
+      <stop offset="1" stop-color="#599DCD" stop-opacity="0.87" />
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#D9F4FF" />
+      <stop offset="0.2" stop-color="#F2FCFF" />
+      <stop offset="0.66" stop-color="#9BD0F5" />
+      <stop offset="1.0" stop-color="#4285B7" />
+    </linearGradient>
+    <linearGradient id="mouth" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4079A5" stop-opacity="0.56" />
+      <stop offset="0.37" stop-color="#ABD5EF" stop-opacity="0.66" />
+      <stop offset="1" stop-color="#F3FAFF" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08" />
+    </linearGradient>
+  </defs>
+  <g id="tunnel" transform="translate(0 0)">
+    <ellipse cx="227" cy="56" rx="22" ry="50" fill="#DCF3FF" stroke="#4580A9" stroke-width="1.7" opacity="0.68" />
+    <ellipse cx="227" cy="56" rx="16" ry="44" fill="none" stroke="#81B9D9" stroke-width="1.4" opacity="0.55" />
+    <path d="M27 6H227C255 6 257 106 227 106H27C-2 106 -2 6 27 6Z" fill="url(#tube)" stroke="#356C99" stroke-width="1.9" />
+    <path d="M27 11H225Q237 11 241 33H36Z" fill="url(#gloss)" opacity="0.88" />
+    <path d="M26 9H225Q234 9 238 20" fill="none" stroke="#EFFBFF" stroke-width="1.6" />
+    <path d="M31 98H229Q236 98 239 89" fill="none" stroke="#E2F7FF" stroke-width="2.2" opacity="0.5" />
+    <ellipse cx="27" cy="56" rx="23.5" ry="51.5" fill="url(#rim)" stroke="#3878A9" stroke-width="1.7" />
+    <ellipse cx="27" cy="56" rx="19" ry="47.5" fill="url(#mouth)" stroke="#417799" stroke-width="1.6" />
+    <path d="M14 24C7 40 7 72 16 88C12 69 12 44 19 19Z" fill="#FFFFFF" opacity="0.6" />
+    <path d="M29 8C48 11 52 91 30 103" fill="none" stroke="#FFFFFF" stroke-width="1.9" opacity="0.68" />
+  </g>
+</svg>

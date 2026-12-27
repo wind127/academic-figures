@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="251" height="199" viewBox="-15 -9 251 199" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1010 | 直角弯管 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1010_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1010_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1010_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+    <linearGradient id="h1010_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="110" cy="160" rx="115" ry="18.4" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="110" cy="160" rx="110.4" ry="17.66" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="110" cy="160" rx="105.8" ry="16.93" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="110" cy="160" rx="101.2" ry="16.19" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="110" cy="160" rx="96.6" ry="15.46" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="110" cy="160" rx="92" ry="14.72" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="110" cy="160" rx="87.4" ry="13.98" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="110" cy="160" rx="82.8" ry="13.25" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="110" cy="160" rx="78.2" ry="12.51" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="110" cy="160" rx="73.6" ry="11.78" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="110" cy="160" rx="69" ry="11.04" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="110" cy="160" rx="64.4" ry="10.3" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="110" cy="160" rx="59.8" ry="9.57" fill="#223c5e" opacity="0.02" />
+  <path d="M23 139V88Q23 14 103 14H172V80H106Q89 80 89 101V139Z" fill="url(#h1010_chrome)" stroke="#203858" stroke-width="1.4" />
+  <path d="M44 120V87Q44 39 97 32H159" fill="none" stroke="#e9faff" stroke-width="8" />
+  <path d="M12 131v18a44 11 0 0 0 88 0v-18Z" fill="url(#h1010_cyl)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="56" cy="131" rx="44" ry="11" fill="url(#h1010_chrome)" stroke="#203858" stroke-width="1.2" />
+  <path d="M13.2 131a42.8 10.1 0 0 0 85.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <rect x="27" y="117" width="59" height="18" rx="2" fill="url(#h1010_cyl)" stroke="#203858" stroke-width="1.35" />
+  <g transform="translate(169 47) rotate(0) scale(1.14)">
+    <g transform="translate(-11 0) rotate(0) scale(1)">
+      <path d="M0 -40H20V40H0Q-20.72 0 0 -40Z" fill="url(#h1010_lead)" stroke="#203858" stroke-width="1.4" />
+      <ellipse cx="20" cy="0" rx="14.8" ry="40" fill="url(#h1010_chrome)" stroke="#203858" stroke-width="1.25" />
+    </g>
+    <ellipse cx="9" cy="0" rx="11" ry="27" fill="url(#h1010_chrome)" stroke="#203858" stroke-width="1.25" />
+    <ellipse cx="10" cy="0" rx="7.92" ry="19.17" fill="url(#h1010_well)" stroke="#203858" stroke-width="1.25" />
+    <ellipse cx="10" cy="-33" rx="1.5" ry="3" fill="url(#h1010_well)" stroke="#203858" stroke-width="1.25" />
+    <ellipse cx="10" cy="33" rx="1.5" ry="3" fill="url(#h1010_well)" stroke="#203858" stroke-width="1.25" />
+  </g>
+</svg>

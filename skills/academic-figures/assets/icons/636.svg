@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="188" viewBox="0 0 232 188">
+  <!-- 636 | 命令行窗口 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EDF5FA" />
+      <stop offset="11%" stop-color="#FFFFFF" />
+      <stop offset="29%" stop-color="#ACBDCB" />
+      <stop offset="49%" stop-color="#F6FBFE" />
+      <stop offset="75%" stop-color="#94A7B8" />
+      <stop offset="90%" stop-color="#F1F6FA" />
+      <stop offset="100%" stop-color="#798DA3" />
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FCFEFF" />
+      <stop offset="34%" stop-color="#EDF2F7" />
+      <stop offset="73%" stop-color="#DEE6ED" />
+      <stop offset="100%" stop-color="#C1CEDB" />
+    </linearGradient>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="22%" stop-color="#F5FAFE" />
+      <stop offset="75%" stop-color="#C7D5E2" />
+      <stop offset="100%" stop-color="#AABCCE" />
+    </linearGradient>
+    <linearGradient id="phosphor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17526A" />
+      <stop offset="29%" stop-color="#0C384B" />
+      <stop offset="79%" stop-color="#082733" />
+      <stop offset="100%" stop-color="#061928" />
+    </linearGradient>
+    <linearGradient id="prompt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4FFF2" />
+      <stop offset="65%" stop-color="#A8FFD0" />
+      <stop offset="100%" stop-color="#60EAB3" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="116" cy="182" rx="108" ry="4.5" fill="#153C62" opacity="0.09" />
+  <ellipse cx="116" cy="182" rx="85.32" ry="3.06" fill="#183654" opacity="0.12" />
+  <rect x="3" y="3" width="226" height="178" rx="15" fill="url(#steel)" stroke="#3B5267" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="5" y="5" width="222" height="172" rx="13" fill="url(#silver)" stroke="#96A7B9" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="8" y="8" width="216" height="166" rx="10" fill="url(#titlebar)" stroke="#FFFFFF" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M10 34H222" fill="none" stroke="#7A91AB" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="24" cy="21.5" rx="5.45" ry="5.45" fill="#FE7F68" stroke="#B94A36" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="23" cy="19.5" rx="2.65" ry="1" fill="#FFFFFF" opacity="0.59" />
+  <ellipse cx="42" cy="21.5" rx="5.45" ry="5.45" fill="#FFC047" stroke="#C38827" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="41" cy="19.5" rx="2.65" ry="1" fill="#FFFFFF" opacity="0.59" />
+  <ellipse cx="60" cy="21.5" rx="5.45" ry="5.45" fill="#4EDBAD" stroke="#239376" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="59" cy="19.5" rx="2.65" ry="1" fill="#FFFFFF" opacity="0.59" />
+  <rect x="186" y="19.4" width="23" height="4.2" rx="2" fill="#8096AD" />
+  <rect x="9.5" y="35.5" width="213" height="136.5" rx="6" fill="#0E1D31" stroke="#526A80" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="13" y="39" width="206" height="129" rx="3" fill="url(#phosphor)" stroke="#6490A1" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M14 126V42Q14 40 17 40H215Q218 40 218 43V57C138 58 69 91 14 126Z" fill="#FFFFFF" opacity="0.1" />
+  <path d="M26 42H203" fill="none" stroke="#ADC9DA" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" opacity="0.45" />
+  <path d="M44 65L111 103V112L44 150V132L90 107L44 83Z" fill="#011926" opacity="0.9" />
+  <path d="M44 62L111 100V109L44 147V129L90 104L44 80Z" fill="url(#prompt)" stroke="#A8FCDA" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="116" y="135" width="65" height="14" rx="2" fill="#011926" />
+  <rect x="116" y="132" width="65" height="14" rx="2" fill="url(#prompt)" stroke="#A8FCDA" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

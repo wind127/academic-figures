@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="122" viewBox="0 0 155 122" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 802 | 台式光谱仪 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.3333" stop-color="#E9F5FC" />
+      <stop offset="0.6667" stop-color="#C2D9F0" />
+      <stop offset="1.0" stop-color="#9CB5D1" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E9F4FF" />
+      <stop offset="0.5" stop-color="#B7CBDA" />
+      <stop offset="1.0" stop-color="#7697B1" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCCAC" />
+      <stop offset="0.5" stop-color="#F67767" />
+      <stop offset="1.0" stop-color="#D93C54" />
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E1FA99" />
+      <stop offset="0.5" stop-color="#7CD66D" />
+      <stop offset="1.0" stop-color="#169471" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="77.5" cy="114" rx="70.5" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="77.5" cy="114" rx="59.92" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="77.5" cy="114" rx="47.94" ry="4.08" fill="#19365A" opacity="0.09" />
+  <rect x="15" y="108" width="14" height="8" rx="2" fill="url(#deep)" />
+  <rect x="126" y="108" width="14" height="8" rx="2" fill="url(#deep)" />
+  <rect x="7" y="61" width="141" height="51" rx="6" fill="url(#ice)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M9.6 70V67Q9.6 63.4 13 63.4H141" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="8" y="105" width="139" height="6" rx="2" fill="url(#iron)" />
+  <path d="M7 68L22 27Q24 21 32 21H126Q133 21 136 29L148 68Z" fill="url(#tin)" stroke="#243E5D" stroke-width="2" />
+  <path d="M14 62L27 30H82L79 62Z" fill="url(#deep)" stroke="#243E5D" stroke-width="2" />
+  <path d="M90 62L92 30H131L140 62Z" fill="url(#ivory)" stroke="#457293" stroke-width="1.6" />
+  <rect x="26" y="39" width="45" height="12" rx="4" fill="url(#iron)" stroke="#243E5D" stroke-width="1" />
+  <rect x="23" y="78" width="11" height="14" rx="0" fill="url(#indigo)" />
+  <rect x="34" y="78" width="11" height="14" rx="0" fill="url(#blue)" />
+  <rect x="45" y="78" width="11" height="14" rx="0" fill="url(#teal)" />
+  <rect x="56" y="78" width="11" height="14" rx="0" fill="url(#green)" />
+  <rect x="67" y="78" width="11" height="14" rx="0" fill="url(#orange)" />
+  <rect x="78" y="78" width="11" height="14" rx="0" fill="url(#ruby)" />
+  <rect x="91" y="76" width="42" height="20" rx="3" fill="url(#deep)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M93.6 82V79Q93.6 78.4 94 78.4H129" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <rect x="94" y="79" width="36" height="14" rx="2" fill="#3B7085" />
+  <path d="M94 79h36l-36 9.0Z" fill="#FFFFFF" opacity="0.21" />
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="241" viewBox="7 7 169 241" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 997 | 螺旋压缩弹簧 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs />
+  <ellipse cx="91" cy="225" rx="74" ry="11.84" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="91" cy="225" rx="71.04" ry="11.37" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="91" cy="225" rx="68.08" ry="10.89" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="91" cy="225" rx="65.12" ry="10.42" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="91" cy="225" rx="62.16" ry="9.95" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="91" cy="225" rx="59.2" ry="9.47" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="91" cy="225" rx="56.24" ry="9" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="91" cy="225" rx="53.28" ry="8.52" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="91" cy="225" rx="50.32" ry="8.05" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="91" cy="225" rx="47.36" ry="7.58" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="91" cy="225" rx="44.4" ry="7.1" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="91" cy="225" rx="41.44" ry="6.63" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="91" cy="225" rx="38.48" ry="6.16" fill="#223c5e" opacity="0.02" />
+  <path d="M29 34 C29 12 149 11 149 35" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 34 C29 12 149 11 149 35" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 34 C29 12 149 11 149 35" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 34 C29 12 149 11 149 35" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 59 C29 37 149 36 149 60" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 59 C29 37 149 36 149 60" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 59 C29 37 149 36 149 60" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 59 C29 37 149 36 149 60" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 84 C29 62 149 61 149 85" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 84 C29 62 149 61 149 85" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 84 C29 62 149 61 149 85" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 84 C29 62 149 61 149 85" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 109 C29 87 149 86 149 110" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 109 C29 87 149 86 149 110" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 109 C29 87 149 86 149 110" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 109 C29 87 149 86 149 110" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 134 C29 112 149 111 149 135" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 134 C29 112 149 111 149 135" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 134 C29 112 149 111 149 135" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 134 C29 112 149 111 149 135" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 159 C29 137 149 136 149 160" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 159 C29 137 149 136 149 160" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 159 C29 137 149 136 149 160" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 159 C29 137 149 136 149 160" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M29 184 C29 162 149 161 149 185" fill="none" stroke="#203858" stroke-width="14.5" />
+  <path d="M29 184 C29 162 149 161 149 185" fill="none" stroke="#506787" stroke-width="12" />
+  <path d="M29 184 C29 162 149 161 149 185" fill="none" stroke="#cbe4f4" stroke-width="6.48" />
+  <path d="M29 184 C29 162 149 161 149 185" fill="none" stroke="#f8feff" stroke-width="1.8" />
+  <path d="M149 35Q150 52 92 59Q29 67 29 59" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 35Q150 52 92 59Q29 67 29 59" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 35Q150 52 92 59Q29 67 29 59" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 35Q150 52 92 59Q29 67 29 59" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 60Q150 77 92 84Q29 92 29 84" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 60Q150 77 92 84Q29 92 29 84" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 60Q150 77 92 84Q29 92 29 84" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 60Q150 77 92 84Q29 92 29 84" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 85Q150 102 92 109Q29 117 29 109" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 85Q150 102 92 109Q29 117 29 109" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 85Q150 102 92 109Q29 117 29 109" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 85Q150 102 92 109Q29 117 29 109" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 110Q150 127 92 134Q29 142 29 134" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 110Q150 127 92 134Q29 142 29 134" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 110Q150 127 92 134Q29 142 29 134" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 110Q150 127 92 134Q29 142 29 134" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 135Q150 152 92 159Q29 167 29 159" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 135Q150 152 92 159Q29 167 29 159" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 135Q150 152 92 159Q29 167 29 159" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 135Q150 152 92 159Q29 167 29 159" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 160Q150 177 92 184Q29 192 29 184" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 160Q150 177 92 184Q29 192 29 184" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 160Q150 177 92 184Q29 192 29 184" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 160Q150 177 92 184Q29 192 29 184" fill="none" stroke="#f8feff" stroke-width="1.95" />
+  <path d="M149 185Q150 202 92 209Q29 217 29 209" fill="none" stroke="#203858" stroke-width="15.5" />
+  <path d="M149 185Q150 202 92 209Q29 217 29 209" fill="none" stroke="#9ab6d4" stroke-width="13" />
+  <path d="M149 185Q150 202 92 209Q29 217 29 209" fill="none" stroke="#cbe4f4" stroke-width="7.02" />
+  <path d="M149 185Q150 202 92 209Q29 217 29 209" fill="none" stroke="#f8feff" stroke-width="1.95" />
+</svg>

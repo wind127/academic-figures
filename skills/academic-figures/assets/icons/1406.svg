@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="161" viewBox="0 0 110 161">
+  <!-- 1406 | 菠萝 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="lemon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff49c" />
+      <stop offset="50.0%" stop-color="#ffce44" />
+      <stop offset="100.0%" stop-color="#f09420" />
+    </linearGradient>
+    <linearGradient id="sprig" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#d2f265" />
+      <stop offset="50.0%" stop-color="#7bc952" />
+      <stop offset="100.0%" stop-color="#368d42" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+    <linearGradient id="husk" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#f5f482" />
+      <stop offset="50.0%" stop-color="#fcc043" />
+      <stop offset="100.0%" stop-color="#c36b19" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="55.0" cy="151" rx="48.4" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="55.0" cy="151" rx="42.6" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="55.0" cy="151" rx="35.3" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M56.0 74.0 C35.39 78.31 16.65 47.34 12.0 29.0 C27.59 31.36 54.09 45.94 56.0 74.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q36.79 57.57 12.0 29.0 C27.59 31.36 54.09 45.94 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q37.05 58.2 15.96 33.05" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C35.68 69.89 32.25 35.76 36.0 18.0 C48.95 26.0 66.39 48.82 56.0 74.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q45.88 52.36 36.0 18.0 C48.95 26.0 66.39 48.82 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q45.85 53.0 37.8 23.04" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C38.62 61.58 47.98 24.87 58.0 8.0 C67.1 21.49 74.92 52.11 56.0 74.0Z" fill="url(#sprig)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q54.55 47.53 58.0 8.0 C67.1 21.49 74.92 52.11 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q54.28 48.18 57.82 13.94" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C43.03 58.27 61.93 32.11 76.0 22.0 C80.87 35.81 79.83 62.87 56.0 74.0Z" fill="url(#sprig)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q61.9 52.39 76.0 22.0 C80.87 35.81 79.83 62.87 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q61.47 52.82 74.2 26.68" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C51.19 53.71 81.1 35.46 99.0 31.0 C97.12 46.32 83.52 72.28 56.0 74.0Z" fill="url(#sprig)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q71.61 55.21 99.0 31.0 C97.12 46.32 83.52 72.28 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q71.0 55.46 95.13 34.87" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C37.84 80.76 26.97 57.67 26.0 43.0 C38.83 42.59 58.91 50.77 56.0 74.0Z" fill="url(#leaf)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q42.38 63.16 26.0 43.0 C38.83 42.59 58.91 50.77 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q42.5 63.65 28.7 45.79" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M56.0 74.0 C50.9 55.73 72.58 50.06 86.0 52.0 C85.62 64.06 76.99 81.24 56.0 74.0Z" fill="url(#sprig)" stroke="#275b38" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M56.0 74.0 Q66.67 63.39 86.0 52.0 C85.62 64.06 76.99 81.24 56.0 74.0Z" fill="#1c7e41" opacity="0.24" />
+  <path d="M56.0 74.0 Q66.22 63.4 83.3 53.98" fill="none" stroke="#e0fda1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.87" />
+  <path d="M17 89 Q17 54 54 54 Q92 54 94 91 V119 Q94 151 54 151 Q17 149 17 117Z" fill="url(#husk)" stroke="#ab601a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M28 66 L36 75 L28 84 L20 75Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="28" cy="75" r="1.8" fill="#ae651f" />
+  <path d="M46 66 L54 75 L46 84 L38 75Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46" cy="75" r="1.8" fill="#ae651f" />
+  <path d="M64 66 L72 75 L64 84 L56 75Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="75" r="1.8" fill="#ae651f" />
+  <path d="M82 66 L90 75 L82 84 L74 75Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="82" cy="75" r="1.8" fill="#ae651f" />
+  <path d="M37 80 L45 89 L37 98 L29 89Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="37" cy="89" r="1.8" fill="#ae651f" />
+  <path d="M55 80 L63 89 L55 98 L47 89Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="55" cy="89" r="1.8" fill="#ae651f" />
+  <path d="M73 80 L81 89 L73 98 L65 89Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="73" cy="89" r="1.8" fill="#ae651f" />
+  <path d="M28 94 L36 103 L28 112 L20 103Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="28" cy="103" r="1.8" fill="#ae651f" />
+  <path d="M46 94 L54 103 L46 112 L38 103Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46" cy="103" r="1.8" fill="#ae651f" />
+  <path d="M64 94 L72 103 L64 112 L56 103Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="103" r="1.8" fill="#ae651f" />
+  <path d="M82 94 L90 103 L82 112 L74 103Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="82" cy="103" r="1.8" fill="#ae651f" />
+  <path d="M37 108 L45 117 L37 126 L29 117Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="37" cy="117" r="1.8" fill="#ae651f" />
+  <path d="M55 108 L63 117 L55 126 L47 117Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="55" cy="117" r="1.8" fill="#ae651f" />
+  <path d="M73 108 L81 117 L73 126 L65 117Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="73" cy="117" r="1.8" fill="#ae651f" />
+  <path d="M28 122 L36 131 L28 140 L20 131Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="28" cy="131" r="1.8" fill="#ae651f" />
+  <path d="M46 122 L54 131 L46 140 L38 131Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46" cy="131" r="1.8" fill="#ae651f" />
+  <path d="M64 122 L72 131 L64 140 L56 131Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="131" r="1.8" fill="#ae651f" />
+  <path d="M82 122 L90 131 L82 140 L74 131Z" fill="url(#lemon)" stroke="#bb732e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="82" cy="131" r="1.8" fill="#ae651f" />
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="246" viewBox="-1 -1 203 246" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1111 | 手提式灭火器 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1111_alTop" x1="0" y1="0.1" x2="0.95" y2="0.93">
+      <stop offset="0" stop-color="#b2c9df" />
+      <stop offset="0.33" stop-color="#e8f3fb" />
+      <stop offset="0.67" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#c4d8f0" />
+    </linearGradient>
+    <linearGradient id="h1111_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h1111_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+    <linearGradient id="h1111_orange" x1="0" y1="0" x2="0.22" y2="1">
+      <stop offset="0" stop-color="#ffbe72" />
+      <stop offset="0.33" stop-color="#f78c28" />
+      <stop offset="0.67" stop-color="#da5416" />
+      <stop offset="1" stop-color="#a5371a" />
+    </linearGradient>
+    <linearGradient id="h1111_redSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#95112b" />
+      <stop offset="0.33" stop-color="#ef372e" />
+      <stop offset="0.67" stop-color="#cf1b2a" />
+      <stop offset="1" stop-color="#740921" />
+    </linearGradient>
+    <linearGradient id="h1111_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h1111_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+    <linearGradient id="h1111_brass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c97215" />
+      <stop offset="0.25" stop-color="#ffcc56" />
+      <stop offset="0.5" stop-color="#fff5b0" />
+      <stop offset="0.75" stop-color="#ffaf1b" />
+      <stop offset="1" stop-color="#9f5116" />
+    </linearGradient>
+    <linearGradient id="h1111_lead" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#414b64" />
+      <stop offset="0.25" stop-color="#8da6bf" />
+      <stop offset="0.5" stop-color="#f4fbff" />
+      <stop offset="0.75" stop-color="#8ca6c6" />
+      <stop offset="1" stop-color="#425579" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="111" cy="221" rx="80" ry="12.8" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="111" cy="221" rx="76.8" ry="12.29" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="111" cy="221" rx="73.6" ry="11.78" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="111" cy="221" rx="70.4" ry="11.26" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="111" cy="221" rx="67.2" ry="10.75" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="111" cy="221" rx="64" ry="10.24" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="111" cy="221" rx="60.8" ry="9.73" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="111" cy="221" rx="57.6" ry="9.22" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="111" cy="221" rx="54.4" ry="8.7" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="111" cy="221" rx="51.2" ry="8.19" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="111" cy="221" rx="48" ry="7.68" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="111" cy="221" rx="44.8" ry="7.17" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="111" cy="221" rx="41.6" ry="6.66" fill="#223c5e" opacity="0.02" />
+  <path d="M92 33Q25 24 26 83L25 130" fill="none" stroke="#203858" stroke-width="11" />
+  <path d="M19 111H32L42 164H9Z" fill="url(#h1111_black)" stroke="#203858" stroke-width="1.4" />
+  <rect x="64" y="50" width="99" height="168" rx="38" fill="url(#h1111_redSide)" stroke="#203858" stroke-width="1.35" />
+  <path d="M63 196v13a50 11 0 0 0 100 0v-13Z" fill="url(#h1111_black)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="113" cy="196" rx="50" ry="11" fill="url(#h1111_black)" stroke="#203858" stroke-width="1.2" />
+  <path d="M64.2 196a48.8 10.1 0 0 0 97.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <path d="M94 45v19a19 6 0 0 0 38 0v-19Z" fill="url(#h1111_cyl)" stroke="#203858" stroke-width="1.2" />
+  <ellipse cx="113" cy="45" rx="19" ry="6" fill="url(#h1111_alTop)" stroke="#203858" stroke-width="1.2" />
+  <path d="M95.2 45a17.8 5.1 0 0 0 35.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+  <rect x="99" y="21" width="28" height="27" rx="3" fill="url(#h1111_brass)" stroke="#203858" stroke-width="1.35" />
+  <path d="M107 31L122 14L191 9V18L146 25L188 42V49Z" fill="url(#h1111_navyFace)" stroke="#203858" stroke-width="1.4" />
+  <circle cx="89" cy="40" r="16" fill="url(#h1111_lead)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="89" cy="40" r="12" fill="url(#h1111_pearl)" stroke="#203858" stroke-width="1.2" />
+  <path d="M88 40L92 33" fill="none" stroke="#203858" stroke-width="2" />
+  <path d="M69 91Q108 104 158 93V163Q108 177 69 161Z" fill="url(#h1111_pearl)" stroke="#203858" stroke-width="1.4" />
+  <path d="M106 148Q86 136 106 117Q106 132 119 108Q142 143 116 148Z" fill="url(#h1111_orange)" />
+</svg>

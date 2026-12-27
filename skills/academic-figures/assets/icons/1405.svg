@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="106" viewBox="0 0 148 106">
+  <!-- 1405 | 西瓜切片 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="graph" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0.0%" stop-color="#254262" />
+      <stop offset="33.33%" stop-color="#678294" />
+      <stop offset="66.67%" stop-color="#3b567e" />
+      <stop offset="100.0%" stop-color="#122c4b" />
+    </linearGradient>
+    <linearGradient id="leaf" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#b9ed63" />
+      <stop offset="50.0%" stop-color="#52b753" />
+      <stop offset="100.0%" stop-color="#177748" />
+    </linearGradient>
+    <linearGradient id="fruit" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffb558" />
+      <stop offset="33.33%" stop-color="#ff4844" />
+      <stop offset="66.67%" stop-color="#c7272b" />
+      <stop offset="100.0%" stop-color="#a12d35" />
+    </linearGradient>
+    <linearGradient id="beige" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#fff7d9" />
+      <stop offset="50.0%" stop-color="#ffd99c" />
+      <stop offset="100.0%" stop-color="#d69555" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="74.0" cy="96" rx="65.1" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="74.0" cy="96" rx="57.3" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="74.0" cy="96" rx="47.5" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M10 52 L79 7 L139 58 C113 109 36 115 10 52Z" fill="url(#leaf)" stroke="#2d6947" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13 54 L79 8 L136 57 C100 101 40 99 13 54Z" fill="url(#beige)" stroke="#648d40" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15 51 L79 8 L134 54 C99 94 42 92 15 51Z" fill="url(#fruit)" stroke="#c94a3a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="42" cy="53" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="58" cy="65" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="65" cy="39" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="83" cy="55" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="93" cy="32" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="104" cy="60" rx="2.4" ry="4.1" fill="url(#graph)" />
+  <ellipse cx="113" cy="49" rx="2.4" ry="4.1" fill="url(#graph)" />
+</svg>

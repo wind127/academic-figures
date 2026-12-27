@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="210.1" viewBox="-1 -0.1 168 210.1">
+  <!-- 1284 | 复印一体机 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="satin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#EAF2FA" />
+      <stop offset="66%" stop-color="#C7D5E5" />
+      <stop offset="100%" stop-color="#8CA4BC" />
+    </linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="33%" stop-color="#F4FAFF" />
+      <stop offset="66%" stop-color="#DFEAF5" />
+      <stop offset="100%" stop-color="#B2C9DF" />
+    </linearGradient>
+    <linearGradient id="casing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#697E93" />
+      <stop offset="33%" stop-color="#3C536C" />
+      <stop offset="66%" stop-color="#25394D" />
+      <stop offset="100%" stop-color="#142436" />
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F2439" />
+      <stop offset="25%" stop-color="#304D69" />
+      <stop offset="50%" stop-color="#56738E" />
+      <stop offset="75%" stop-color="#263950" />
+      <stop offset="100%" stop-color="#13253C" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="lcd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A9CCDC" />
+      <stop offset="50%" stop-color="#D6EFF6" />
+      <stop offset="100%" stop-color="#EEF8FF" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="83" cy="201" rx="79" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="83" cy="201" rx="62.41" ry="2.72" fill="#183654" opacity="0.12" />
+  <path d="M12 54l20 -12h117l-20 12Z" fill="url(#shell)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M129 54l20 -12v139l-20 12Z" fill="url(#casing)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="12" y="54" width="117" height="139" rx="2" fill="url(#satin)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M14 127.67V57.56q0 -1.56 1.56 -1.56h108.88" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="16" y="72" width="109" height="41" rx="3" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M31 81H107L92 107H14Z" fill="url(#shell)" stroke="#476480" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="17" y="121" width="106" height="31" rx="3" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M19 137.43V125.34q0 -2.34 2.34 -2.34h96.32" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="51" y="126" width="37" height="7" rx="3" fill="url(#casing)" />
+  <rect x="17" y="155" width="106" height="31" rx="3" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M19 171.43V159.34q0 -2.34 2.34 -2.34h96.32" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="51" y="160" width="37" height="7" rx="3" fill="url(#casing)" />
+  <path d="M6 43l21 -13h128l-21 13Z" fill="url(#shell)" stroke="#476480" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M134 43l21 -13v20l-21 13Z" fill="url(#casing)" stroke="#476480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="6" y="43" width="128" height="20" rx="2" fill="url(#shell)" stroke="#476480" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 53.6V46.56q0 -1.56 1.56 -1.56h119.88" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <path d="M16 38L34 8H108Q117 8 123 19L128 38Z" fill="url(#bar)" stroke="#0E1D31" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M31 35L46 6H97L90 35Z" fill="url(#satin)" stroke="#476480" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="92" y="48" width="67" height="43" rx="4" fill="url(#casing)" stroke="#0E1D31" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M94 70.79V53.12q0 -3.12 3.12 -3.12h55.76" fill="none" stroke="#AAC1D7" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <rect x="97" y="53" width="35" height="29" rx="2" fill="url(#lcd)" />
+  <rect x="136" y="53" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="136" y="60" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="136" y="67" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="143" y="53" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="143" y="60" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="143" y="67" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="150" y="53" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="150" y="60" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="150" y="67" width="6" height="5" rx="1" fill="url(#satin)" stroke="#476480" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="149" cy="80" rx="5" ry="5" fill="url(#teal)" stroke="#476480" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="148.1" cy="77.8" rx="2.25" ry="0.95" fill="#FFFFFF" opacity="0.69" />
+</svg>

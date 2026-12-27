@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="254" viewBox="-24 -34 184 254" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 691 | 直插电解电容 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h691_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h691_alFace" x1="0" y1="0" x2="0.32" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#e5eff9" />
+      <stop offset="0.67" stop-color="#abc0d5" />
+      <stop offset="1" stop-color="#e1effa" />
+    </linearGradient>
+    <linearGradient id="h691_black" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e192d" />
+      <stop offset="0.33" stop-color="#3b4e68" />
+      <stop offset="0.67" stop-color="#202e43" />
+      <stop offset="1" stop-color="#0d172b" />
+    </linearGradient>
+    <linearGradient id="h691_cyl" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#677b99" />
+      <stop offset="0.2" stop-color="#c7e2f9" />
+      <stop offset="0.4" stop-color="#ffffff" />
+      <stop offset="0.6" stop-color="#b5cee9" />
+      <stop offset="0.8" stop-color="#647fa6" />
+      <stop offset="1" stop-color="#334e72" />
+    </linearGradient>
+    <linearGradient id="h691_sleeve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e2f56" />
+      <stop offset="0.25" stop-color="#185d9a" />
+      <stop offset="0.5" stop-color="#388dd9" />
+      <stop offset="0.75" stop-color="#003d77" />
+      <stop offset="1" stop-color="#0e2145" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="57" cy="197" rx="78" ry="19" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="57" cy="197" rx="74.88" ry="18.24" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="57" cy="197" rx="71.76" ry="17.48" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="57" cy="197" rx="68.64" ry="16.72" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="57" cy="197" rx="65.52" ry="15.96" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="57" cy="197" rx="62.4" ry="15.2" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="57" cy="197" rx="59.28" ry="14.44" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="57" cy="197" rx="56.16" ry="13.68" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="57" cy="197" rx="53.04" ry="12.92" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="57" cy="197" rx="49.92" ry="12.16" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="57" cy="197" rx="46.8" ry="11.4" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="57" cy="197" rx="43.68" ry="10.64" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="57" cy="197" rx="40.56" ry="9.88" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(85 65) rotate(11) scale(1)">
+    <rect x="-20" y="-15" width="7" height="151" rx="3" fill="url(#h691_cyl)" stroke="#203858" stroke-width="1.15" />
+    <rect x="22" y="-15" width="7" height="128" rx="3" fill="url(#h691_cyl)" stroke="#203858" stroke-width="1.15" />
+    <path d="M-50 53v14a50 16 0 0 0 100 0v-14Z" fill="url(#h691_black)" stroke="#203858" stroke-width="1.2" />
+    <ellipse cx="0" cy="53" rx="50" ry="16" fill="#203858" stroke="#203858" stroke-width="1.2" />
+    <path d="M-48.8 53a48.8 15.1 0 0 0 97.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+    <path d="M-55 -69v123a55 18 0 0 0 110 0v-123Z" fill="url(#h691_sleeve)" stroke="#203858" stroke-width="1.2" />
+    <ellipse cx="0" cy="-69" rx="55" ry="18" fill="url(#h691_chrome)" stroke="#203858" stroke-width="1.2" />
+    <path d="M-53.8 -69a53.8 17.1 0 0 0 107.6 0" fill="none" stroke="#ffffff" stroke-width="0.9" opacity="0.66" />
+    <path d="M29 -55 Q43 -58 48 -62V60Q42 67 29 69Z" fill="url(#h691_alFace)" stroke="#203858" stroke-width="1" />
+    <path d="M34 -37L43 -41" fill="none" stroke="#405579" stroke-width="3.2" />
+    <path d="M34 -6L43 -10" fill="none" stroke="#405579" stroke-width="3.2" />
+    <path d="M34 25L43 21" fill="none" stroke="#405579" stroke-width="3.2" />
+    <path d="M34 56L43 52" fill="none" stroke="#405579" stroke-width="3.2" />
+    <ellipse cx="0" cy="-69" rx="48" ry="15" fill="url(#h691_alFace)" stroke="#203858" stroke-width="1.4" />
+    <path d="M-31 -77 L34 -61" fill="none" stroke="#5a7898" stroke-width="1.4" />
+    <path d="M-31 -60L33 -77" fill="none" stroke="#5a7898" stroke-width="1.4" />
+    <path d="M-52 42Q-32 65 50 47" fill="none" stroke="#68b8ec" stroke-width="2" opacity="0.55" />
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="128" viewBox="0 0 104 128">
+  <!-- 644 | 结构化数据文件 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="pedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#c7e7ff" />
+      <stop offset="50.0%" stop-color="#91bde9" />
+      <stop offset="100.0%" stop-color="#568cc6" />
+    </linearGradient>
+    <linearGradient id="page" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="33.33%" stop-color="#f1fbff" />
+      <stop offset="66.67%" stop-color="#e3f2ff" />
+      <stop offset="100.0%" stop-color="#cde5f9" />
+    </linearGradient>
+    <linearGradient id="corner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#c3f8ff" />
+      <stop offset="50.0%" stop-color="#75c9ff" />
+      <stop offset="100.0%" stop-color="#3795f0" />
+    </linearGradient>
+    <linearGradient id="key" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffcd53" />
+      <stop offset="100.0%" stop-color="#ff8327" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="52" cy="119" rx="46" ry="7" fill="#122e56" opacity="0.055" />
+  <ellipse cx="52" cy="119" rx="40.5" ry="6.2" fill="#122e56" opacity="0.08" />
+  <ellipse cx="52" cy="119" rx="33.6" ry="5.1" fill="#122e56" opacity="0.11" />
+  <path d="M17 6 H67 L97 36 V112 Q97 121 88 121 H17 Q7 121 7 111 V16 Q7 6 17 6Z" fill="url(#pedge)" stroke="#294e88" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M17 4 H66 L95 34 V109 Q95 117 87 117 H17 Q9 117 9 109 V12 Q9 4 17 4Z" fill="url(#page)" stroke="#3766a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M13 106 V14 Q13 8 18 8 H61" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62 8 V32 Q62 43 72 43 H94 V34Z" fill="#5189b6" opacity="0.18" />
+  <path d="M66 4 V27 Q66 34 73 34 H95Z" fill="url(#corner)" stroke="#3766a1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M69 11 V26 Q69 31 74 31 H87" fill="none" stroke="#d5fcff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="19" y="19" width="30" height="5" rx="2.5" fill="#3b91d3" />
+  <rect x="19" y="28" width="21" height="3" rx="1.5" fill="#9dc9e9" />
+  <path d="M40 48 C32 48 30 52 30 59 V65 Q30 73 22 73 Q30 73 30 81 V87 C30 94 32 98 40 98" fill="none" stroke="#a9c8e4" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 48 C32 48 30 52 30 59 V65 Q30 73 22 73 Q30 73 30 81 V87 C30 94 32 98 40 98" fill="none" stroke="#1e56a6" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 48 C32 48 30 52 30 59 V65 Q30 73 22 73 Q30 73 30 81 V87 C30 94 32 98 40 98" fill="none" stroke="#2078db" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64 48 C72 48 74 52 74 59 V65 Q74 73 82 73 Q74 73 74 81 V87 C74 94 72 98 64 98" fill="none" stroke="#a9c8e4" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64 48 C72 48 74 52 74 59 V65 Q74 73 82 73 Q74 73 74 81 V87 C74 94 72 98 64 98" fill="none" stroke="#1e56a6" stroke-width="7.3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M64 48 C72 48 74 52 74 59 V65 Q74 73 82 73 Q74 73 74 81 V87 C74 94 72 98 64 98" fill="none" stroke="#2078db" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="52" cy="64" r="4.5" fill="url(#key)" stroke="#c76715" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="52" cy="82" r="4.5" fill="url(#key)" stroke="#c76715" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

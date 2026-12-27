@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="217" height="230" viewBox="-17 4 217 230" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1116 | 手动火灾报警按钮 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1116_mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#caffdb" />
+      <stop offset="0.5" stop-color="#47f6ba" />
+      <stop offset="1" stop-color="#11c9a0" />
+    </linearGradient>
+    <linearGradient id="h1116_pearl" x1="0" y1="0.25" x2="0.11" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.25" stop-color="#f4faff" />
+      <stop offset="0.5" stop-color="#d8e7f7" />
+      <stop offset="0.75" stop-color="#c1d6ee" />
+      <stop offset="1" stop-color="#819ab6" />
+    </linearGradient>
+    <linearGradient id="h1116_red" x1="0.1" y1="0.1" x2="0.8" y2="0.9">
+      <stop offset="0" stop-color="#ffb096" />
+      <stop offset="0.33" stop-color="#fb4c42" />
+      <stop offset="0.67" stop-color="#c61a2b" />
+      <stop offset="1" stop-color="#881428" />
+    </linearGradient>
+    <linearGradient id="h1116_redSide" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#95112b" />
+      <stop offset="0.33" stop-color="#ef372e" />
+      <stop offset="0.67" stop-color="#cf1b2a" />
+      <stop offset="1" stop-color="#740921" />
+    </linearGradient>
+    <linearGradient id="h1116_redTop" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#ffdad4" />
+      <stop offset="0.5" stop-color="#fe6355" />
+      <stop offset="1" stop-color="#ee353c" />
+    </linearGradient>
+    <linearGradient id="h1116_round" x1="0.2" y1="0.04" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#fffefc" />
+      <stop offset="0.33" stop-color="#a8cced" />
+      <stop offset="0.67" stop-color="#5f80a8" />
+      <stop offset="1" stop-color="#1c3251" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(36 72) rotate(0) scale(1)">
+    <path d="M-12,147.18Q0,153.3 12,149.46L147,106.26Q159,102.42 147,96.3L122,83.55Q110,77.43 98,81.27L-37,124.47Q-49,128.31 -37,134.43Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,145.85Q0,151.97 12,148.13L143.8,105.96Q155.8,102.12 143.8,96L122,84.88Q110,78.76 98,82.6L-33.8,124.77Q-45.8,128.61 -33.8,134.73Z" fill="#1f3554" opacity="0.01" />
+    <path d="M-12,144.52Q0,150.64 12,146.8L140.6,105.65Q152.6,101.81 140.6,95.69L122,86.21Q110,80.09 98,83.93L-30.6,125.08Q-42.6,128.92 -30.6,135.04Z" fill="#1f3554" opacity="0.02" />
+    <path d="M-12,143.2Q0,149.32 12,145.48L137.4,105.35Q149.4,101.51 137.4,95.39L122,87.53Q110,81.41 98,85.25L-27.4,125.38Q-39.4,129.22 -27.4,135.34Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,141.87Q0,147.99 12,144.15L134.2,105.04Q146.2,101.2 134.2,95.08L122,88.86Q110,82.74 98,86.58L-24.2,125.69Q-36.2,129.53 -24.2,135.65Z" fill="#1f3554" opacity="0.03" />
+    <path d="M-12,140.54Q0,146.66 12,142.82L131,104.74Q143,100.9 131,94.78L122,90.19Q110,84.07 98,87.91L-21,125.99Q-33,129.83 -21,135.95Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,139.21Q0,145.33 12,141.49L127.8,104.44Q139.8,100.6 127.8,94.48L122,91.52Q110,85.4 98,89.24L-17.8,126.29Q-29.8,130.13 -17.8,136.25Z" fill="#1f3554" opacity="0.04" />
+    <path d="M-12,137.88Q0,144 12,140.16L124.6,104.13Q136.6,100.29 124.6,94.17L122,92.85Q110,86.73 98,90.57L-14.6,126.6Q-26.6,130.44 -14.6,136.56Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-11.47,136.83Q0,142.68 12,138.84L121.4,103.83Q133.4,99.99 121.93,94.14L121.47,93.9Q110,88.05 98,91.89L-11.4,126.9Q-23.4,130.74 -11.93,136.59Z" fill="#1f3554" opacity="0.05" />
+    <path d="M-9.9,136.3Q0,141.35 12,137.51L118.2,103.52Q130.2,99.68 120.3,94.64L119.9,94.43Q110,89.38 98,93.22L-8.2,127.21Q-20.2,131.05 -10.3,136.09Z" fill="#1f3554" opacity="0.06" />
+  </g>
+  <g transform="translate(36 72) rotate(0) scale(1)">
+    <path d="M-20,132.8Q-29,128.21 -29,119.21L-29,-5.79Q-29,-14.79 -20,-17.67L101,-56.39Q110,-59.27 119,-54.68L130,-49.07Q139,-44.48 139,-35.48L139,89.52Q139,98.52 130,101.4L9,140.12Q0,143 -9,138.41Z" fill="url(#h1116_redSide)" stroke="#203858" stroke-width="1.3" />
+    <path d="M-20,-10.2Q-29,-14.79 -20,-17.67L101,-56.39Q110,-59.27 119,-54.68L130,-49.07Q139,-44.48 130,-41.6L9,-2.88Q0,0 -9,-4.59Z" fill="url(#h1116_redTop)" />
+    <g transform="matrix(1 -0.32 0 1 0 0)">
+      <rect x="0" y="0" width="139" height="143" rx="9" fill="url(#h1116_red)" />
+      <rect x="0.7" y="0.7" width="137.6" height="141.6" rx="8" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.54" />
+    </g>
+    <path d="M-20,-10.2Q-29,-14.79 -20,-17.67L101,-56.39Q110,-59.27 119,-54.68L130,-49.07Q139,-44.48 130,-41.6L9,-2.88Q0,0 -9,-4.59Z" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.56" />
+    <path d="M-20,132.8Q-29,128.21 -29,119.21L-29,-5.79Q-29,-14.79 -20,-17.67L101,-56.39Q110,-59.27 119,-54.68L130,-49.07Q139,-44.48 139,-35.48L139,89.52Q139,98.52 130,101.4L9,140.12Q0,143 -9,138.41Z" fill="none" stroke="#203858" stroke-width="1.3" />
+  </g>
+  <g transform="matrix(1 -0.32 0 1 36 72)">
+    <rect x="12" y="15" width="115" height="113" rx="9" fill="url(#h1116_redSide)" stroke="#922730" stroke-width="1.35" />
+    <rect x="21" y="38" width="97" height="82" rx="4" fill="url(#h1116_pearl)" stroke="#203858" stroke-width="1.35" />
+    <circle cx="69" cy="79" r="28" fill="url(#h1116_redSide)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="69" cy="77" r="24" fill="url(#h1116_red)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="8" cy="8" r="2.7" fill="url(#h1116_round)" stroke="#203858" stroke-width="0.9" />
+    <path d="M6.65 9.21L9.35 6.79" fill="none" stroke="#203858" stroke-width="0.97" />
+    <circle cx="8" cy="135" r="2.7" fill="url(#h1116_round)" stroke="#203858" stroke-width="0.9" />
+    <path d="M6.65 136.22L9.35 133.78" fill="none" stroke="#203858" stroke-width="0.97" />
+    <circle cx="131" cy="8" r="2.7" fill="url(#h1116_round)" stroke="#203858" stroke-width="0.9" />
+    <path d="M129.65 9.21L132.35 6.79" fill="none" stroke="#203858" stroke-width="0.97" />
+    <circle cx="131" cy="135" r="2.7" fill="url(#h1116_round)" stroke="#203858" stroke-width="0.9" />
+    <path d="M129.65 136.22L132.35 133.78" fill="none" stroke="#203858" stroke-width="0.97" />
+    <path d="M21 38H118L21 110Z" fill="#fffdfb" opacity="0.27" />
+    <circle cx="70" cy="23" r="5.2" fill="#0d2037" stroke="#b2c8df" stroke-width="0.65" />
+    <circle cx="70" cy="23" r="4" fill="url(#h1116_mint)" />
+    <circle cx="69.04" cy="21.56" r="1.24" fill="#ffffff" opacity="0.9" />
+  </g>
+</svg>

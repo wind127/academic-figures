@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- 1370 | 热带气旋 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffffff" />
+      <stop offset="50.0%" stop-color="#e8f2fd" />
+      <stop offset="100.0%" stop-color="#c0d6ee" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#367cc7" />
+      <stop offset="50.0%" stop-color="#144d99" />
+      <stop offset="100.0%" stop-color="#1d376f" />
+    </linearGradient>
+    <linearGradient id="navy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#4d7598" />
+      <stop offset="50.0%" stop-color="#244670" />
+      <stop offset="100.0%" stop-color="#102744" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="58" fill="url(#deep)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M54.0 73.0 C22.0 54.0 65.0 8.0 112.0 52.0 Q60.0 41.0 54.0 73.0Z" fill="url(#mist)" stroke="#a1e3fc" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M61.2 50.8 C93.7 32.6 112.0 92.9 50.4 111.6 Q85.9 72.0 61.2 50.8Z" fill="url(#mist)" stroke="#a1e3fc" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M76.8 68.2 C76.3 105.4 15.0 91.1 29.6 28.4 Q46.1 79.0 76.8 68.2Z" fill="url(#mist)" stroke="#a1e3fc" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="64" r="13" fill="url(#plate)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="64" r="6" fill="url(#navy)" stroke="#173e67" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

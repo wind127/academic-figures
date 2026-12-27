@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="142" viewBox="0 0 123 142">
+  <!-- 1369 | 龙卷风 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+    <linearGradient id="slate" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#adc3d7" />
+      <stop offset="50.0%" stop-color="#607787" />
+      <stop offset="100.0%" stop-color="#254464" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="61.5" cy="132" rx="54.1" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="61.5" cy="132" rx="47.6" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="61.5" cy="132" rx="39.5" ry="4.4" fill="#122e56" opacity="0.11" />
+  <path d="M24.36 56.92 C0.60 56.92 1.68 20.20 26.52 22.36 C34.08 -2.48 72.96 -0.32 78.36 20.20 C93.48 14.80 101.04 25.60 99.96 31.00 C121.56 34.24 118.32 56.92 98.88 56.92Z" fill="url(#slate)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M15.72 41.80 Q14.64 28.84 29.76 28.84 Q33.00 12.64 48.12 11.56" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M16 41 q29.666666666666668 5 89 -4 q-2 20 -28.48 21 q-49.84 8 -60.52 -17Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22 46 q35.6 4 66.75 -3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M20 60 q24.333333333333332 5 73 -4 q-2 19 -23.36 20 q-40.88 8 -49.64 -16Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M26 65 q29.200000000000003 4 54.75 -3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M23 78 q17.333333333333332 5 52 -4 q-2 18 -16.64 19 q-29.120000000000005 8 -35.36 -15Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M29 83 q20.8 4 39.0 -3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M26 95 q12.333333333333334 5 37 -4 q-2 13 -11.84 14 q-20.720000000000002 8 -25.16 -10Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 100 q14.8 4 27.75 -3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M35 107 q8.333333333333334 5 25 -4 q-2 16 -8.0 17 q-14.000000000000002 8 -17.0 -13Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M41 112 q10.0 4 18.75 -3" fill="none" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  <path d="M68.0 110 L68.4 106.4 L70.88 104 L74.56 105.2 L76.0 108.74 L74.08 110Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M68.48 106.4 L70.88 104 L74.56 105.2 L73.04 106.58Z" fill="#ffffff" opacity="0.36" />
+  <path d="M18.0 115 L18.4 111.4 L20.88 109 L24.56 110.2 L26.0 113.74 L24.08 115Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M18.48 111.4 L20.88 109 L24.56 110.2 L23.04 111.58Z" fill="#ffffff" opacity="0.36" />
+  <path d="M84.0 96 L84.4 92.4 L86.88 90 L90.56 91.2 L92.0 94.74 L90.08 96Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M84.48 92.4 L86.88 90 L90.56 91.2 L89.04 92.58Z" fill="#ffffff" opacity="0.36" />
+  <path d="M62.0 125 L62.4 121.4 L64.88 119 L68.56 120.2 L70.0 123.74 L68.08 125Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M62.48 121.4 L64.88 119 L68.56 120.2 L67.04 121.58Z" fill="#ffffff" opacity="0.36" />
+</svg>

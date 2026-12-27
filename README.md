@@ -1,6 +1,6 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.7.1](https://github.com/wind127/academic-figures/releases/tag/v0.7.1)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SVG library](#offline-svg-library) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
 **A reviewer asks you to move one arrow. Can you still edit the figure?**
 
@@ -18,21 +18,40 @@ The English figure uses the same vector drawing as the original Chinese version 
 
 ## Install in Codex
 
-For editable `.drawio` files, use the [drawing tools in this checkout](docs/setup.md#edit-in-drawio). The v0.7.1 installer below predates this exporter.
+v0.8.0 also [exports editable draw.io files](docs/setup.md#edit-in-drawio) from supported SVGs. Each library icon stays together as one image object.
 
 Copy this prompt into Codex. The first setup needs a network connection, **Python 3.10+** with venv and **Node.js 18+** with npm.
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.7.1/skills/academic-figures and verify PDF export with python scripts/setup_tools.py in the skill folder.
+Install or update https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures and run python scripts/setup_tools.py and python -X utf8 scripts/library.py validate in the skill folder to verify PDF export and all 1,198 SVGs.
 ```
 
-Look for `Ready` after the export test. To run the setup yourself, follow the [ZIP installation guide](docs/setup.md#manual-installation).
+Look for `Ready` after the export test and `"items": 1198` in the library check. For manual setup, follow the [ZIP installation guide](docs/setup.md#manual-installation).
 
 Attach a paper in a new chat and try this.
 
 ```text
 $academic-figures Draw an editable mechanism diagram and a separate framework diagram from this paper.
 ```
+
+## Offline SVG library
+
+[<img src="skills/academic-figures/assets/icons/663.svg" width="88" alt="Industrial robot arm">](skills/academic-figures/assets/icons/663.svg)
+[<img src="skills/academic-figures/assets/icons/799.svg" width="88" alt="Optical microscope">](skills/academic-figures/assets/icons/799.svg)
+[<img src="skills/academic-figures/assets/icons/866.svg" width="88" alt="Lunar rover">](skills/academic-figures/assets/icons/866.svg)
+[<img src="skills/academic-figures/assets/icons/1639.svg" width="88" alt="DNS server">](skills/academic-figures/assets/icons/1639.svg)
+[<img src="skills/academic-figures/assets/icons/1649.svg" width="88" alt="Star network">](skills/academic-figures/assets/icons/1649.svg)
+
+v0.8.0 includes **1,198 SVGs** across 12 topics and 74 categories. The collection combines 1,005 original illustrations with 193 third-party icons. Open [`assets/index.html`](skills/academic-figures/assets/index.html) locally to search in English or Chinese, filter by license and compare candidates at the same width in grayscale.
+
+To find the DNS server (`1639`) and print its [credits and license](skills/academic-figures/ARTWORK.md), run these commands in the installed skill folder.
+
+```sh
+python -X utf8 scripts/library.py search "DNS server" --limit 1
+python -X utf8 scripts/library.py credits 1639
+```
+
+**Upgrading from v0.7.1?** This release retires 253 of the previous 446 icons. Move the old skill folder outside the skills directory as a backup, then install the full new folder. Check saved drawing scripts for retired IDs before rebuilding a figure.
 
 ## Choose the figure by the question
 
@@ -42,7 +61,7 @@ $academic-figures Draw an editable mechanism diagram and a separate framework di
 | Where does each input go? | A [framework diagram](skills/academic-figures/references/framework.md) connects each branch to the stage that uses its output. |
 | How large is the measured difference? | [Plotting code](skills/academic-figures/references/charts.md) reads verified records and checks the exported marks. Never use generative images or invented measurements for experimental results. |
 
-In v0.7.1 the [drawing workflow](skills/academic-figures/references/studio.md) starts with a reference for each diagram. It keeps a color and grayscale proof for each rendered draft. The diagrams can share [colors, markers and a worked example](skills/academic-figures/references/paper-style.md) while using different layouts. Check the selected pair against the paper before submission.
+The [drawing workflow](skills/academic-figures/references/studio.md) starts with a reference for each diagram. It keeps a color and grayscale proof for each rendered draft. The diagrams can share [colors, markers and a worked example](skills/academic-figures/references/paper-style.md) while using different layouts. Check the selected pair against the paper before submission.
 
 [Print and routing checks](skills/academic-figures/references/profiles.md) cover type sizes and arrow detours. New diagrams use black labels and math by default, with editable subscripts and superscripts. For mechanism and framework diagrams, the workflow flags potentially decorative horizontal and vertical lines for review so you can keep meaningful lines such as axes and grids.
 
@@ -64,7 +83,7 @@ The original reference example is a custom illustration based on [Lin et al., WW
 | Your plot must be reproducible | `$academic-figures Plot the attached CSV with Python. Preserve missing values and include the script and data mapping.` |
 | Labels vanish in print | `$academic-figures Review this PDF at 85 mm in color and grayscale. Flag unreadable labels and ambiguous arrows. Leave the file unchanged.` |
 
-The skill supports English and Chinese, [editable diagrams](skills/academic-figures/references/framework.md), [data plots](skills/academic-figures/references/charts.md), print checks and [446 searchable offline SVG icons](skills/academic-figures/assets/index.html). For a new design, ask for a plan or tell Codex to draw directly. Very dense vector scenes can take longer to convert to PowerPoint.
+You can ask for a plan or tell Codex to draw directly in English or Chinese. Very dense vector scenes can take longer to convert to PowerPoint.
 
 ## Reproduce the examples
 
@@ -72,8 +91,8 @@ The skill supports English and Chinese, [editable diagrams](skills/academic-figu
 
 ## License
 
-Original code, documentation and examples use the [MIT license](LICENSE). Third-party icons retain their own licenses. See [artwork credits and terms](skills/academic-figures/ARTWORK.md).
+Original code, illustrations, documentation and examples use the [MIT license](LICENSE). Third-party icons retain their own licenses. See [artwork credits and terms](skills/academic-figures/ARTWORK.md).
 
 ---
 
-![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.7.1-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.7.1) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)
+![privacy](https://img.shields.io/badge/privacy-local--first-007f72?style=flat-square) ![target](https://img.shields.io/badge/target-Codex%20Skill-3265bc?style=flat-square) [![release](https://img.shields.io/badge/release-v0.8.0-2b7a4b?style=flat-square)](https://github.com/wind127/academic-figures/releases/tag/v0.8.0) [![license](https://img.shields.io/badge/license-MIT-536579?style=flat-square)](LICENSE)

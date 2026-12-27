@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="129" viewBox="0 0 186 129">
+  <!-- 1262 | 非接触式银行卡 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="azure" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#57C9FF" />
+      <stop offset="33%" stop-color="#2489DA" />
+      <stop offset="66%" stop-color="#105DAA" />
+      <stop offset="100%" stop-color="#113974" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#56E2EA" />
+      <stop offset="33%" stop-color="#1CBAC3" />
+      <stop offset="66%" stop-color="#07919F" />
+      <stop offset="100%" stop-color="#036679" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+    <linearGradient id="blueGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102744" />
+      <stop offset="33%" stop-color="#2A577C" />
+      <stop offset="66%" stop-color="#1E334E" />
+      <stop offset="100%" stop-color="#0F1C31" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="93" cy="124" rx="89" ry="4" fill="#153C62" opacity="0.09" />
+  <ellipse cx="93" cy="124" rx="70.31" ry="2.72" fill="#183654" opacity="0.12" />
+  <rect x="6" y="6" width="174" height="113" rx="12" fill="url(#azure)" stroke="#16477A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M8 65.89V17.36q0 -9.36 9.36 -9.36h150.28" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round" opacity="0.8" />
+  <path d="M7 90Q86 115 179 44V106Q179 117 166 117H20Q7 117 7 104Z" fill="url(#blueGlass)" opacity="0.69" />
+  <path d="M7 75Q109 97 179 40V55Q92 110 7 86Z" fill="url(#teal)" />
+  <rect x="23" y="37" width="40" height="31" rx="6" fill="url(#gold)" stroke="#985519" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M23 46H33V37M23 59H33V68M53 37V46H63M53 68V59H63M36 48H50V58H36Z" fill="none" stroke="#93541A" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M126 28Q136 39 126 50M135 22Q150 39 135 56M144 16Q165 39 144 62" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+  <rect x="22" y="98" width="24" height="5" rx="1.95" fill="#AAC1D7" />
+  <rect x="58" y="98" width="24" height="5" rx="1.95" fill="#AAC1D7" />
+  <rect x="94" y="98" width="24" height="5" rx="1.95" fill="#AAC1D7" />
+  <rect x="130" y="98" width="24" height="5" rx="1.95" fill="#AAC1D7" />
+</svg>

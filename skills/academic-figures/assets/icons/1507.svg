@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1507 | 顺序数组 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#9CE6FF" />
+      <stop offset="0.3333" stop-color="#349AF4" />
+      <stop offset="0.6667" stop-color="#2163CA" />
+      <stop offset="1.0" stop-color="#264B91" />
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#A0F5E7" />
+      <stop offset="0.5" stop-color="#27C4BD" />
+      <stop offset="1.0" stop-color="#12839A" />
+    </linearGradient>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFEA9A" />
+      <stop offset="0.5" stop-color="#FFAB40" />
+      <stop offset="1.0" stop-color="#E56A29" />
+    </linearGradient>
+    <linearGradient id="indigo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#C3BCFF" />
+      <stop offset="0.5" stop-color="#7F79E9" />
+      <stop offset="1.0" stop-color="#5144A7" />
+    </linearGradient>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="ivory" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFFFFF" />
+      <stop offset="0.5" stop-color="#FFFEFD" />
+      <stop offset="1.0" stop-color="#DCEEFE" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="105" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="105" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="105" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M12 65L18 60L46 60L40 65Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M40 65L46 60L46 84L40 89Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="12" y="65" width="28" height="24" rx="1.6" fill="url(#blue)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M14.6 69.6V66.6Q14.6 67.4 13.6 67.4H37.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M43 65L49 60L77 60L71 65Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M71 65L77 60L77 84L71 89Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="43" y="65" width="28" height="24" rx="1.6" fill="url(#teal)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M45.6 69.6V66.6Q45.6 67.4 44.6 67.4H68.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M74 65L80 60L108 60L102 65Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M102 65L108 60L108 84L102 89Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="74" y="65" width="28" height="24" rx="1.6" fill="url(#orange)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M76.6 69.6V66.6Q76.6 67.4 75.6 67.4H99.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M105 65L111 60L139 60L133 65Z" fill="url(#ivory)" stroke="#243E5D" stroke-width="1.5" />
+  <path d="M133 65L139 60L139 84L133 89Z" fill="url(#iron)" stroke="#243E5D" stroke-width="1.5" />
+  <rect x="105" y="65" width="28" height="24" rx="1.6" fill="url(#indigo)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M107.6 69.6V66.6Q107.6 67.4 106.6 67.4H130.4" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+  <path d="M26 41V52" fill="none" stroke="#243E5D" stroke-width="2.5" />
+  <path d="M57 41V52" fill="none" stroke="#243E5D" stroke-width="2.5" />
+  <path d="M88 41V52" fill="none" stroke="#243E5D" stroke-width="2.5" />
+  <path d="M119 41V52" fill="none" stroke="#243E5D" stroke-width="2.5" />
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="253.1" height="226.3" viewBox="-3.8 -5.8 253.1 226.3" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 849 | 缆车吊厢 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h849_trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="0.33" stop-color="#c6d7ee" />
+      <stop offset="0.67" stop-color="#859bba" />
+      <stop offset="1" stop-color="#5e7597" />
+    </linearGradient>
+    <linearGradient id="h849_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h849_dark" x1="0" y1="0.15" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#0a1329" />
+      <stop offset="0.5" stop-color="#1e304e" />
+      <stop offset="1" stop-color="#39516f" />
+    </linearGradient>
+    <linearGradient id="h849_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+    <linearGradient id="h849_coral" x1="0.05" y1="0" x2="0.1" y2="1">
+      <stop offset="0" stop-color="#ffb999" />
+      <stop offset="0.25" stop-color="#fe6664" />
+      <stop offset="0.5" stop-color="#ed3838" />
+      <stop offset="0.75" stop-color="#c32634" />
+      <stop offset="1" stop-color="#871128" />
+    </linearGradient>
+    <linearGradient id="h849_wind" x1="0.2" y1="-0.08" x2="0.72" y2="0.83">
+      <stop offset="0" stop-color="#cae5f2" />
+      <stop offset="0.33" stop-color="#77b3d1" />
+      <stop offset="0.67" stop-color="#326180" />
+      <stop offset="1" stop-color="#1d4164" />
+    </linearGradient>
+  </defs>
+  <path d="M5 37L240 3" fill="none" stroke="#203858" stroke-width="5" />
+  <g transform="translate(126 20) rotate(-8) scale(1)">
+    <rect x="-37" y="-6" width="74" height="12" rx="4" fill="url(#h849_chrome)" stroke="#203858" stroke-width="1.45" />
+    <circle cx="-26" cy="0" r="8" fill="url(#h849_navyFace)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="-26" cy="0" r="3" fill="url(#h849_trim)" />
+    <circle cx="25" cy="0" r="8" fill="url(#h849_navyFace)" stroke="#203858" stroke-width="1.2" />
+    <circle cx="25" cy="0" r="3" fill="url(#h849_trim)" />
+  </g>
+  <path d="M106 27L111 56L128 74V86" fill="none" stroke="#203858" stroke-width="10" />
+  <path d="M106 27L111 56L128 74V86" fill="none" stroke="#95aabf" stroke-width="4" />
+  <path d="M49 179L53 103Q54 86 73 86H177Q198 86 199 109L203 181Q196 204 172 210H75Q55 205 49 179Z" fill="url(#h849_coral)" stroke="#203858" stroke-width="2" />
+  <path d="M58 154L62 110Q62 98 76 98H174Q188 98 189 112L193 154Z" fill="url(#h849_wind)" stroke="#203858" stroke-width="1.8" />
+  <rect x="98" y="98" width="53" height="94" rx="3" fill="none" stroke="#203858" stroke-width="1.6" />
+  <path d="M95 98L95 153" fill="none" stroke="#203858" stroke-width="4" />
+  <path d="M126 98L126 153" fill="none" stroke="#203858" stroke-width="4" />
+  <path d="M150 98L150 153" fill="none" stroke="#203858" stroke-width="4" />
+  <rect x="54" y="158" width="144" height="8" rx="2" fill="url(#h849_chrome)" stroke="#203858" stroke-width="0.8" />
+  <rect x="60" y="82" width="132" height="14" rx="6" fill="url(#h849_navyFace)" stroke="#203858" stroke-width="1.6" />
+  <path d="M119 169L119 188" fill="none" stroke="#203858" stroke-width="3" />
+  <path d="M129 169L129 188" fill="none" stroke="#203858" stroke-width="3" />
+  <rect x="67" y="204" width="117" height="9" rx="4" fill="url(#h849_dark)" stroke="#203858" stroke-width="1.1" />
+  <path d="M64 113L75 100H90L63 139Z" fill="#ffffff" opacity="0.41" />
+</svg>

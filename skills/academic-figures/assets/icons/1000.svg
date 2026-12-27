@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215" height="208" viewBox="-10 -6 215 208" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1000 | 开口弹性挡圈 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="h1000_chrome" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#94accc" />
+      <stop offset="0.25" stop-color="#e0eeff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="0.75" stop-color="#c5d9ec" />
+      <stop offset="1" stop-color="#7591b3" />
+    </linearGradient>
+    <linearGradient id="h1000_well" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070f22" />
+      <stop offset="0.5" stop-color="#14243c" />
+      <stop offset="1" stop-color="#293f60" />
+    </linearGradient>
+    <linearGradient id="h1000_navyFace" x1="0" y1="0" x2="0.46" y2="1">
+      <stop offset="0" stop-color="#5e80a4" />
+      <stop offset="0.33" stop-color="#385479" />
+      <stop offset="0.67" stop-color="#243853" />
+      <stop offset="1" stop-color="#455f83" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="97" cy="175" rx="97" ry="15.52" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="97" cy="175" rx="93.12" ry="14.9" fill="#223c5e" opacity="0.01" />
+  <ellipse cx="97" cy="175" rx="89.24" ry="14.28" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="97" cy="175" rx="85.36" ry="13.66" fill="#223c5e" opacity="0.02" />
+  <ellipse cx="97" cy="175" rx="81.48" ry="13.04" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="97" cy="175" rx="77.6" ry="12.42" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="97" cy="175" rx="73.72" ry="11.8" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="97" cy="175" rx="69.84" ry="11.17" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="97" cy="175" rx="65.96" ry="10.55" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="97" cy="175" rx="62.08" ry="9.93" fill="#223c5e" opacity="0.04" />
+  <ellipse cx="97" cy="175" rx="58.2" ry="9.31" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="97" cy="175" rx="54.32" ry="8.69" fill="#223c5e" opacity="0.03" />
+  <ellipse cx="97" cy="175" rx="50.44" ry="8.07" fill="#223c5e" opacity="0.02" />
+  <g transform="translate(-4 7) rotate(0) scale(1)">
+    <path d="M71 26C-4 53 15 165 98 165C184 165 197 53 124 26L118 4H95V46L121 56A47 47 0 1 1 75 56L89 46V4H66Z" fill="url(#h1000_navyFace)" stroke="#203858" stroke-width="1.4" />
+  </g>
+  <path d="M71 26C-4 53 15 165 98 165C184 165 197 53 124 26L118 4H95V46L121 56A47 47 0 1 1 75 56L89 46V4H66Z" fill="url(#h1000_chrome)" stroke="#203858" stroke-width="1.4" />
+  <circle cx="78" cy="20" r="8" fill="url(#h1000_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="78" cy="20" r="6" fill="url(#h1000_well)" stroke="#203858" stroke-width="0.9" />
+  <path d="M73 20a5 5 0 0 0 10 0" fill="none" stroke="#94aac4" stroke-width="1.3" />
+  <circle cx="107" cy="20" r="8" fill="url(#h1000_chrome)" stroke="#203858" stroke-width="1.2" />
+  <circle cx="107" cy="20" r="6" fill="url(#h1000_well)" stroke="#203858" stroke-width="0.9" />
+  <path d="M102 20a5 5 0 0 0 10 0" fill="none" stroke="#94aac4" stroke-width="1.3" />
+  <path d="M32 82Q33 130 73 148" fill="none" stroke="#f5fbff" stroke-width="2" />
+</svg>

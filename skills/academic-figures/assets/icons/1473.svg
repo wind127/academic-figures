@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1473 | 直圆柱体 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E0F9FF" />
+      <stop offset="0.5" stop-color="#85D7FE" />
+      <stop offset="1.0" stop-color="#61ABDF" />
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#CDFFFF" />
+      <stop offset="0.25" stop-color="#5DE9F1" />
+      <stop offset="0.5" stop-color="#13B7D6" />
+      <stop offset="0.75" stop-color="#047BA8" />
+      <stop offset="1.0" stop-color="#0C4570" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="132" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="132" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="132" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <path d="M33 28v85a47 17 0 0 0 94 0v-85Z" fill="url(#aqua)" stroke="#243E5D" stroke-width="1.8" />
+  <ellipse cx="80" cy="28" rx="47" ry="17" fill="url(#sky)" stroke="#243E5D" stroke-width="1.7" />
+  <path d="M44.75 48v40.8" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.7" />
+</svg>

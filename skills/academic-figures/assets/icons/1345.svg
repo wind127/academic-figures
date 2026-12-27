@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="124" viewBox="0 0 150 124">
+  <!-- 1345 | 喷发火山 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="burn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ffdc7a" />
+      <stop offset="50.0%" stop-color="#ff9244" />
+      <stop offset="100.0%" stop-color="#d94721" />
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#ff935f" />
+      <stop offset="50.0%" stop-color="#ef5227" />
+      <stop offset="100.0%" stop-color="#ad2e21" />
+    </linearGradient>
+    <linearGradient id="rock" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#dce8f1" />
+      <stop offset="50.0%" stop-color="#96abc0" />
+      <stop offset="100.0%" stop-color="#546784" />
+    </linearGradient>
+    <linearGradient id="slate" x1="10%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0.0%" stop-color="#adc3d7" />
+      <stop offset="50.0%" stop-color="#607787" />
+      <stop offset="100.0%" stop-color="#254464" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="75.0" cy="114" rx="66.0" ry="6" fill="#122e56" opacity="0.055" />
+  <ellipse cx="75.0" cy="114" rx="58.1" ry="5.3" fill="#122e56" opacity="0.08" />
+  <ellipse cx="75.0" cy="114" rx="48.2" ry="4.4" fill="#122e56" opacity="0.11" />
+  <circle cx="77" cy="34" r="11" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="87" cy="25" r="14" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="103" cy="18" r="13" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="120" cy="25" r="10" fill="url(#rock)" stroke="#38536d" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M6 102 Q41 77 57 42 H90 Q117 83 144 102 Q89 127 6 102Z" fill="url(#rock)" stroke="#38536d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M7 102 Q40 76 58 44 L35 104Z" fill="url(#slate)" />
+  <path d="M57 42 Q73 32 90 42 L113 78 L90 61 L89 79 L73 54 L50 90 L56 68 L34 84Z" fill="url(#burn)" stroke="#893b22" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ellipse cx="73" cy="42" rx="16" ry="5" fill="url(#red)" stroke="#7c4528" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M58 29 Q48 14 36 21" fill="none" stroke="#f78b28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M68 24 Q62 8 50 9" fill="none" stroke="#f78b28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M80 30 L87 20" fill="none" stroke="#f78b28" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="119" viewBox="0 0 138 119">
+  <!-- 1368 | 暴风雪 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#aaf5ff" />
+      <stop offset="50.0%" stop-color="#49bdf2" />
+      <stop offset="100.0%" stop-color="#1a70d1" />
+    </linearGradient>
+    <linearGradient id="mist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0.0%" stop-color="#f6feff" />
+      <stop offset="50.0%" stop-color="#cce9f6" />
+      <stop offset="100.0%" stop-color="#9ec7e3" />
+    </linearGradient>
+  </defs>
+  <path d="M39.00 56.00 C17.00 56.00 18.00 22.00 41.00 24.00 C48.00 1.00 84.00 3.00 89.00 22.00 C103.00 17.00 110.00 27.00 109.00 32.00 C129.00 35.00 126.00 56.00 108.00 56.00Z" fill="url(#mist)" stroke="#38536d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M31.00 42.00 Q30.00 30.00 44.00 30.00 Q47.00 15.00 61.00 14.00" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+  <path d="M5.0 70.0 Q25.0 65.0 68.0 67.0 C83.0 66.0 77.0 50.0 69.0 59.0 L65.0 56.0 C73.0 44.0 92.0 53.0 86.0 66.0 Q82.0 76.0 63.0 74.0Z" fill="url(#sky)" stroke="#1d6186" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M59.0 83.0 Q75.8 78.8 111.9 80.4 C124.5 79.6 119.5 66.2 112.8 73.7 L109.4 71.2 C116.1 61.1 132.1 68.7 127.0 79.6 Q123.7 88.0 107.7 86.3Z" fill="url(#sky)" stroke="#1d6186" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L34.0 94.0 M29.27 94.0 L32.46 97.0 M29.27 94.0 L32.46 91.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L28.5 103.53 M26.14 99.43 L25.13 103.69 M26.14 99.43 L30.33 100.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L17.5 103.53 M19.87 99.43 L15.67 100.69 M19.87 99.43 L20.87 103.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L12.0 94.0 M16.73 94.0 L13.54 91.0 M16.73 94.0 L13.54 97.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L17.5 84.47 M19.86 88.57 L20.87 84.31 M19.86 88.57 L15.67 87.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 94 L28.5 84.47 M26.14 88.57 L30.33 87.31 M26.14 88.57 L25.13 84.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L63.0 103.0 M58.27 103.0 L61.46 106.0 M58.27 103.0 L61.46 100.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L57.5 112.53 M55.13 108.43 L54.13 112.69 M55.13 108.43 L59.33 109.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L46.5 112.53 M48.87 108.43 L44.67 109.69 M48.87 108.43 L49.87 112.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L41.0 103.0 M45.73 103.0 L42.54 100.0 M45.73 103.0 L42.54 106.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L46.5 93.47 M48.86 97.57 L49.87 93.31 M48.86 97.57 L44.67 96.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M52 103 L57.5 93.47 M55.13 97.57 L59.33 96.31 M55.13 97.57 L54.13 93.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L115.0 99.0 M110.27 99.0 L113.46 102.0 M110.27 99.0 L113.46 96.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L109.5 108.53 M107.14 104.43 L106.13 108.69 M107.14 104.43 L111.33 105.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L98.5 108.53 M100.87 104.43 L96.67 105.69 M100.87 104.43 L101.87 108.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L93.0 99.0 M97.73 99.0 L94.54 96.0 M97.73 99.0 L94.54 102.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L98.5 89.47 M100.86 93.57 L101.87 89.31 M100.86 93.57 L96.67 92.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M104 99 L109.5 89.47 M107.14 93.57 L111.33 92.31 M107.14 93.57 L106.13 89.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L127.0 58.0 M122.27 58.0 L125.46 61.0 M122.27 58.0 L125.46 55.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L121.5 67.53 M119.14 63.43 L118.13 67.69 M119.14 63.43 L123.33 64.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L110.5 67.53 M112.87 63.43 L108.67 64.69 M112.87 63.43 L113.87 67.69" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L105.0 58.0 M109.73 58.0 L106.54 55.0 M109.73 58.0 L106.54 61.0" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L110.5 48.47 M112.86 52.57 L113.87 48.31 M112.86 52.57 L108.67 51.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M116 58 L121.5 48.47 M119.14 52.57 L123.33 51.31 M119.14 52.57 L118.13 48.31" fill="none" stroke="#2283c6" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="144" viewBox="0 0 160 144" stroke-linejoin="round" stroke-linecap="round">
+  <!-- 1562 | 木吉他 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="iron" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#839AB4" />
+      <stop offset="0.5" stop-color="#475D7D" />
+      <stop offset="1.0" stop-color="#283A57" />
+    </linearGradient>
+    <linearGradient id="tin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#E9F4FF" />
+      <stop offset="0.5" stop-color="#B7CBDA" />
+      <stop offset="1.0" stop-color="#7697B1" />
+    </linearGradient>
+    <linearGradient id="deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#3E6485" />
+      <stop offset="0.5" stop-color="#213C5A" />
+      <stop offset="1.0" stop-color="#102136" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0.0" stop-color="#DB751A" />
+      <stop offset="0.25" stop-color="#FFF0AB" />
+      <stop offset="0.5" stop-color="#FFB637" />
+      <stop offset="0.75" stop-color="#C96713" />
+      <stop offset="1.0" stop-color="#FFC65A" />
+    </linearGradient>
+    <linearGradient id="bronze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0.0" stop-color="#FFCE97" />
+      <stop offset="0.3333" stop-color="#EF8545" />
+      <stop offset="0.6667" stop-color="#A64132" />
+      <stop offset="1.0" stop-color="#62254E" />
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0.0" stop-color="#FFDB99" />
+      <stop offset="0.5" stop-color="#C97D3B" />
+      <stop offset="1.0" stop-color="#83431F" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="80" cy="132" rx="61" ry="6" fill="#19365A" opacity="0.05" />
+  <ellipse cx="80" cy="132" rx="51.85" ry="5.1" fill="#19365A" opacity="0.07" />
+  <ellipse cx="80" cy="132" rx="41.48" ry="4.08" fill="#19365A" opacity="0.09" />
+  <g transform="rotate(38 80 72)">
+    <path d="M80 56C57 48 46 65 52 77C63 91 39 91 43 114C49 145 115 146 117 115C119 91 99 91 108 76C115 58 96 52 80 56Z" fill="url(#wood)" stroke="#243E5D" stroke-width="1.8" />
+    <rect x="73" y="16" width="14" height="60" rx="2" fill="url(#deep)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M75.6 21V18Q75.6 18.4 75 18.4H84" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <path d="M74 33h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <path d="M74 40h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <path d="M74 47h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <path d="M74 54h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <path d="M74 61h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <path d="M74 68h12" fill="none" stroke="#AEC0DC" stroke-width="1.1" />
+    <rect x="70" y="6" width="20" height="22" rx="4" fill="url(#bronze)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M72.6 13V10Q72.6 8.4 74 8.4H85" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65" />
+    <ellipse cx="80" cy="89" rx="15" ry="15" fill="url(#gold)" stroke="#243E5D" stroke-width="1.4" />
+    <ellipse cx="80" cy="89" rx="12" ry="12" fill="url(#deep)" stroke="#243E5D" stroke-width="1.4" />
+    <rect x="63" y="115" width="34" height="6" rx="1" fill="url(#iron)" stroke="#243E5D" stroke-width="1.7" />
+    <path d="M77 20V117" fill="none" stroke="#FFFDF0" stroke-width="1.18" />
+    <path d="M80 20V117" fill="none" stroke="#FFFDF0" stroke-width="1.18" />
+    <path d="M83 20V117" fill="none" stroke="#FFFDF0" stroke-width="1.18" />
+    <ellipse cx="68" cy="11" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="68" cy="17" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="68" cy="23" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="92" cy="11" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="92" cy="17" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+    <ellipse cx="92" cy="23" rx="2.2" ry="2.2" fill="url(#tin)" stroke="#243E5D" stroke-width="1.15" />
+  </g>
+</svg>

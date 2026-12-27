@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="184" viewBox="0 0 184 184">
+  <!-- 874 | 太阳 | Academic Figures | MIT | https://github.com/wind127/academic-figures -->
+  <defs>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC658" />
+      <stop offset="50%" stop-color="#FC8C37" />
+      <stop offset="100%" stop-color="#CE4D2F" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE590" />
+      <stop offset="50%" stop-color="#F8B23E" />
+      <stop offset="100%" stop-color="#D18012" />
+    </linearGradient>
+  </defs>
+  <g transform="rotate(0.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(22.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(45.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(67.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(90.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(112.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(135.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(157.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(180.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(202.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(225.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(247.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(270.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(292.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(315.0 92 92)">
+    <path d="M81 29Q91 23 92 3Q97 22 103 29Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <g transform="rotate(337.5 92 92)">
+    <path d="M85 30Q91 21 92 12Q94 23 99 30Z" fill="url(#orange)" stroke="#BE551C" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+  <ellipse cx="92" cy="92" rx="61" ry="61" fill="url(#gold)" stroke="#BC4819" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M46 66Q84 11 133 53Q74 24 48 91Z" fill="#FFF3A8" opacity="0.86" />
+  <path d="M47 130Q103 154 147 82Q147 128 112 144Q74 160 47 130Z" fill="url(#orange)" opacity="0.65" />
+  <ellipse cx="77" cy="62" rx="7" ry="7" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="75.88" cy="60.46" rx="3.64" ry="3.64" fill="#F6A33B" />
+  <ellipse cx="88" cy="70" rx="4" ry="4" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="87.36" cy="69.12" rx="2.08" ry="2.08" fill="#F6A33B" />
+  <ellipse cx="113" cy="110" rx="9" ry="9" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="111.56" cy="108.02" rx="4.68" ry="4.68" fill="#F6A33B" />
+  <ellipse cx="105" cy="124" rx="4" ry="4" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="104.36" cy="123.12" rx="2.08" ry="2.08" fill="#F6A33B" />
+  <ellipse cx="60" cy="109" rx="4" ry="4" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="59.36" cy="108.12" rx="2.08" ry="2.08" fill="#F6A33B" />
+  <ellipse cx="125" cy="80" rx="5" ry="5" fill="#ED8033" opacity="0.68" />
+  <ellipse cx="124.2" cy="78.9" rx="2.6" ry="2.6" fill="#F6A33B" />
+</svg>
