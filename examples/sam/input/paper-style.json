@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "paper": "Segment Anything / ICCV 2023",
+  "roles": {
+    "mask": {
+      "color": "#057E78",
+      "fill": "#C5EDE4",
+      "marker": "square",
+      "dash": "none",
+      "label": "Foreground mask"
+    },
+    "click": {
+      "color": "#CA3B1A",
+      "fill": "#FEE9D3",
+      "marker": "circle",
+      "dash": "none",
+      "label": "Positive point"
+    }
+  },
+  "type": {
+    "panel": 10.2,
+    "part": 10.8,
+    "module": 8.7,
+    "note": 7.65,
+    "system": 11.2
+  }
+}

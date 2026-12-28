@@ -1,20 +1,18 @@
 # Academic Figures
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SVG library](#offline-svg-library) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SVG library](#offline-svg-library) · [Segment Anything](#segment-anything) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
-**A reviewer asks you to move one arrow. Can you still edit the figure?**
+**Turn a paper into figures you can edit in PowerPoint or draw.io.** This Codex skill helps researchers explain a method, plot measurements from data and check the result at print width.
 
-With this Codex skill, researchers can turn a paper into editable PowerPoint or draw.io diagrams, plot real measurements with code and check readability at the final column width.
+## Segment Anything
 
-## SparseDrive
+**Click an eyespot. Did you mean the spot, the wing or the whole butterfly?** A second click on the opposite wing asks SAM to decode both points together.
 
-[![SparseDrive compares three right turns for the blue car. A predicted collision with the orange car drops A’s score to zero, so B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
+[![One foreground click admits three candidate masks covering the eyespot, forewing or whole butterfly. A second click on the opposite wing prompts a new mask.](examples/sam/concept.png)](examples/sam/concept.pdf)
 
-**[Open the editable slide](examples/sparsedrive/figure.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure.drawio?raw=true) · [Install in Codex](#install-in-codex) · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [Walkthrough](examples/sparsedrive/README.md#english)
+**[Editable PPTX](examples/sam/concept.pptx?raw=true)** · [draw.io](examples/sam/concept.drawio?raw=true) · [Vector PDF](examples/sam/concept.pdf) · [SVG](examples/sam/concept.svg) · [PNG](examples/sam/concept.png) · [Walkthrough and source](examples/sam/README.md#english)
 
-**Try one edit.** Open the slide in PowerPoint and change a score label. In the illustration, a predicted collision drops A from 0.5 to zero, so B wins with 0.4.
-
-The English figure uses the same vector drawing as the original Chinese version created with v0.3.0. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
+Both diagrams explain [Kirillov et al., *Segment Anything*](https://arxiv.org/abs/2304.02643). The butterfly and masks are original illustrations. No model outputs are shown.
 
 ## Install in Codex
 
@@ -33,6 +31,24 @@ Attach a paper in a new chat and try this.
 ```text
 $academic-figures Draw an editable mechanism diagram and a separate framework diagram from this paper.
 ```
+
+## SAM architecture
+
+**What can SAM reuse on the next click?** SAM caches the image encoder’s output. For each new prompt, the decoder updates image features and tokens through two-way cross-attention. It generates candidate masks and estimates their quality by predicting the intersection over union (IoU) for each mask.
+
+[![Image features and point prompts feed the two-way decoder. Separate output heads generate masks and predict their IoU scores.](examples/sam/framework.png)](examples/sam/framework.pdf)
+
+**[Editable PPTX](examples/sam/framework.pptx?raw=true)** · [draw.io](examples/sam/framework.drawio?raw=true) · [Vector PDF](examples/sam/framework.pdf) · [SVG](examples/sam/framework.svg) · [PNG](examples/sam/framework.png) · [Walkthrough and source](examples/sam/README.md#english)
+
+## SparseDrive
+
+[![SparseDrive compares three right turns for the blue car. A predicted collision with the orange car drops A’s score to zero, so B wins.](examples/sparsedrive/figure.png)](examples/sparsedrive/figure.pdf)
+
+**[Open the editable slide](examples/sparsedrive/figure.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure.drawio?raw=true) · [Install in Codex](#install-in-codex) · [Vector PDF](examples/sparsedrive/figure.pdf) · [SVG](examples/sparsedrive/figure.svg) · [PNG](examples/sparsedrive/figure.png) · [Drawing source](examples/sparsedrive/draw.js) · [Walkthrough](examples/sparsedrive/README.md#english)
+
+**Try one edit.** Open the slide in PowerPoint and change a score label. In the illustration, a predicted collision drops A from 0.5 to zero, so B wins with 0.4.
+
+The English figure uses the same vector drawing as the original Chinese version created with v0.3.0. The scores illustrate the worked example in [Sun et al., SparseDrive, Fig. 4](https://arxiv.org/html/2405.19620v2#S3.F4).
 
 ## Offline SVG library
 

@@ -1,20 +1,18 @@
 # Academic Figures 可编辑学术插图
 
-[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SVG 素材库](#离线-svg-素材库) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
+[English](README.md) · **简体中文** · [一键安装](#一键安装) · [SVG 素材库](#离线-svg-素材库) · [Segment Anything](#segment-anything) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
-**审稿人只要求改一条箭头，整张图还得重画吗？**
+**把论文交给 Codex，得到能在 PowerPoint 或 draw.io 里逐项编辑的插图。** 研究生和科研人员也可以从实测数据绘制实验图，按投稿栏宽检查可读性。
 
-研究生和科研人员把论文交给 Codex，就能拿到可在 PowerPoint 或 draw.io 里逐项修改的示意图和框架图。实验图由代码读取真实数据绘制，投稿前还能按实际栏宽检查。
+## Segment Anything
 
-## SparseDrive
+**点中眼斑，想选的是眼斑、前翅，还是整只蝴蝶？** 再点另一侧的翅膀，SAM 会根据两个前景点重新解码。
 
-[![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure-zh.png)](examples/sparsedrive/figure-zh.pdf)
+[![同一个点对应眼斑、前翅和整只蝴蝶三种候选掩码。补上另一侧的前景点后，示例掩码覆盖双翅。](examples/sam/concept-zh.png)](examples/sam/concept-zh.pdf)
 
-**[下载可编辑幻灯片](examples/sparsedrive/figure-zh.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure-zh.drawio?raw=true) · [一键安装](#一键安装) · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+**[可编辑 PPTX](examples/sam/concept-zh.pptx?raw=true)** · [draw.io](examples/sam/concept-zh.drawio?raw=true) · [矢量 PDF](examples/sam/concept-zh.pdf) · [SVG](examples/sam/concept-zh.svg) · [PNG](examples/sam/concept-zh.png) · [图解与源码](examples/sam/README.md#中文)
 
-**先试改一个分数。** 用 PowerPoint 打开幻灯片，选中分数标签就能改。图里 A 原本有 0.5 分，因预测到碰撞降为零，B 以 0.4 分胜出。
-
-这张原创示意图由 v0.3.0 结合项目绘图规范绘制。分数取自 [Sun 等人的 SparseDrive 论文图 4](https://arxiv.org/html/2405.19620v2#S3.F4)，仅用于说明选轨过程。
+两图依据 [Kirillov 等人的《Segment Anything》](https://arxiv.org/abs/2304.02643) 绘制。蝴蝶及掩码均为原创示意，未使用模型实测输出。
 
 ## 一键安装
 
@@ -33,6 +31,24 @@ v0.8.0 还可将支持的 SVG [导出为可编辑的 draw.io 文件](docs/setup.
 ```text
 请用 $academic-figures 根据所附论文直接绘制一张中文核心机制示意图和一张中文整体框架图。
 ```
+
+## SAM 整体框架
+
+**再点一次，哪些计算可以复用？** SAM 缓存图像编码器的输出。收到新提示后，解码器通过双向交叉注意力更新图像特征和提示向量，生成候选掩码，并预测每个掩码的交并比（IoU）来估计质量。
+
+[![图像特征和点提示进入双向解码器。两个输出分支分别生成掩码并预测各自的 IoU。](examples/sam/framework-zh.png)](examples/sam/framework-zh.pdf)
+
+**[可编辑 PPTX](examples/sam/framework-zh.pptx?raw=true)** · [draw.io](examples/sam/framework-zh.drawio?raw=true) · [矢量 PDF](examples/sam/framework-zh.pdf) · [SVG](examples/sam/framework-zh.svg) · [PNG](examples/sam/framework-zh.png) · [图解与源码](examples/sam/README.md#中文)
+
+## SparseDrive
+
+[![SparseDrive 右转算例。左侧并行生成周车预测和自车候选，中间检查同一时刻的碰撞，右侧对比分数并选出 B。](examples/sparsedrive/figure-zh.png)](examples/sparsedrive/figure-zh.pdf)
+
+**[下载可编辑幻灯片](examples/sparsedrive/figure-zh.pptx?raw=true)** · [draw.io](examples/sparsedrive/figure-zh.drawio?raw=true) · [一键安装](#一键安装) · [矢量 PDF](examples/sparsedrive/figure-zh.pdf) · [SVG](examples/sparsedrive/figure-zh.svg) · [PNG](examples/sparsedrive/figure-zh.png) · [绘图源码](examples/sparsedrive/draw.js) · [逐步图解](examples/sparsedrive/README.md#中文)
+
+**先试改一个分数。** 用 PowerPoint 打开幻灯片，选中分数标签就能改。图里 A 原本有 0.5 分，因预测到碰撞降为零，B 以 0.4 分胜出。
+
+这张原创示意图由 v0.3.0 结合项目绘图规范绘制。分数取自 [Sun 等人的 SparseDrive 论文图 4](https://arxiv.org/html/2405.19620v2#S3.F4)，仅用于说明选轨过程。
 
 ## 离线 SVG 素材库
 
