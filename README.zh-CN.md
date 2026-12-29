@@ -14,17 +14,26 @@
 
 两图依据 [Kirillov 等人的《Segment Anything》](https://arxiv.org/abs/2304.02643) 绘制。蝴蝶及掩码均为原创示意，未使用模型实测输出。
 
-## 一键安装
+<a id="一键安装"></a>
 
-v0.8.0 还可将支持的 SVG [导出为可编辑的 draw.io 文件](docs/setup.md#用-drawio-编辑)。每件素材在画布上保留为一个可移动的图片对象。
+## 快速开始
+
+**从 v0.7.1 升级？** v0.8.0 停用了旧版 446 件图标中的 253 件。先把完整的旧版文件夹备份到技能目录外，再对照[停用清单 `retired`](skills/academic-figures/assets/changes.json)核对绘图脚本引用的图标编号。保留旧版，以便复现依赖停用图标的旧图。
 
 复制给 Codex。首次安装需联网，准备 **Python 3.10+**（含 venv）和 **Node.js 18+**（含 npm）。
 
 ```text
-安装或更新 https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures 并在技能目录依次运行 python scripts/setup_tools.py 和 python -X utf8 scripts/library.py validate，验证 PDF 导出和全部 1,198 件 SVG 素材。
+如需升级，请先把旧版备份到技能目录外，核对我指定的绘图脚本是否引用停用图标，再将 https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures 安装到新目录，在其中依次运行 python scripts/setup_tools.py 和 python -X utf8 scripts/library.py validate，验证 PDF 导出和全部 1,198 件 SVG 素材。
 ```
 
-导出测试通过后会显示 `Ready`，素材库校验结果应包含 `"items": 1198`。自行安装可看 [ZIP 安装与排错](docs/setup.md#中文安装说明)。
+按 [ZIP 安装说明](docs/setup.md#中文安装说明)手动安装时，在包含 `SKILL.md` 的新版 `academic-figures` 技能目录打开终端，依次运行两条命令。
+
+```sh
+python scripts/setup_tools.py
+python -X utf8 scripts/library.py validate
+```
+
+导出测试通过后会显示 `Ready`，素材库校验结果应包含 `"items": 1198`。v0.8.0 还可将支持的 SVG [导出为可编辑的 draw.io 文件](docs/setup.md#用-drawio-编辑)。每件素材在画布上保留为一个可移动的图片对象。
 
 在新对话中附上论文，试试这一句。
 
@@ -67,7 +76,7 @@ python -X utf8 scripts/library.py search "域名解析服务器" --limit 1
 python -X utf8 scripts/library.py credits 1639
 ```
 
-**从 v0.7.1 升级时**，旧版 446 件图标中有 253 件已停用。请先把旧版文件夹移到技能目录外备份，再安装完整的新版文件夹。复现旧图前，请检查绘图脚本是否引用了停用编号。
+复现 v0.7.1 的旧图时，记得保留编号开头的零。例如 `001.svg` 在新版中仍可用，`026.svg` 则需要用旧版素材库复现或另选替代图标。详见[升级步骤](#快速开始)。
 
 ## 根据读者的问题选择图种
 

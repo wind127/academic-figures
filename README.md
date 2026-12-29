@@ -14,17 +14,26 @@
 
 Both diagrams explain [Kirillov et al., *Segment Anything*](https://arxiv.org/abs/2304.02643). The butterfly and masks are original illustrations. No model outputs are shown.
 
-## Install in Codex
+<a id="install-in-codex"></a>
 
-v0.8.0 also [exports editable draw.io files](docs/setup.md#edit-in-drawio) from supported SVGs. Each library icon stays together as one image object.
+## Quick start
+
+**Upgrading from v0.7.1?** Version 0.8.0 retires 253 of the previous 446 icons. Back up the entire old skill folder outside your skills directory first. Compare the IDs in your drawing scripts with [the `retired` list](skills/academic-figures/assets/changes.json) before switching versions. Keep the old copy for figures that use retired icons.
 
 Copy this prompt into Codex. The first setup needs a network connection, **Python 3.10+** with venv and **Node.js 18+** with npm.
 
 ```text
-Install or update https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures and run python scripts/setup_tools.py and python -X utf8 scripts/library.py validate in the skill folder to verify PDF export and all 1,198 SVGs.
+Install https://github.com/wind127/academic-figures/tree/v0.8.0/skills/academic-figures in a fresh folder after backing up any older version outside the skills directory and checking my selected scripts for retired icons, then run python scripts/setup_tools.py followed by python -X utf8 scripts/library.py validate there to verify PDF export and all 1,198 SVGs.
 ```
 
-Look for `Ready` after the export test and `"items": 1198` in the library check. For manual setup, follow the [ZIP installation guide](docs/setup.md#manual-installation).
+For a [manual ZIP installation](docs/setup.md#manual-installation), open a terminal in the new `academic-figures` skill folder containing `SKILL.md` and run both checks.
+
+```sh
+python scripts/setup_tools.py
+python -X utf8 scripts/library.py validate
+```
+
+Look for `Ready` after the export test and `"items": 1198` in the library check. Version 0.8.0 also [exports editable draw.io files](docs/setup.md#edit-in-drawio) from supported SVGs. Each library icon stays together as one image object.
 
 Attach a paper in a new chat and try this.
 
@@ -67,7 +76,7 @@ python -X utf8 scripts/library.py search "DNS server" --limit 1
 python -X utf8 scripts/library.py credits 1639
 ```
 
-**Upgrading from v0.7.1?** This release retires 253 of the previous 446 icons. Move the old skill folder outside the skills directory as a backup, then install the full new folder. Check saved drawing scripts for retired IDs before rebuilding a figure.
+When rebuilding a v0.7.1 figure, preserve the leading zeros in each ID. For example, `001.svg` is still available, while `026.svg` requires the old library or a replacement. See the [upgrade steps](#quick-start).
 
 ## Choose the figure by the question
 
