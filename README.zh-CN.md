@@ -2,7 +2,7 @@
 
 [English](README.md) · **简体中文** · [一键安装](#一键安装) · [SVG 素材库](#离线-svg-素材库) · [Segment Anything](#segment-anything) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [下载 v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
-**把论文交给 Codex，得到能在 PowerPoint 或 draw.io 里逐项编辑的插图。** 研究生和科研人员也可以从实测数据绘制实验图，按投稿栏宽检查可读性。
+**把论文的方法部分画成能在 PowerPoint 或 draw.io 里逐项编辑的示意图。** 用这项 Codex 科研绘图技能给论文配图，还能从实测数据绘制实验图，按投稿栏宽检查标注是否清晰。
 
 ## Segment Anything
 

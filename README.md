@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Install](#install-in-codex) · [SVG library](#offline-svg-library) · [Segment Anything](#segment-anything) · [SparseDrive](#sparsedrive) · [ET-BERT](#et-bert) · [Download v0.8.0](https://github.com/wind127/academic-figures/releases/tag/v0.8.0)
 
-**Turn a paper into figures you can edit in PowerPoint or draw.io.** This Codex skill helps researchers explain a method, plot measurements from data and check the result at print width.
+**Turn a paper’s methods section into a diagram you can edit in PowerPoint or draw.io.** This Codex skill helps researchers create scientific illustrations, plot measured data and check that labels stay legible at print width.
 
 ## Segment Anything
 
